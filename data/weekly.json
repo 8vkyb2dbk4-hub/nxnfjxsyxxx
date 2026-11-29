@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-28T12:42:28+08:00",
+  "generated_at": "2026-11-29T11:41:50+08:00",
   "range_days": 7,
   "headline": "过去一周真正值得记住的 AI 变化",
   "items": [
@@ -49,6 +49,34 @@
       "resurfaced": true
     },
     {
+      "id": "8b70d99b098dc6",
+      "title": "Kotoba is joining ElevenLabs",
+      "url": "https://elevenlabs.io/blog/kotoba",
+      "image": "https://eleven-public-cdn.elevenlabs.io/payloadcms/7bmftwo9yq5-Kotoba-and-ElevenLabs-2.webp",
+      "image_source": "https://elevenlabs.io/blog/kotoba",
+      "summary": "ElevenLabs is acquiring Kotoba, the leading Japanese voice AI lab, to bring natural, culturally fluent AI agents and voice interfaces to Japan。",
+      "why": "关注内容：ElevenLabs正在收购日本领先的语音AI实验室Kotoba，以期为日本带来自然、文化上流利的AI代理和语音界面。（原文未明确列出版本变化。）",
+      "action": "今天看",
+      "tier": "必看",
+      "source": "ElevenLabs Blog",
+      "source_type": "声音 / 创作工具",
+      "source_priority": 5,
+      "source_reliability": 6,
+      "published_at": "2026-11-16",
+      "date_confidence": "high",
+      "date_label": "2026-11-16",
+      "category": "AI 影视",
+      "status": "必看",
+      "deadline": null,
+      "event_date": null,
+      "event_end_date": null,
+      "location": "",
+      "score": 143,
+      "material_update": false,
+      "alternatives": [],
+      "why_original": "关注内容：ElevenLabs is acquiring Kotoba, the leading Japanese voice AI lab, to bring natural, culturally fluent AI agents and voice interfaces to Japan.（原文未明确列出版本变化。）"
+    },
+    {
       "id": "b22522d14a17f9",
       "title": "BotPsy: On-Device Personal Assistant with a Sub-Billion-Parameter Agentic Language Model 31 November 11, 2026",
       "url": "https://huggingface.co/blog/qvac/botpsy",
@@ -74,6 +102,40 @@
       "score": 141,
       "material_update": false,
       "alternatives": []
+    },
+    {
+      "id": "2b404537fe9246",
+      "title": "Release Notes",
+      "url": "https://openai.com/products/release-notes",
+      "image": "https://images.ctfassets.net/kftzwdyauwt9/4Xk9nKq9EDQO4ZHXhjbCaG/24a705ecf515e30a096faf1437e0bcbc/release-notes.png?w=1600&h=900&fit=fill",
+      "image_source": "https://openai.com/products/release-notes",
+      "summary": "OpenAI release notes for ChatGPT, API Platform, and Codex. Explore the latest features, updates, and improvements across OpenAI products。",
+      "why": "更新重点：适用于ChatGPT、API平台和Codex的OpenAI发行说明。探索OpenAI产品的最新功能、更新和改进。",
+      "action": "今天看",
+      "tier": "必看",
+      "source": "OpenAI News",
+      "source_type": "公司 / 官方",
+      "source_priority": 5,
+      "source_reliability": 10,
+      "published_at": "",
+      "date_confidence": "unknown",
+      "date_label": "日期待确认",
+      "category": "游戏与 3D",
+      "status": "必看",
+      "deadline": null,
+      "event_date": null,
+      "event_end_date": null,
+      "location": "",
+      "score": 137,
+      "material_update": true,
+      "alternatives": [
+        {
+          "source": "OpenAI News",
+          "url": "https://openai.com/products/release-notes"
+        }
+      ],
+      "resurfaced": true,
+      "why_original": "更新重点：OpenAI release notes for ChatGPT, API Platform, and Codex. Explore the latest features, updates, and improvements across OpenAI products."
     },
     {
       "id": "17c0d6531aaf35",
@@ -104,35 +166,6 @@
       "why_original": "关注内容：A Blog post by LiteRT Community (FKA TFLite) on Hugging Face（原文未明确列出版本变化。）"
     },
     {
-      "id": "2b404537fe9246",
-      "title": "Release Notes",
-      "url": "https://openai.com/products/release-notes",
-      "image": "https://images.ctfassets.net/kftzwdyauwt9/4Xk9nKq9EDQO4ZHXhjbCaG/24a705ecf515e30a096faf1437e0bcbc/release-notes.png?w=1600&h=900&fit=fill",
-      "image_source": "https://openai.com/products/release-notes",
-      "summary": "OpenAI release notes for ChatGPT, API Platform, and Codex. Explore the latest features, updates, and improvements across OpenAI products。",
-      "why": "更新重点：适用于ChatGPT、API平台和Codex的OpenAI发行说明。探索OpenAI产品的最新功能、更新和改进。",
-      "action": "今天看",
-      "tier": "必看",
-      "source": "OpenAI News",
-      "source_type": "公司 / 官方",
-      "source_priority": 5,
-      "source_reliability": 10,
-      "published_at": "",
-      "date_confidence": "unknown",
-      "date_label": "日期待确认",
-      "category": "游戏与 3D",
-      "status": "必看",
-      "deadline": null,
-      "event_date": null,
-      "event_end_date": null,
-      "location": "",
-      "score": 137,
-      "material_update": true,
-      "alternatives": [],
-      "resurfaced": true,
-      "why_original": "更新重点：OpenAI release notes for ChatGPT, API Platform, and Codex. Explore the latest features, updates, and improvements across OpenAI products."
-    },
-    {
       "id": "a5c3d321385253",
       "title": "Building the interaction layer for AI: Everything announced at ElevenLabs Summit NYC",
       "url": "https://elevenlabs.io/blog/nyc-summit",
@@ -158,10 +191,6 @@
       "score": 135,
       "material_update": true,
       "alternatives": [
-        {
-          "source": "ElevenLabs Blog",
-          "url": "https://elevenlabs.io/blog/nyc-summit"
-        },
         {
           "source": "ElevenLabs Blog",
           "url": "https://elevenlabs.io/blog/nyc-summit"
@@ -235,42 +264,9 @@
         {
           "source": "Hugging Face Blog",
           "url": "https://huggingface.co/blog/Metric-AI/ohan-asr-v01"
-        },
-        {
-          "source": "Hugging Face Blog",
-          "url": "https://huggingface.co/blog/Metric-AI/ohan-asr-v01"
         }
       ],
       "resurfaced": true
-    },
-    {
-      "id": "074df5b2162dce",
-      "title": "Text to Speech",
-      "url": "https://elevenlabs.io/text-to-speech",
-      "image": "https://elevenlabs.io/cover.png",
-      "image_source": "https://elevenlabs.io/text-to-speech",
-      "summary": "Transform text into lifelike speech with ElevenLabs' Text to Speech. Ultra-realistic text-to-speech supports 90 languages and TTS API integrations。",
-      "why": "更新重点：超逼真的文本转语音支持90种语言和TTS API集成。",
-      "action": "今天看",
-      "tier": "必看",
-      "source": "ElevenLabs Blog",
-      "source_type": "声音 / 创作工具",
-      "source_priority": 5,
-      "source_reliability": 6,
-      "published_at": "2026-11-25",
-      "date_confidence": "medium",
-      "date_label": "2026-11-25",
-      "category": "AI 影视",
-      "status": "必看",
-      "deadline": null,
-      "event_date": null,
-      "event_end_date": null,
-      "location": "",
-      "score": 133,
-      "material_update": true,
-      "alternatives": [],
-      "resurfaced": true,
-      "why_original": "更新重点：Ultra-realistic text-to-speech supports 90 languages and TTS API integrations."
     }
   ]
 }
