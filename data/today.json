@@ -1,4 +1,39 @@
 {
-  "date": "2026-11-29",
-  "items": []
+  "date": "2026-11-30",
+  "items": [
+    {
+      "id": "edeb7cecff268f",
+      "title": "Tripo H3.5 Preview: A New Standard for True Fidelity and 3D Printability",
+      "url": "https://www.tripo3d.ai/blog/tripo-h3-5",
+      "image": "https://cdn-blog.holymolly.ai/media/production/tripo-h3.5-tripo-h3-5-preview-cover-with-gray-and-gold-sculptural-bust-197341d52971.webp",
+      "image_source": "https://www.tripo3d.ai/blog/tripo-h3-5",
+      "summary": "Tripo H3.5 Preview generates high-fidelity 3D models for 3D printing and game workflows. Try it for free。",
+      "why": "关注内容：Tripo H3.5 预览版可生成高保真 3D 模型，用于 3D 打印和游戏工作流程。（原文未明确列出版本变化。）",
+      "action": "今天看",
+      "tier": "必看",
+      "source": "Tripo · 官方动态",
+      "source_type": "公司 / 官方",
+      "source_priority": 5,
+      "source_reliability": 10,
+      "published_at": "2026-11-30",
+      "date_confidence": "medium",
+      "date_label": "2026-11-30",
+      "category": "游戏与 3D",
+      "status": "必看",
+      "deadline": null,
+      "event_date": null,
+      "event_end_date": null,
+      "location": "",
+      "score": 155,
+      "material_update": true,
+      "alternatives": [
+        {
+          "source": "Tripo · 官方动态",
+          "url": "https://www.tripo3d.ai/blog/tripo-h3-5"
+        }
+      ],
+      "resurfaced": true,
+      "why_original": "关注内容：Tripo H3.5 Preview generates high-fidelity 3D models for 3D printing and game workflows.（原文未明确列出版本变化。）"
+    }
+  ]
 }

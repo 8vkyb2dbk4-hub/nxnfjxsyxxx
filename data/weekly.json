@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-29T11:41:50+08:00",
+  "generated_at": "2026-11-30T12:10:05+08:00",
   "range_days": 7,
   "headline": "过去一周真正值得记住的 AI 变化",
   "items": [
@@ -77,33 +77,6 @@
       "why_original": "关注内容：ElevenLabs is acquiring Kotoba, the leading Japanese voice AI lab, to bring natural, culturally fluent AI agents and voice interfaces to Japan.（原文未明确列出版本变化。）"
     },
     {
-      "id": "b22522d14a17f9",
-      "title": "BotPsy: On-Device Personal Assistant with a Sub-Billion-Parameter Agentic Language Model 31 November 11, 2026",
-      "url": "https://huggingface.co/blog/qvac/botpsy",
-      "image": "https://cdn-uploads.huggingface.co/production/uploads/6468b319b2321e47d3267049/Emr86qw6NAueYLdIEiTTD.png",
-      "image_source": "https://huggingface.co/blog/qvac/botpsy",
-      "summary": "A Blog post by QVAC on Hugging Face。",
-      "why": "关注内容：A Blog post by QVAC on Hugging Face（原文未明确列出版本变化。）",
-      "action": "今天看",
-      "tier": "必看",
-      "source": "Hugging Face Blog",
-      "source_type": "开源社区",
-      "source_priority": 5,
-      "source_reliability": 8,
-      "published_at": "2026-11-11",
-      "date_confidence": "high",
-      "date_label": "2026-11-11",
-      "category": "AI 绘画",
-      "status": "必看",
-      "deadline": null,
-      "event_date": null,
-      "event_end_date": null,
-      "location": "",
-      "score": 141,
-      "material_update": false,
-      "alternatives": []
-    },
-    {
       "id": "2b404537fe9246",
       "title": "Release Notes",
       "url": "https://openai.com/products/release-notes",
@@ -128,12 +101,7 @@
       "location": "",
       "score": 137,
       "material_update": true,
-      "alternatives": [
-        {
-          "source": "OpenAI News",
-          "url": "https://openai.com/products/release-notes"
-        }
-      ],
+      "alternatives": [],
       "resurfaced": true,
       "why_original": "更新重点：OpenAI release notes for ChatGPT, API Platform, and Codex. Explore the latest features, updates, and improvements across OpenAI products."
     },
@@ -191,6 +159,10 @@
       "score": 135,
       "material_update": true,
       "alternatives": [
+        {
+          "source": "ElevenLabs Blog",
+          "url": "https://elevenlabs.io/blog/nyc-summit"
+        },
         {
           "source": "ElevenLabs Blog",
           "url": "https://elevenlabs.io/blog/nyc-summit"
@@ -267,6 +239,35 @@
         }
       ],
       "resurfaced": true
+    },
+    {
+      "id": "2b105ee4afb2ce",
+      "title": "We trained an H3 video LoRA as an animation studio: Here’s everything we learned StudioJadu • 4 days ago • 6",
+      "url": "https://huggingface.co/blog/StudioJadu/sentinels-h3-lora",
+      "image": "https://cdn-uploads.huggingface.co/production/uploads/687c841b6f4ffa256f1fce57/cG7yd0r4WhJhV7VpKwiM-.png",
+      "image_source": "https://huggingface.co/blog/StudioJadu/sentinels-h3-lora",
+      "summary": "A Blog post by Studio Jadu on Hugging Face。",
+      "why": "关注内容：Studio Jadu 在 Hugging Face 上发布的博客文章（原文未明确列出版本变化。）",
+      "action": "今天看",
+      "tier": "必看",
+      "source": "Hugging Face Blog",
+      "source_type": "开源社区",
+      "source_priority": 5,
+      "source_reliability": 8,
+      "published_at": "2026-11-25",
+      "date_confidence": "high",
+      "date_label": "2026-11-25",
+      "category": "AI 绘画",
+      "status": "必看",
+      "deadline": null,
+      "event_date": null,
+      "event_end_date": null,
+      "location": "",
+      "score": 133,
+      "material_update": true,
+      "alternatives": [],
+      "resurfaced": true,
+      "why_original": "关注内容：A Blog post by Studio Jadu on Hugging Face（原文未明确列出版本变化。）"
     }
   ]
 }
