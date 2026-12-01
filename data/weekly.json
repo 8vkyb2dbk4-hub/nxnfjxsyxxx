@@ -1,25 +1,25 @@
 {
-  "generated_at": "2026-11-30T12:10:05+08:00",
+  "generated_at": "2026-12-01T19:43:38+08:00",
   "range_days": 7,
   "headline": "过去一周真正值得记住的 AI 变化",
   "items": [
     {
-      "id": "edb00a9004a00a",
-      "title": "Meshy · API 更新日志 · 2026-11-10 更新",
-      "url": "https://docs.meshy.ai/en/api/changelog#update-04e59e5d88",
+      "id": "8d1e91e604dcfc",
+      "title": "Meshy · API 更新日志 · 2026-12-01 更新",
+      "url": "https://docs.meshy.ai/en/api/changelog#update-8b66a341bc",
       "image": "https://cdn.meshy.ai/landing-assets/og-images/docs_og.webp",
-      "image_source": "https://docs.meshy.ai/en/api/changelog#update-04e59e5d88",
-      "summary": " Added skeleton_template to Rigging . It delivers a biped character on the skeleton your engine or tool expects, such as mixamo or ue5_mannequin . Animation tasks use the rig's skeleton. v1 Rigging defaults to meshyrig , as before。",
-      "why": "关注内容：Added skeleton_template to Rigging .（原文未明确列出版本变化。）",
+      "image_source": "https://docs.meshy.ai/en/api/changelog#update-8b66a341bc",
+      "summary": " Added auto_polycount to Image to 3D . Send auto_polycount: true with ai_model: \"meshy-t2.5\" , and Meshy chooses the face count from the input image. Send it in place of target_polycount ; a request with both returns 400 . Request。",
+      "why": "关注内容：Added auto_polycount to Image to 3D .（原文未明确列出版本变化。）",
       "action": "今天看",
       "tier": "必看",
       "source": "Meshy · API 更新日志",
       "source_type": "公司 / 官方",
       "source_priority": 5,
       "source_reliability": 10,
-      "published_at": "2026-11-10",
+      "published_at": "2026-12-01",
       "date_confidence": "high",
-      "date_label": "2026-11-10",
+      "date_label": "2026-12-01",
       "category": "游戏与 3D",
       "status": "必看",
       "deadline": null,
@@ -104,34 +104,6 @@
       "alternatives": [],
       "resurfaced": true,
       "why_original": "更新重点：OpenAI release notes for ChatGPT, API Platform, and Codex. Explore the latest features, updates, and improvements across OpenAI products."
-    },
-    {
-      "id": "17c0d6531aaf35",
-      "title": "SwarmMind: Robots with Redundant Inference! litert-community • about 12 hours ago • 8",
-      "url": "https://huggingface.co/blog/litert-community/robots-with-redundant-inference",
-      "image": "https://cdn-uploads.huggingface.co/production/uploads/6b03f3a5164521510dda74c9/Yy_-9JzFw_NEc_N_Cljce.png",
-      "image_source": "https://huggingface.co/blog/litert-community/robots-with-redundant-inference",
-      "summary": "A Blog post by LiteRT Community (FKA TFLite) on Hugging Face。",
-      "why": "关注内容：LiteRT 社区（前身为 TFLite）在 Hugging Face 上发布的博客文章（原文未明确列出版本变化。）",
-      "action": "今天看",
-      "tier": "必看",
-      "source": "Hugging Face Blog",
-      "source_type": "开源社区",
-      "source_priority": 5,
-      "source_reliability": 8,
-      "published_at": "2026-11-23",
-      "date_confidence": "high",
-      "date_label": "2026-11-23",
-      "category": "AI 绘画",
-      "status": "必看",
-      "deadline": null,
-      "event_date": null,
-      "event_end_date": null,
-      "location": "",
-      "score": 137,
-      "material_update": false,
-      "alternatives": [],
-      "why_original": "关注内容：A Blog post by LiteRT Community (FKA TFLite) on Hugging Face（原文未明确列出版本变化。）"
     },
     {
       "id": "a5c3d321385253",
@@ -232,17 +204,12 @@
       "location": "",
       "score": 135,
       "material_update": true,
-      "alternatives": [
-        {
-          "source": "Hugging Face Blog",
-          "url": "https://huggingface.co/blog/Metric-AI/ohan-asr-v01"
-        }
-      ],
+      "alternatives": [],
       "resurfaced": true
     },
     {
       "id": "2b105ee4afb2ce",
-      "title": "We trained an H3 video LoRA as an animation studio: Here’s everything we learned StudioJadu • 4 days ago • 6",
+      "title": "We trained an H3 video LoRA as an animation studio: Here’s everything we learned StudioJadu • 6 days ago • 8",
       "url": "https://huggingface.co/blog/StudioJadu/sentinels-h3-lora",
       "image": "https://cdn-uploads.huggingface.co/production/uploads/687c841b6f4ffa256f1fce57/cG7yd0r4WhJhV7VpKwiM-.png",
       "image_source": "https://huggingface.co/blog/StudioJadu/sentinels-h3-lora",
@@ -265,9 +232,43 @@
       "location": "",
       "score": 133,
       "material_update": true,
-      "alternatives": [],
+      "alternatives": [
+        {
+          "source": "Hugging Face Blog",
+          "url": "https://huggingface.co/blog/StudioJadu/sentinels-h3-lora"
+        }
+      ],
       "resurfaced": true,
       "why_original": "关注内容：A Blog post by Studio Jadu on Hugging Face（原文未明确列出版本变化。）"
+    },
+    {
+      "id": "074df5b2162dce",
+      "title": "Text to Speech",
+      "url": "https://elevenlabs.io/text-to-speech",
+      "image": "https://elevenlabs.io/cover.png",
+      "image_source": "https://elevenlabs.io/text-to-speech",
+      "summary": "Transform text into lifelike speech with ElevenLabs' Text to Speech. Ultra-realistic text-to-speech supports 90 languages and TTS API integrations。",
+      "why": "更新重点：超逼真的文本转语音支持90种语言和TTS API集成。",
+      "action": "今天看",
+      "tier": "必看",
+      "source": "ElevenLabs Blog",
+      "source_type": "声音 / 创作工具",
+      "source_priority": 5,
+      "source_reliability": 6,
+      "published_at": "2026-11-25",
+      "date_confidence": "medium",
+      "date_label": "2026-11-25",
+      "category": "AI 影视",
+      "status": "必看",
+      "deadline": null,
+      "event_date": null,
+      "event_end_date": null,
+      "location": "",
+      "score": 133,
+      "material_update": true,
+      "alternatives": [],
+      "resurfaced": true,
+      "why_original": "更新重点：Ultra-realistic text-to-speech supports 90 languages and TTS API integrations."
     }
   ]
 }

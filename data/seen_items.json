@@ -3,7 +3,7 @@
     {
       "title": "Research Overview",
       "url": "https://openai.com/research",
-      "last_seen": "2026-11-30",
+      "last_seen": "2026-12-01",
       "content_hash": "b02a18483e0c33",
       "source": "OpenAI News"
     },
@@ -59,7 +59,7 @@
     {
       "title": "Text to Speech",
       "url": "https://elevenlabs.io/text-to-speech",
-      "last_seen": "2026-11-30",
+      "last_seen": "2026-12-01",
       "content_hash": "eb0cf1e8fbf201",
       "source": "ElevenLabs Blog"
     },
@@ -94,14 +94,14 @@
     {
       "title": "Skip to main content",
       "url": "https://openai.com/news",
-      "last_seen": "2026-11-30",
+      "last_seen": "2026-12-01",
       "content_hash": "b6259ee376348e",
       "source": "OpenAI News"
     },
     {
       "title": "Research",
       "url": "https://openai.com/news/research",
-      "last_seen": "2026-11-30",
+      "last_seen": "2026-12-01",
       "content_hash": "ae83a4f9768df3",
       "source": "OpenAI News"
     },
@@ -253,10 +253,10 @@
       "source": "字节 Seed · 即梦与豆包模型动态"
     },
     {
-      "title": "Meshy · API 更新日志 · 2026-11-10 更新",
-      "url": "https://docs.meshy.ai/en/api/changelog#update-04e59e5d88",
-      "last_seen": "2026-11-30",
-      "content_hash": "f52126bb16ee12",
+      "title": "Meshy · API 更新日志 · 2026-12-01 更新",
+      "url": "https://docs.meshy.ai/en/api/changelog#update-8b66a341bc",
+      "last_seen": "2026-12-01",
+      "content_hash": "4b73b81416a2d2",
       "source": "Meshy · API 更新日志"
     },
     {
@@ -451,7 +451,7 @@
     {
       "title": "Release Notes",
       "url": "https://openai.com/products/release-notes",
-      "last_seen": "2026-11-30",
+      "last_seen": "2026-12-01",
       "content_hash": "182fc23f0d1914",
       "source": "OpenAI News"
     },
@@ -612,14 +612,14 @@
     {
       "title": "Seedance · 视频生成",
       "url": "https://seed.bytedance.com/zh/blog/official-launch-of-seedance-2-0",
-      "last_seen": "2026-11-30",
+      "last_seen": "2026-12-01",
       "content_hash": "d5016d28e5e11d",
       "source": "Seedance · 视频生成"
     },
     {
       "title": "Research Hub",
       "url": "https://runwayml.com/research",
-      "last_seen": "2026-11-30",
+      "last_seen": "2026-12-01",
       "content_hash": "6cfbb1bb027b18",
       "source": "Runway News"
     },
@@ -717,7 +717,7 @@
     {
       "title": "Responsible AI Development Policy",
       "url": "https://bfl.ai/legal/responsible-ai-development-policy",
-      "last_seen": "2026-11-30",
+      "last_seen": "2026-12-01",
       "content_hash": "52cd0412af3806",
       "source": "Black Forest Labs · 绘画动态"
     },
@@ -752,7 +752,7 @@
     {
       "title": "MetaMorph: Learning Universal Controllers with Transformers",
       "url": "https://metamorph-iclr.github.io/site",
-      "last_seen": "2026-11-20",
+      "last_seen": "2026-12-01",
       "content_hash": "c887dd98d1c502",
       "source": "Jim Fan · 官方文章与研究"
     },
@@ -766,7 +766,7 @@
     {
       "title": "Google Antigravity Our agentic development platform",
       "url": "https://antigravity.google/",
-      "last_seen": "2026-11-30",
+      "last_seen": "2026-12-01",
       "content_hash": "a9742c3bda38c9",
       "source": "Google DeepMind Blog"
     },
@@ -808,21 +808,21 @@
     {
       "title": "International Conference on Machine Learning (ICML), 2021",
       "url": "https://linxifan.github.io/secant-site",
-      "last_seen": "2026-11-20",
+      "last_seen": "2026-12-01",
       "content_hash": "b997f73f26e205",
       "source": "Jim Fan · 官方文章与研究"
     },
     {
       "title": "IEEE/RSJ International Conference on Intelligent Robots and Systems (IROS), 2021",
       "url": "https://svl.stanford.edu/igibson",
-      "last_seen": "2026-11-20",
+      "last_seen": "2026-12-01",
       "content_hash": "00612f50d61c26",
       "source": "Jim Fan · 官方文章与研究"
     },
     {
       "title": "Conference on Robot Learning (CoRL), 2018",
       "url": "https://surreal.stanford.edu/",
-      "last_seen": "2026-11-20",
+      "last_seen": "2026-12-01",
       "content_hash": "9a221936c0d683",
       "source": "Jim Fan · 官方文章与研究"
     },
@@ -948,7 +948,7 @@
     {
       "title": "Google Developers blog",
       "url": "https://developers.googleblog.com/",
-      "last_seen": "2026-11-30",
+      "last_seen": "2026-12-01",
       "content_hash": "9d7990042f21b4",
       "source": "Google AI"
     },
@@ -2509,7 +2509,7 @@
     {
       "title": "Google Research Explore our research",
       "url": "https://research.google/",
-      "last_seen": "2026-11-30",
+      "last_seen": "2026-12-01",
       "content_hash": "f382ff51f1441e",
       "source": "Google DeepMind Blog"
     },
@@ -2593,7 +2593,7 @@
     {
       "title": "Sundar Pichai, CEO",
       "url": "https://blog.google/authors/sundar-pichai",
-      "last_seen": "2026-11-08",
+      "last_seen": "2026-12-01",
       "content_hash": "f2e6eee27fa72c",
       "source": "Google AI"
     },
@@ -2824,7 +2824,7 @@
     {
       "title": "Building the interaction layer for AI: Everything announced at ElevenLabs Summit NYC",
       "url": "https://elevenlabs.io/blog/nyc-summit",
-      "last_seen": "2026-11-30",
+      "last_seen": "2026-12-01",
       "content_hash": "035a576cabe820",
       "source": "ElevenLabs Blog"
     },
@@ -2957,7 +2957,7 @@
     {
       "title": "AI 百景 “AI百景”｜AI走进教务：AI修业导师，为每位本科生精准解答修业问题 2026年11月13日",
       "url": "https://news.sjtu.edu.cn/aibaijing/20261113/227594.html",
-      "last_seen": "2026-11-30",
+      "last_seen": "2026-12-01",
       "content_hash": "4c1f610be97290",
       "source": "上海交通大学 · 新闻与论坛"
     },
@@ -2992,14 +2992,14 @@
     {
       "title": "Private Label Fair Asia",
       "url": "https://sniec.net/visit_exhibition.php?month=2026-12&exhibition_id=2913",
-      "last_seen": "2026-11-30",
+      "last_seen": "2026-12-01",
       "content_hash": "869009abbf301f",
       "source": "上海新国际博览中心 · 展会日程"
     },
     {
       "title": "MTM Expo Shanghai / 27th Shanghai International Metallurgical Industry Exhibition / 13th Shanghai International Refractory Exhibition / China International Thermal Technology and Industrial Furnace Exhibition",
       "url": "https://sniec.net/visit_exhibition.php?month=2026-12&exhibition_id=2914",
-      "last_seen": "2026-11-30",
+      "last_seen": "2026-12-01",
       "content_hash": "30b54cb51ceae5",
       "source": "上海新国际博览中心 · 展会日程"
     },
@@ -3160,7 +3160,7 @@
     {
       "title": "Creative Partners Program",
       "url": "https://runwayml.com/creative-partners-program",
-      "last_seen": "2026-11-19",
+      "last_seen": "2026-12-01",
       "content_hash": "4c36e6f4b96c2d",
       "source": "Runway News"
     },
@@ -3188,7 +3188,7 @@
     {
       "title": "‘We’re Still Here’ Celebrates Remarkable Quilts by 15 Contemporary Black Artists",
       "url": "https://www.thisiscolossal.com/2026/11/were-still-here-carolyn-mazloomi-quilts",
-      "last_seen": "2026-11-20",
+      "last_seen": "2026-12-01",
       "content_hash": "95413b36647400",
       "source": "Colossal · 新兴手工与当代艺术"
     },
@@ -3368,10 +3368,10 @@
       "source": "OpenAI News"
     },
     {
-      "title": "rl trl agents Introducing harness adapters: adapt your favorite model to your harness to improve performance and cost +6 186 November 20, 2026",
+      "title": "rl trl agents Introducing harness adapters: adapt your favorite model to your harness to improve performance and cost +6 200 November 20, 2026",
       "url": "https://huggingface.co/blog/harness-adapters-at-scale",
-      "last_seen": "2026-11-30",
-      "content_hash": "48dd929e9fe5ae",
+      "last_seen": "2026-12-01",
+      "content_hash": "38a0dbb358bdb8",
       "source": "Hugging Face Blog"
     },
     {
@@ -3431,10 +3431,10 @@
       "source": "Colossal · 新兴手工与当代艺术"
     },
     {
-      "title": "evaluation agents benchmark How to build and maintain an agentic evaluation 74 November 23, 2026",
+      "title": "evaluation agents benchmark How to build and maintain an agentic evaluation 83 November 23, 2026",
       "url": "https://huggingface.co/blog/agentic-evals",
-      "last_seen": "2026-11-30",
-      "content_hash": "57dbc681c49beb",
+      "last_seen": "2026-12-01",
+      "content_hash": "6f4f132d10ee51",
       "source": "Hugging Face Blog"
     },
     {
@@ -3510,7 +3510,7 @@
     {
       "title": "Run with the Semi-Wild Yilki Horses of Anatolia in Nur Tucker’s Captivating Photos",
       "url": "https://www.thisiscolossal.com/2026/11/the-untold-story-of-the-yilki-horse-nur-tucker-book",
-      "last_seen": "2026-11-30",
+      "last_seen": "2026-12-01",
       "content_hash": "1f70512c6edb3d",
       "source": "Colossal · 新兴手工与当代艺术"
     },
@@ -3538,7 +3538,7 @@
     {
       "title": "Tripo H3.5 Preview: A New Standard for True Fidelity and 3D Printability",
       "url": "https://www.tripo3d.ai/blog/tripo-h3-5",
-      "last_seen": "2026-11-30",
+      "last_seen": "2026-12-01",
       "content_hash": "ea767da4b18bab",
       "source": "Tripo · 官方动态"
     },
@@ -3587,7 +3587,7 @@
     {
       "title": "The H3 Family: Models, Community, and What's Next",
       "url": "https://www.minimax.io/blog/minimax-h3-family",
-      "last_seen": "2026-11-30",
+      "last_seen": "2026-12-01",
       "content_hash": "856d03255e18d9",
       "source": "MiniMax · 海螺模型动态"
     },
@@ -3634,10 +3634,10 @@
       "source": "Google DeepMind Blog"
     },
     {
-      "title": "We trained an H3 video LoRA as an animation studio: Here’s everything we learned StudioJadu • 4 days ago • 6",
+      "title": "We trained an H3 video LoRA as an animation studio: Here’s everything we learned StudioJadu • 6 days ago • 8",
       "url": "https://huggingface.co/blog/StudioJadu/sentinels-h3-lora",
-      "last_seen": "2026-11-30",
-      "content_hash": "c1c745dfbf3628",
+      "last_seen": "2026-12-01",
+      "content_hash": "2c9963fce5bcb8",
       "source": "Hugging Face Blog"
     },
     {
@@ -3653,6 +3653,69 @@
       "last_seen": "2026-11-30",
       "content_hash": "ee5c352e683b4e",
       "source": "上海交通大学 · 新闻与论坛"
+    },
+    {
+      "title": "Please Be Seeded: Stained Glass Fruits and Veggies Illuminate Mary Tsai’s Wooden Stools",
+      "url": "https://www.thisiscolossal.com/2026/11/mary-tsai-stained-glass-wooden-stools",
+      "last_seen": "2026-12-01",
+      "content_hash": "8d40d194a2d044",
+      "source": "Colossal · 新兴手工与当代艺术"
+    },
+    {
+      "title": "Journey Through Taipei with a Curator’s Eye",
+      "url": "https://www.thisiscolossal.com/2026/11/journey-through-taipei-with-a-curators-eye",
+      "last_seen": "2026-12-01",
+      "content_hash": "bcd390ad400eb6",
+      "source": "Colossal · 新兴手工与当代艺术"
+    },
+    {
+      "title": "Omens and Otherworldly Phenomena Fill the 16th-Century ‘Book of Miracles’",
+      "url": "https://www.thisiscolossal.com/2026/11/the-book-of-miracles-augsburger-wunderzeichenbuch",
+      "last_seen": "2026-12-01",
+      "content_hash": "1440193ca9d96d",
+      "source": "Colossal · 新兴手工与当代艺术"
+    },
+    {
+      "title": "Granite Docling V2: Compact Vision-Language Models for End-to-End Document Conversion 24 November 30, 2026",
+      "url": "https://huggingface.co/blog/ibm-granite/granite-docling-v2-compact-vision-language-models",
+      "last_seen": "2026-12-01",
+      "content_hash": "797cba17e054cb",
+      "source": "Hugging Face Blog"
+    },
+    {
+      "title": "AutoFA: Towards Targeted AI Improvement 16 November 30, 2026",
+      "url": "https://huggingface.co/blog/nvidia/autofa",
+      "last_seen": "2026-12-01",
+      "content_hash": "a97d4281c7976a",
+      "source": "Hugging Face Blog"
+    },
+    {
+      "title": "People must remain in control of the future Company Nov 30, 2026",
+      "url": "https://openai.com/index/people-must-remain-in-control-of-the-future",
+      "last_seen": "2026-12-01",
+      "content_hash": "9758ce2d0d6ef8",
+      "source": "OpenAI News"
+    },
+    {
+      "title": "才聚交大，Xin向未来！上海交通大学第四届电子信息与集成电路国际青年学者论坛成功举办 2026年12月01日",
+      "url": "https://news.sjtu.edu.cn/zhxw/20261201/228158.html",
+      "last_seen": "2026-12-01",
+      "content_hash": "fc6106e6c3dfc5",
+      "source": "上海交通大学 · 新闻与论坛"
+    },
+    {
+      "title": "市教卫工作党委举行理论学习中心组扩大学习会",
+      "url": "https://edu.sh.gov.cn/xwzx_bsxw/20261201/1c28e0e6ea544903a730879bb3aa5c60.html",
+      "last_seen": "2026-12-01",
+      "content_hash": "629c099bfe1d60",
+      "source": "上海教育 · 特级教师公益课堂"
+    },
+    {
+      "title": "中国共产党复旦大学第十六届委员会第四次全体会议举行",
+      "url": "http://news.fudan.edu.cn/2026/1201/c1247a151356/page.htm",
+      "last_seen": "2026-12-01",
+      "content_hash": "336f929d170dba",
+      "source": "复旦大学 · 通知与学术活动"
     }
   ]
 }
