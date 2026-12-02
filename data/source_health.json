@@ -1,635 +1,635 @@
 {
-  "generated_at": "2026-12-01T19:43:38+08:00",
+  "generated_at": "2026-12-03T02:10:25+08:00",
   "sources": [
     {
       "source": "OpenAI News",
       "url": "https://openai.com/news/",
       "status": "ok",
       "candidate_count": 23,
-      "elapsed_ms": 11856,
+      "elapsed_ms": 11225,
       "error": "",
-      "checked_at": "2026-12-01T19:43:38+08:00"
+      "checked_at": "2026-12-03T02:10:25+08:00"
     },
     {
       "source": "Anthropic News",
       "url": "https://www.anthropic.com/news",
       "status": "ok",
       "candidate_count": 39,
-      "elapsed_ms": 12042,
+      "elapsed_ms": 11659,
       "error": "",
-      "checked_at": "2026-12-01T19:43:38+08:00"
+      "checked_at": "2026-12-03T02:10:25+08:00"
     },
     {
       "source": "Google DeepMind Blog",
       "url": "https://deepmind.google/discover/blog/",
       "status": "ok",
       "candidate_count": 40,
-      "elapsed_ms": 21014,
+      "elapsed_ms": 19030,
       "error": "",
-      "checked_at": "2026-12-01T19:43:38+08:00"
+      "checked_at": "2026-12-03T02:10:25+08:00"
     },
     {
       "source": "Google AI",
       "url": "https://blog.google/innovation-and-ai/",
       "status": "ok",
       "candidate_count": 24,
-      "elapsed_ms": 11818,
+      "elapsed_ms": 10348,
       "error": "",
-      "checked_at": "2026-12-01T19:43:38+08:00"
+      "checked_at": "2026-12-03T02:10:25+08:00"
     },
     {
       "source": "Hugging Face Blog",
       "url": "https://huggingface.co/blog",
       "status": "ok",
       "candidate_count": 33,
-      "elapsed_ms": 11660,
+      "elapsed_ms": 9127,
       "error": "",
-      "checked_at": "2026-12-01T19:43:38+08:00"
+      "checked_at": "2026-12-03T02:10:25+08:00"
     },
     {
       "source": "Runway News",
       "url": "https://runwayml.com/news",
       "status": "ok",
       "candidate_count": 14,
-      "elapsed_ms": 7419,
+      "elapsed_ms": 7651,
       "error": "",
-      "checked_at": "2026-12-01T19:43:38+08:00"
+      "checked_at": "2026-12-03T02:10:25+08:00"
     },
     {
       "source": "Runway Dev Changelog",
       "url": "https://docs.dev.runwayml.com/api-details/api_changelog/",
       "status": "ok",
       "candidate_count": 0,
-      "elapsed_ms": 161,
+      "elapsed_ms": 441,
       "error": "",
-      "checked_at": "2026-12-01T19:43:38+08:00"
+      "checked_at": "2026-12-03T02:10:25+08:00"
     },
     {
       "source": "ElevenLabs Blog",
       "url": "https://elevenlabs.io/blog",
       "status": "ok",
       "candidate_count": 40,
-      "elapsed_ms": 15230,
+      "elapsed_ms": 11818,
       "error": "",
-      "checked_at": "2026-12-01T19:43:38+08:00"
+      "checked_at": "2026-12-03T02:10:25+08:00"
     },
     {
       "source": "Stability AI",
       "url": "https://stability.ai/news-updates",
       "status": "ok",
       "candidate_count": 27,
-      "elapsed_ms": 9962,
+      "elapsed_ms": 9750,
       "error": "",
-      "checked_at": "2026-12-01T19:43:38+08:00"
+      "checked_at": "2026-12-03T02:10:25+08:00"
     },
     {
       "source": "GitHub Blog",
       "url": "https://github.blog/",
       "status": "ok",
-      "candidate_count": 38,
-      "elapsed_ms": 13072,
+      "candidate_count": 24,
+      "elapsed_ms": 9893,
       "error": "",
-      "checked_at": "2026-12-01T19:43:38+08:00"
+      "checked_at": "2026-12-03T02:10:25+08:00"
     },
     {
       "source": "arXiv cs.AI",
       "url": "https://arxiv.org/list/cs.AI/recent",
       "status": "ok",
-      "candidate_count": 21,
-      "elapsed_ms": 7593,
+      "candidate_count": 16,
+      "elapsed_ms": 7474,
       "error": "",
-      "checked_at": "2026-12-01T19:43:38+08:00"
+      "checked_at": "2026-12-03T02:10:25+08:00"
     },
     {
       "source": "arXiv cs.CV",
       "url": "https://arxiv.org/list/cs.CV/recent",
       "status": "ok",
-      "candidate_count": 23,
-      "elapsed_ms": 7766,
+      "candidate_count": 17,
+      "elapsed_ms": 7320,
       "error": "",
-      "checked_at": "2026-12-01T19:43:38+08:00"
+      "checked_at": "2026-12-03T02:10:25+08:00"
     },
     {
       "source": "复旦大学国家发展与智能治理综合实验室 · 学术活动",
       "url": "https://labndig.fudan.edu.cn/events/",
       "status": "ok",
       "candidate_count": 30,
-      "elapsed_ms": 21109,
+      "elapsed_ms": 27235,
       "error": "",
-      "checked_at": "2026-12-01T19:43:38+08:00"
+      "checked_at": "2026-12-03T02:10:25+08:00"
     },
     {
       "source": "复旦大学 · 通知与学术活动",
       "url": "https://www.fudan.edu.cn/",
       "status": "ok",
-      "candidate_count": 20,
-      "elapsed_ms": 17619,
+      "candidate_count": 19,
+      "elapsed_ms": 16459,
       "error": "",
-      "checked_at": "2026-12-01T19:43:38+08:00"
+      "checked_at": "2026-12-03T02:10:25+08:00"
     },
     {
       "source": "上海交通大学 · 新闻与论坛",
       "url": "https://news.sjtu.edu.cn/",
       "status": "ok",
       "candidate_count": 24,
-      "elapsed_ms": 10109,
+      "elapsed_ms": 12650,
       "error": "",
-      "checked_at": "2026-12-01T19:43:38+08:00"
+      "checked_at": "2026-12-03T02:10:25+08:00"
     },
     {
       "source": "上海人工智能实验室 · 科研活动",
       "url": "https://www.shlab.org.cn/event",
       "status": "ok",
       "candidate_count": 5,
-      "elapsed_ms": 5075,
+      "elapsed_ms": 2823,
       "error": "",
-      "checked_at": "2026-12-01T19:43:38+08:00"
+      "checked_at": "2026-12-03T02:10:25+08:00"
     },
     {
       "source": "清华大学人工智能研究院 AIR",
       "url": "https://air.tsinghua.edu.cn/",
       "status": "ok",
       "candidate_count": 16,
-      "elapsed_ms": 7754,
+      "elapsed_ms": 9295,
       "error": "",
-      "checked_at": "2026-12-01T19:43:38+08:00"
+      "checked_at": "2026-12-03T02:10:25+08:00"
     },
     {
       "source": "北京大学人工智能研究院",
       "url": "https://www.ai.pku.edu.cn/",
       "status": "ok",
       "candidate_count": 28,
-      "elapsed_ms": 8185,
+      "elapsed_ms": 8372,
       "error": "",
-      "checked_at": "2026-12-01T19:43:38+08:00"
+      "checked_at": "2026-12-03T02:10:25+08:00"
     },
     {
       "source": "浙江大学人工智能研究所",
       "url": "http://www.cs.zju.edu.cn/csen/27047/list.htm",
       "status": "ok",
       "candidate_count": 0,
-      "elapsed_ms": 2048,
+      "elapsed_ms": 2149,
       "error": "",
-      "checked_at": "2026-12-01T19:43:38+08:00"
+      "checked_at": "2026-12-03T02:10:25+08:00"
     },
     {
       "source": "北京智源人工智能研究院",
       "url": "https://www.baai.ac.cn/",
       "status": "ok",
       "candidate_count": 0,
-      "elapsed_ms": 1738,
+      "elapsed_ms": 1859,
       "error": "",
-      "checked_at": "2026-12-01T19:43:38+08:00"
+      "checked_at": "2026-12-03T02:10:25+08:00"
     },
     {
       "source": "中国科学院自动化研究所",
       "url": "http://www.ia.cas.cn/",
       "status": "ok",
       "candidate_count": 40,
-      "elapsed_ms": 12751,
+      "elapsed_ms": 16582,
       "error": "",
-      "checked_at": "2026-12-01T19:43:38+08:00"
+      "checked_at": "2026-12-03T02:10:25+08:00"
     },
     {
       "source": "WAIC 世界人工智能大会",
       "url": "https://www.worldaic.com.cn/",
       "status": "ok",
       "candidate_count": 0,
-      "elapsed_ms": 1338,
+      "elapsed_ms": 2747,
       "error": "",
-      "checked_at": "2026-12-01T19:43:38+08:00"
+      "checked_at": "2026-12-03T02:10:25+08:00"
     },
     {
       "source": "SIGGRAPH",
       "url": "https://www.siggraph.org/",
       "status": "ok",
       "candidate_count": 0,
-      "elapsed_ms": 35,
+      "elapsed_ms": 208,
       "error": "",
-      "checked_at": "2026-12-01T19:43:38+08:00"
+      "checked_at": "2026-12-03T02:10:25+08:00"
     },
     {
       "source": "CVPR",
       "url": "https://cvpr.thecvf.com/",
       "status": "ok",
       "candidate_count": 7,
-      "elapsed_ms": 847,
+      "elapsed_ms": 1490,
       "error": "",
-      "checked_at": "2026-12-01T19:43:38+08:00"
+      "checked_at": "2026-12-03T02:10:25+08:00"
     },
     {
       "source": "ECCV",
       "url": "https://eccv.ecva.net/",
       "status": "ok",
       "candidate_count": 13,
-      "elapsed_ms": 3203,
+      "elapsed_ms": 3479,
       "error": "",
-      "checked_at": "2026-12-01T19:43:38+08:00"
+      "checked_at": "2026-12-03T02:10:25+08:00"
     },
     {
       "source": "NeurIPS",
       "url": "https://neurips.cc/",
       "status": "ok",
       "candidate_count": 26,
-      "elapsed_ms": 6332,
+      "elapsed_ms": 6827,
       "error": "",
-      "checked_at": "2026-12-01T19:43:38+08:00"
+      "checked_at": "2026-12-03T02:10:25+08:00"
     },
     {
       "source": "ICLR",
       "url": "https://iclr.cc/",
       "status": "ok",
       "candidate_count": 11,
-      "elapsed_ms": 1947,
+      "elapsed_ms": 2536,
       "error": "",
-      "checked_at": "2026-12-01T19:43:38+08:00"
+      "checked_at": "2026-12-03T02:10:25+08:00"
     },
     {
       "source": "ICML",
       "url": "https://icml.cc/",
       "status": "ok",
       "candidate_count": 18,
-      "elapsed_ms": 2542,
+      "elapsed_ms": 3687,
       "error": "",
-      "checked_at": "2026-12-01T19:43:38+08:00"
+      "checked_at": "2026-12-03T02:10:25+08:00"
     },
     {
       "source": "浙江大学大数据研究中心 · 学术报告",
       "url": "https://bcds.zju.edu.cn/xsjz/list.htm",
       "status": "ok",
       "candidate_count": 14,
-      "elapsed_ms": 14196,
+      "elapsed_ms": 13551,
       "error": "",
-      "checked_at": "2026-12-01T19:43:38+08:00"
+      "checked_at": "2026-12-03T02:10:25+08:00"
     },
     {
       "source": "Colossal · 新兴手工与当代艺术",
       "url": "https://www.thisiscolossal.com/",
       "status": "ok",
-      "candidate_count": 22,
-      "elapsed_ms": 3165,
+      "candidate_count": 23,
+      "elapsed_ms": 1893,
       "error": "",
-      "checked_at": "2026-12-01T19:43:38+08:00"
+      "checked_at": "2026-12-03T02:10:25+08:00"
     },
     {
       "source": "Crafts Council · Crafts 手工艺刊物",
       "url": "https://www.craftscouncil.org.uk/stories",
       "status": "ok",
       "candidate_count": 13,
-      "elapsed_ms": 9899,
+      "elapsed_ms": 4771,
       "error": "",
-      "checked_at": "2026-12-01T19:43:38+08:00"
+      "checked_at": "2026-12-03T02:10:25+08:00"
     },
     {
       "source": "American Craft Council · 手工艺报道",
       "url": "https://craftcouncil.org/stories/",
       "status": "ok",
       "candidate_count": 40,
-      "elapsed_ms": 16243,
+      "elapsed_ms": 13859,
       "error": "",
-      "checked_at": "2026-12-01T19:43:38+08:00"
+      "checked_at": "2026-12-03T02:10:25+08:00"
     },
     {
       "source": "上海新国际博览中心 · 展会日程",
       "url": "https://sniec.net/",
       "status": "ok",
       "candidate_count": 5,
-      "elapsed_ms": 2953,
+      "elapsed_ms": 3879,
       "error": "",
-      "checked_at": "2026-12-01T19:43:38+08:00"
+      "checked_at": "2026-12-03T02:10:25+08:00"
     },
     {
       "source": "ART021 · 上海艺术博览会",
       "url": "https://www.art021.org/",
       "status": "ok",
       "candidate_count": 4,
-      "elapsed_ms": 1361,
+      "elapsed_ms": 1638,
       "error": "",
-      "checked_at": "2026-12-01T19:43:38+08:00"
+      "checked_at": "2026-12-03T02:10:25+08:00"
     },
     {
       "source": "上海博物馆 · 展览与公共活动",
       "url": "https://www.shanghaimuseum.cn/",
       "status": "ok",
       "candidate_count": 2,
-      "elapsed_ms": 5299,
+      "elapsed_ms": 4568,
       "error": "",
-      "checked_at": "2026-12-01T19:43:38+08:00"
+      "checked_at": "2026-12-03T02:10:25+08:00"
     },
     {
       "source": "上海自然博物馆 · 临展与教育活动",
       "url": "https://www.snhm.org.cn/",
       "status": "ok",
       "candidate_count": 0,
-      "elapsed_ms": 1177,
+      "elapsed_ms": 1658,
       "error": "",
-      "checked_at": "2026-12-01T19:43:38+08:00"
+      "checked_at": "2026-12-03T02:10:25+08:00"
     },
     {
       "source": "中国航海博物馆 · 展览与讲座",
       "url": "https://www.shmmc.com.cn/",
       "status": "error",
       "candidate_count": 0,
-      "elapsed_ms": 16521,
+      "elapsed_ms": 16565,
       "error": "ConnectionError: HTTPSConnectionPool(host='www.shmmc.com.cn', port=443): Max retries exceeded with url: / (Caused by NewConnectionError(\"HTTPSConnection(host='www.shmmc.com.cn', port=443): Failed to establish a new connection: [Errno 101] Network is unreachable\"))",
-      "checked_at": "2026-12-01T19:43:38+08:00"
+      "checked_at": "2026-12-03T02:10:25+08:00"
     },
     {
       "source": "浙江省博物馆 · 展览与公共教育",
       "url": "https://www.zjmuseum.com.cn/cn/",
       "status": "ok",
       "candidate_count": 0,
-      "elapsed_ms": 1905,
+      "elapsed_ms": 2430,
       "error": "",
-      "checked_at": "2026-12-01T19:43:38+08:00"
+      "checked_at": "2026-12-03T02:10:25+08:00"
     },
     {
       "source": "上海宝龙美术馆 · 当前展览",
       "url": "https://art.powerlongmuseum.com/search.html",
       "status": "ok",
       "candidate_count": 4,
-      "elapsed_ms": 7355,
+      "elapsed_ms": 12632,
       "error": "",
-      "checked_at": "2026-12-01T19:43:38+08:00"
+      "checked_at": "2026-12-03T02:10:25+08:00"
     },
     {
       "source": "上海外滩美术馆 · 展览档案与预告",
       "url": "https://www.rockbundartmuseum.org/archive",
       "status": "ok",
       "candidate_count": 1,
-      "elapsed_ms": 651,
+      "elapsed_ms": 1496,
       "error": "",
-      "checked_at": "2026-12-01T19:43:38+08:00"
+      "checked_at": "2026-12-03T02:10:25+08:00"
     },
     {
       "source": "西岸美术馆 · 西岸官方展览资讯",
       "url": "https://www.westbund.com/cn/index/EVENTS/show_list.html",
       "status": "ok",
       "candidate_count": 0,
-      "elapsed_ms": 1023,
+      "elapsed_ms": 1041,
       "error": "",
-      "checked_at": "2026-12-01T19:43:38+08:00"
+      "checked_at": "2026-12-03T02:10:25+08:00"
     },
     {
       "source": "龙美术馆 · 当前展览",
       "url": "https://www.thelongmuseum.org/en/exhibition-current.html",
       "status": "error",
       "candidate_count": 0,
-      "elapsed_ms": 727,
+      "elapsed_ms": 827,
       "error": "ConnectionError: HTTPSConnectionPool(host='www.thelongmuseum.org', port=443): Max retries exceeded with url: /en/exhibition-current.html (Caused by NewConnectionError(\"HTTPSConnection(host='www.thelongmuseum.org', port=443): Failed to establish a new connection: [Errno 111] Connection refused\"))",
-      "checked_at": "2026-12-01T19:43:38+08:00"
+      "checked_at": "2026-12-03T02:10:25+08:00"
     },
     {
       "source": "上海当代艺术博物馆 · 官方展览与活动",
       "url": "https://www.powerstationofart.com/whats-on",
       "status": "ok",
       "candidate_count": 0,
-      "elapsed_ms": 722,
+      "elapsed_ms": 971,
       "error": "",
-      "checked_at": "2026-12-01T19:43:38+08:00"
+      "checked_at": "2026-12-03T02:10:25+08:00"
     },
     {
       "source": "国家会展中心（上海）· 官方展览排期",
       "url": "https://www.neccsh.com/cecsh/exhibitioninfo/exhibitionlist.jspx?v=1",
       "status": "ok",
       "candidate_count": 1,
-      "elapsed_ms": 4661,
+      "elapsed_ms": 7025,
       "error": "",
-      "checked_at": "2026-12-01T19:43:38+08:00"
+      "checked_at": "2026-12-03T02:10:25+08:00"
     },
     {
       "source": "腾讯混元 3D · 官方开源动态",
       "url": "https://github.com/Tencent/Hunyuan3D-2",
       "status": "ok",
       "candidate_count": 0,
-      "elapsed_ms": 10114,
+      "elapsed_ms": 8557,
       "error": "",
-      "checked_at": "2026-12-01T19:43:38+08:00"
+      "checked_at": "2026-12-03T02:10:25+08:00"
     },
     {
       "source": "Meshy · 产品更新",
       "url": "https://www.meshy.ai/blog/category/product",
       "status": "error",
       "candidate_count": 0,
-      "elapsed_ms": 27,
+      "elapsed_ms": 147,
       "error": "HTTPError: 403 Client Error: Forbidden for url: https://www.meshy.ai/blog/category/product",
-      "checked_at": "2026-12-01T19:43:38+08:00"
+      "checked_at": "2026-12-03T02:10:25+08:00"
     },
     {
       "source": "Meshy · API 更新日志",
       "url": "https://docs.meshy.ai/en/api/changelog",
       "status": "ok",
       "candidate_count": 40,
-      "elapsed_ms": 9204,
+      "elapsed_ms": 8210,
       "error": "",
-      "checked_at": "2026-12-01T19:43:38+08:00"
+      "checked_at": "2026-12-03T02:10:25+08:00"
     },
     {
       "source": "Tripo · 官方动态",
       "url": "https://www.tripo3d.ai/blog",
       "status": "ok",
       "candidate_count": 2,
-      "elapsed_ms": 2910,
+      "elapsed_ms": 2543,
       "error": "",
-      "checked_at": "2026-12-01T19:43:38+08:00"
+      "checked_at": "2026-12-03T02:10:25+08:00"
     },
     {
       "source": "Lovart · 版本更新",
       "url": "https://www.lovart.ai/changelog",
       "status": "ok",
       "candidate_count": 33,
-      "elapsed_ms": 22152,
+      "elapsed_ms": 18897,
       "error": "",
-      "checked_at": "2026-12-01T19:43:38+08:00"
+      "checked_at": "2026-12-03T02:10:25+08:00"
     },
     {
       "source": "Codex · 官方更新日志",
       "url": "https://developers.openai.com/codex/changelog/",
       "status": "ok",
       "candidate_count": 40,
-      "elapsed_ms": 102182,
+      "elapsed_ms": 93859,
       "error": "",
-      "checked_at": "2026-12-01T19:43:38+08:00"
+      "checked_at": "2026-12-03T02:10:25+08:00"
     },
     {
       "source": "Unreal Engine · 官方新闻",
       "url": "https://www.unrealengine.com/news",
       "status": "error",
       "candidate_count": 0,
-      "elapsed_ms": 455,
+      "elapsed_ms": 191,
       "error": "HTTPError: 403 Client Error: Forbidden for url: https://www.unrealengine.com/news",
-      "checked_at": "2026-12-01T19:43:38+08:00"
+      "checked_at": "2026-12-03T02:10:25+08:00"
     },
     {
       "source": "Unity · 官方动态",
       "url": "https://unity.com/blog",
       "status": "ok",
       "candidate_count": 6,
-      "elapsed_ms": 3670,
+      "elapsed_ms": 2859,
       "error": "",
-      "checked_at": "2026-12-01T19:43:38+08:00"
+      "checked_at": "2026-12-03T02:10:25+08:00"
     },
     {
       "source": "Godot · 引擎发布",
       "url": "https://godotengine.org/blog/release/",
       "status": "ok",
       "candidate_count": 0,
-      "elapsed_ms": 3392,
+      "elapsed_ms": 2852,
       "error": "",
-      "checked_at": "2026-12-01T19:43:38+08:00"
+      "checked_at": "2026-12-03T02:10:25+08:00"
     },
     {
       "source": "World Labs · Marble 动态",
       "url": "https://www.worldlabs.ai/blog",
       "status": "ok",
       "candidate_count": 0,
-      "elapsed_ms": 2787,
+      "elapsed_ms": 4309,
       "error": "",
-      "checked_at": "2026-12-01T19:43:38+08:00"
+      "checked_at": "2026-12-03T02:10:25+08:00"
     },
     {
       "source": "字节 Seed · 即梦与豆包模型动态",
       "url": "https://seed.bytedance.com/zh/",
       "status": "ok",
       "candidate_count": 0,
-      "elapsed_ms": 11377,
+      "elapsed_ms": 10646,
       "error": "",
-      "checked_at": "2026-12-01T19:43:38+08:00"
+      "checked_at": "2026-12-03T02:10:25+08:00"
     },
     {
       "source": "DeepSeek · 模型更新日志",
       "url": "https://api-docs.deepseek.com/updates/",
       "status": "ok",
       "candidate_count": 1,
-      "elapsed_ms": 7666,
+      "elapsed_ms": 5480,
       "error": "",
-      "checked_at": "2026-12-01T19:43:38+08:00"
+      "checked_at": "2026-12-03T02:10:25+08:00"
     },
     {
       "source": "MiniMax · 海螺模型动态",
       "url": "https://www.minimax.io/research",
       "status": "ok",
       "candidate_count": 19,
-      "elapsed_ms": 10696,
+      "elapsed_ms": 7622,
       "error": "",
-      "checked_at": "2026-12-01T19:43:38+08:00"
+      "checked_at": "2026-12-03T02:10:25+08:00"
     },
     {
       "source": "LibTV · 官方视频创作平台",
       "url": "https://www.liblib.tv/",
       "status": "ok",
       "candidate_count": 0,
-      "elapsed_ms": 5910,
+      "elapsed_ms": 5705,
       "error": "",
-      "checked_at": "2026-12-01T19:43:38+08:00"
+      "checked_at": "2026-12-03T02:10:25+08:00"
     },
     {
       "source": "杭州图书馆 · 公开讲座与培训",
       "url": "https://www.zjhzlib.cn/hdyg/index.htm",
       "status": "ok",
       "candidate_count": 15,
-      "elapsed_ms": 15423,
+      "elapsed_ms": 13727,
       "error": "",
-      "checked_at": "2026-12-01T19:43:38+08:00"
+      "checked_at": "2026-12-03T02:10:25+08:00"
     },
     {
       "source": "上海图书馆 · 公益讲座",
       "url": "https://www.library.sh.cn/",
       "status": "ok",
       "candidate_count": 0,
-      "elapsed_ms": 7658,
+      "elapsed_ms": 7666,
       "error": "",
-      "checked_at": "2026-12-01T19:43:38+08:00"
+      "checked_at": "2026-12-03T02:10:25+08:00"
     },
     {
       "source": "上海教育 · 特级教师公益课堂",
       "url": "https://edu.sh.gov.cn/xwzx_bsxw/",
       "status": "ok",
       "candidate_count": 22,
-      "elapsed_ms": 19443,
+      "elapsed_ms": 18112,
       "error": "",
-      "checked_at": "2026-12-01T19:43:38+08:00"
+      "checked_at": "2026-12-03T02:10:25+08:00"
     },
     {
       "source": "Unity 中国 · 开发者线下活动",
       "url": "https://developer.unity.cn/",
       "status": "ok",
       "candidate_count": 0,
-      "elapsed_ms": 4523,
+      "elapsed_ms": 3196,
       "error": "",
-      "checked_at": "2026-12-01T19:43:38+08:00"
+      "checked_at": "2026-12-03T02:10:25+08:00"
     },
     {
       "source": "Epic Games · Unreal Fest 官方排期",
       "url": "https://www.unrealengine.com/unreal-fest?lang=zh-CN",
       "status": "error",
       "candidate_count": 0,
-      "elapsed_ms": 381,
+      "elapsed_ms": 693,
       "error": "HTTPError: 403 Client Error: Forbidden for url: https://www.unrealengine.com/unreal-fest?lang=zh-CN",
-      "checked_at": "2026-12-01T19:43:38+08:00"
+      "checked_at": "2026-12-03T02:10:25+08:00"
     },
     {
       "source": "CGS · 中国游戏研究双城年会",
       "url": "https://cgs.caacosmos.com/",
       "status": "error",
       "candidate_count": 0,
-      "elapsed_ms": 1377,
+      "elapsed_ms": 1247,
       "error": "SSLError: HTTPSConnectionPool(host='cgs.caacosmos.com', port=443): Max retries exceeded with url: / (Caused by SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1011)')))",
-      "checked_at": "2026-12-01T19:43:38+08:00"
+      "checked_at": "2026-12-03T02:10:25+08:00"
     },
     {
       "source": "浙江省游戏行业协会 · 会展活动",
       "url": "https://www.zjgia.org.cn/pic.aspx?classid=183",
       "status": "error",
       "candidate_count": 0,
-      "elapsed_ms": 4446,
+      "elapsed_ms": 2079,
       "error": "HTTPError: 404 Client Error: Not Found for url: https://www.zjgia.org.cn/pic.aspx?classid=183",
-      "checked_at": "2026-12-01T19:43:38+08:00"
+      "checked_at": "2026-12-03T02:10:25+08:00"
     },
     {
       "source": "ChinaJoy · 游戏行业展会与论坛",
       "url": "https://chinajoy.net/",
       "status": "ok",
       "candidate_count": 0,
-      "elapsed_ms": 1437,
+      "elapsed_ms": 1442,
       "error": "",
-      "checked_at": "2026-12-01T19:43:38+08:00"
+      "checked_at": "2026-12-03T02:10:25+08:00"
     },
     {
       "source": "国家会展中心（上海）· 官方活动排期",
       "url": "https://www.neccsh.com/cecsh/exhibitioninfo/exhibitionlist.jspx?v=1&channelIdStr=204",
       "status": "ok",
       "candidate_count": 1,
-      "elapsed_ms": 6660,
+      "elapsed_ms": 6057,
       "error": "",
-      "checked_at": "2026-12-01T19:43:38+08:00"
+      "checked_at": "2026-12-03T02:10:25+08:00"
     },
     {
       "source": "上海博物馆 · 官方活动预约",
       "url": "https://events.shanghaimuseum.net/sheduplatform/activityOut/out/activityPage",
       "status": "ok",
       "candidate_count": 0,
-      "elapsed_ms": 1710,
+      "elapsed_ms": 1240,
       "error": "",
-      "checked_at": "2026-12-01T19:43:38+08:00"
+      "checked_at": "2026-12-03T02:10:25+08:00"
     },
     {
       "source": "上海博物馆 · 当前特别展览",
       "url": "https://www.shanghaimuseum.cn/mu/frontend/pg/display/offline-exhibit",
       "status": "ok",
       "candidate_count": 0,
-      "elapsed_ms": 2226,
+      "elapsed_ms": 1570,
       "error": "",
-      "checked_at": "2026-12-01T19:43:38+08:00"
+      "checked_at": "2026-12-03T02:10:25+08:00"
     },
     {
       "source": "OpenAI · 官方 X",
       "url": "https://x.com/OpenAI",
       "status": "error",
       "candidate_count": 0,
-      "elapsed_ms": 52,
+      "elapsed_ms": 26,
       "error": "RuntimeError: 未配置 X API 授权；使用该机构官网备用来源",
-      "checked_at": "2026-12-01T19:43:38+08:00"
+      "checked_at": "2026-12-03T02:10:25+08:00"
     },
     {
       "source": "Google · 官方 X",
@@ -638,7 +638,7 @@
       "candidate_count": 0,
       "elapsed_ms": 0,
       "error": "RuntimeError: 未配置 X API 授权；使用该机构官网备用来源",
-      "checked_at": "2026-12-01T19:43:38+08:00"
+      "checked_at": "2026-12-03T02:10:25+08:00"
     },
     {
       "source": "Google DeepMind · 官方 X",
@@ -647,7 +647,7 @@
       "candidate_count": 0,
       "elapsed_ms": 0,
       "error": "RuntimeError: 未配置 X API 授权；使用该机构官网备用来源",
-      "checked_at": "2026-12-01T19:43:38+08:00"
+      "checked_at": "2026-12-03T02:10:25+08:00"
     },
     {
       "source": "Claude · 官方 X",
@@ -656,7 +656,7 @@
       "candidate_count": 0,
       "elapsed_ms": 0,
       "error": "RuntimeError: 未配置 X API 授权；使用该机构官网备用来源",
-      "checked_at": "2026-12-01T19:43:38+08:00"
+      "checked_at": "2026-12-03T02:10:25+08:00"
     },
     {
       "source": "Anthropic · 官方 X",
@@ -665,7 +665,7 @@
       "candidate_count": 0,
       "elapsed_ms": 0,
       "error": "RuntimeError: 未配置 X API 授权；使用该机构官网备用来源",
-      "checked_at": "2026-12-01T19:43:38+08:00"
+      "checked_at": "2026-12-03T02:10:25+08:00"
     },
     {
       "source": "Meta AI · 官方 X",
@@ -674,16 +674,16 @@
       "candidate_count": 0,
       "elapsed_ms": 0,
       "error": "RuntimeError: 未配置 X API 授权；使用该机构官网备用来源",
-      "checked_at": "2026-12-01T19:43:38+08:00"
+      "checked_at": "2026-12-03T02:10:25+08:00"
     },
     {
       "source": "Meta AI · 官方更新",
       "url": "https://ai.meta.com/blog/",
       "status": "ok",
       "candidate_count": 0,
-      "elapsed_ms": 10983,
+      "elapsed_ms": 13302,
       "error": "",
-      "checked_at": "2026-12-01T19:43:38+08:00"
+      "checked_at": "2026-12-03T02:10:25+08:00"
     },
     {
       "source": "Midjourney · 官方 X",
@@ -692,16 +692,16 @@
       "candidate_count": 0,
       "elapsed_ms": 0,
       "error": "RuntimeError: 未配置 X API 授权；使用该机构官网备用来源",
-      "checked_at": "2026-12-01T19:43:38+08:00"
+      "checked_at": "2026-12-03T02:10:25+08:00"
     },
     {
       "source": "Midjourney · 官方更新",
       "url": "https://updates.midjourney.com/",
       "status": "ok",
       "candidate_count": 0,
-      "elapsed_ms": 1222,
+      "elapsed_ms": 521,
       "error": "",
-      "checked_at": "2026-12-01T19:43:38+08:00"
+      "checked_at": "2026-12-03T02:10:25+08:00"
     },
     {
       "source": "Runway · 官方 X",
@@ -710,16 +710,16 @@
       "candidate_count": 0,
       "elapsed_ms": 0,
       "error": "RuntimeError: 未配置 X API 授权；使用该机构官网备用来源",
-      "checked_at": "2026-12-01T19:43:38+08:00"
+      "checked_at": "2026-12-03T02:10:25+08:00"
     },
     {
       "source": "Runway · 官方更新",
       "url": "https://runway.com/news",
       "status": "ok",
       "candidate_count": 0,
-      "elapsed_ms": 6192,
+      "elapsed_ms": 5631,
       "error": "",
-      "checked_at": "2026-12-01T19:43:38+08:00"
+      "checked_at": "2026-12-03T02:10:25+08:00"
     },
     {
       "source": "DeepSeek · 官方 X",
@@ -728,16 +728,16 @@
       "candidate_count": 0,
       "elapsed_ms": 0,
       "error": "RuntimeError: 未配置 X API 授权；使用该机构官网备用来源",
-      "checked_at": "2026-12-01T19:43:38+08:00"
+      "checked_at": "2026-12-03T02:10:25+08:00"
     },
     {
       "source": "DeepSeek · 官方更新",
       "url": "https://api-docs.deepseek.com/updates",
       "status": "ok",
       "candidate_count": 2,
-      "elapsed_ms": 21578,
+      "elapsed_ms": 8693,
       "error": "",
-      "checked_at": "2026-12-01T19:43:38+08:00"
+      "checked_at": "2026-12-03T02:10:25+08:00"
     },
     {
       "source": "Qwen · 官方 X",
@@ -746,52 +746,52 @@
       "candidate_count": 0,
       "elapsed_ms": 0,
       "error": "RuntimeError: 未配置 X API 授权；使用该机构官网备用来源",
-      "checked_at": "2026-12-01T19:43:38+08:00"
+      "checked_at": "2026-12-03T02:10:25+08:00"
     },
     {
       "source": "Qwen · 官方更新",
       "url": "https://qwenlm.github.io/blog/",
       "status": "ok",
       "candidate_count": 0,
-      "elapsed_ms": 1884,
+      "elapsed_ms": 1879,
       "error": "",
-      "checked_at": "2026-12-01T19:43:38+08:00"
+      "checked_at": "2026-12-03T02:10:25+08:00"
     },
     {
       "source": "浦东图书馆 · 官方讲座",
       "url": "https://libdiscover.pudong.gov.cn/",
       "status": "ok",
       "candidate_count": 0,
-      "elapsed_ms": 1465,
+      "elapsed_ms": 1873,
       "error": "",
-      "checked_at": "2026-12-01T19:43:38+08:00"
+      "checked_at": "2026-12-03T02:10:25+08:00"
     },
     {
       "source": "普陀区图书馆 · 官方讲座",
       "url": "https://www.shanghai.gov.cn/nw17239/20260929/63b0648ee7764da7a4f9be4f74a409e0.html",
       "status": "ok",
       "candidate_count": 0,
-      "elapsed_ms": 1886,
+      "elapsed_ms": 1251,
       "error": "",
-      "checked_at": "2026-12-01T19:43:38+08:00"
+      "checked_at": "2026-12-03T02:10:25+08:00"
     },
     {
       "source": "杭州图书馆 · 少儿分馆 · 官方讲座",
       "url": "https://www.zjhzlib.cn/hdyghz/8176.htm",
       "status": "ok",
       "candidate_count": 0,
-      "elapsed_ms": 3366,
+      "elapsed_ms": 4164,
       "error": "",
-      "checked_at": "2026-12-01T19:43:38+08:00"
+      "checked_at": "2026-12-03T02:10:25+08:00"
     },
     {
       "source": "浙江图书馆 · 官方讲座",
       "url": "https://www.zjlib.cn/activity",
       "status": "ok",
       "candidate_count": 0,
-      "elapsed_ms": 17638,
+      "elapsed_ms": 18097,
       "error": "",
-      "checked_at": "2026-12-01T19:43:38+08:00"
+      "checked_at": "2026-12-03T02:10:25+08:00"
     },
     {
       "source": "Demis Hassabis · 专家分享",
@@ -800,7 +800,7 @@
       "candidate_count": 0,
       "elapsed_ms": 0,
       "error": "RuntimeError: 未配置 X API 授权；使用该机构官网备用来源",
-      "checked_at": "2026-12-01T19:43:38+08:00"
+      "checked_at": "2026-12-03T02:10:25+08:00"
     },
     {
       "source": "Geoffrey Hinton · 专家分享",
@@ -809,16 +809,16 @@
       "candidate_count": 0,
       "elapsed_ms": 0,
       "error": "RuntimeError: 未配置 X API 授权；使用该机构官网备用来源",
-      "checked_at": "2026-12-01T19:43:38+08:00"
+      "checked_at": "2026-12-03T02:10:25+08:00"
     },
     {
       "source": "Geoffrey Hinton · 官方文章与研究",
       "url": "https://www.cs.toronto.edu/~hinton/",
       "status": "ok",
       "candidate_count": 9,
-      "elapsed_ms": 4414,
+      "elapsed_ms": 3363,
       "error": "",
-      "checked_at": "2026-12-01T19:43:38+08:00"
+      "checked_at": "2026-12-03T02:10:25+08:00"
     },
     {
       "source": "Yann LeCun · 专家分享",
@@ -827,16 +827,16 @@
       "candidate_count": 0,
       "elapsed_ms": 0,
       "error": "RuntimeError: 未配置 X API 授权；使用该机构官网备用来源",
-      "checked_at": "2026-12-01T19:43:38+08:00"
+      "checked_at": "2026-12-03T02:10:25+08:00"
     },
     {
       "source": "Yann LeCun · 官方文章与研究",
       "url": "https://yann.lecun.org/",
       "status": "error",
       "candidate_count": 0,
-      "elapsed_ms": 116,
+      "elapsed_ms": 231,
       "error": "ConnectionError: HTTPSConnectionPool(host='yann.lecun.org', port=443): Max retries exceeded with url: / (Caused by NewConnectionError(\"HTTPSConnection(host='yann.lecun.org', port=443): Failed to establish a new connection: [Errno 111] Connection refused\"))",
-      "checked_at": "2026-12-01T19:43:38+08:00"
+      "checked_at": "2026-12-03T02:10:25+08:00"
     },
     {
       "source": "Yoshua Bengio · 专家分享",
@@ -845,16 +845,16 @@
       "candidate_count": 0,
       "elapsed_ms": 0,
       "error": "RuntimeError: 未配置 X API 授权；使用该机构官网备用来源",
-      "checked_at": "2026-12-01T19:43:38+08:00"
+      "checked_at": "2026-12-03T02:10:25+08:00"
     },
     {
       "source": "Yoshua Bengio · 官方文章与研究",
       "url": "https://yoshuabengio.org/",
       "status": "ok",
       "candidate_count": 18,
-      "elapsed_ms": 8301,
+      "elapsed_ms": 6395,
       "error": "",
-      "checked_at": "2026-12-01T19:43:38+08:00"
+      "checked_at": "2026-12-03T02:10:25+08:00"
     },
     {
       "source": "Andrej Karpathy · 专家分享",
@@ -863,16 +863,16 @@
       "candidate_count": 0,
       "elapsed_ms": 0,
       "error": "RuntimeError: 未配置 X API 授权；使用该机构官网备用来源",
-      "checked_at": "2026-12-01T19:43:38+08:00"
+      "checked_at": "2026-12-03T02:10:25+08:00"
     },
     {
       "source": "Andrej Karpathy · 官方文章与研究",
       "url": "https://karpathy.bearblog.dev/",
       "status": "ok",
       "candidate_count": 1,
-      "elapsed_ms": 981,
+      "elapsed_ms": 989,
       "error": "",
-      "checked_at": "2026-12-01T19:43:38+08:00"
+      "checked_at": "2026-12-03T02:10:25+08:00"
     },
     {
       "source": "吴恩达 Andrew Ng · 专家分享",
@@ -881,16 +881,16 @@
       "candidate_count": 0,
       "elapsed_ms": 0,
       "error": "RuntimeError: 未配置 X API 授权；使用该机构官网备用来源",
-      "checked_at": "2026-12-01T19:43:38+08:00"
+      "checked_at": "2026-12-03T02:10:25+08:00"
     },
     {
       "source": "吴恩达 Andrew Ng · 官方文章与研究",
       "url": "https://www.andrewng.org/writing/",
       "status": "ok",
       "candidate_count": 2,
-      "elapsed_ms": 1687,
+      "elapsed_ms": 1149,
       "error": "",
-      "checked_at": "2026-12-01T19:43:38+08:00"
+      "checked_at": "2026-12-03T02:10:25+08:00"
     },
     {
       "source": "Jim Fan · 专家分享",
@@ -899,16 +899,16 @@
       "candidate_count": 0,
       "elapsed_ms": 0,
       "error": "RuntimeError: 未配置 X API 授权；使用该机构官网备用来源",
-      "checked_at": "2026-12-01T19:43:38+08:00"
+      "checked_at": "2026-12-03T02:10:25+08:00"
     },
     {
       "source": "Jim Fan · 官方文章与研究",
       "url": "https://jimfan.me/",
       "status": "ok",
       "candidate_count": 36,
-      "elapsed_ms": 11136,
+      "elapsed_ms": 11199,
       "error": "",
-      "checked_at": "2026-12-01T19:43:38+08:00"
+      "checked_at": "2026-12-03T02:10:25+08:00"
     },
     {
       "source": "Lex Fridman · 专家分享",
@@ -917,151 +917,151 @@
       "candidate_count": 0,
       "elapsed_ms": 0,
       "error": "RuntimeError: 未配置 X API 授权；使用该机构官网备用来源",
-      "checked_at": "2026-12-01T19:43:38+08:00"
+      "checked_at": "2026-12-03T02:10:25+08:00"
     },
     {
       "source": "Lex Fridman · 官方文章与研究",
       "url": "https://lexfridman.com/podcast/",
       "status": "ok",
       "candidate_count": 40,
-      "elapsed_ms": 61509,
+      "elapsed_ms": 55079,
       "error": "",
-      "checked_at": "2026-12-01T19:43:38+08:00"
+      "checked_at": "2026-12-03T02:10:25+08:00"
     },
     {
       "source": "ComfyUI · 绘画动态",
       "url": "https://blog.comfy.org/",
       "status": "ok",
       "candidate_count": 0,
-      "elapsed_ms": 313,
+      "elapsed_ms": 486,
       "error": "",
-      "checked_at": "2026-12-01T19:43:38+08:00"
+      "checked_at": "2026-12-03T02:10:25+08:00"
     },
     {
       "source": "ModelScope · 绘画动态",
       "url": "https://www.modelscope.cn/",
       "status": "ok",
       "candidate_count": 0,
-      "elapsed_ms": 2695,
+      "elapsed_ms": 2440,
       "error": "",
-      "checked_at": "2026-12-01T19:43:38+08:00"
+      "checked_at": "2026-12-03T02:10:25+08:00"
     },
     {
       "source": "Black Forest Labs · 绘画动态",
       "url": "https://bfl.ai/blog",
       "status": "ok",
       "candidate_count": 20,
-      "elapsed_ms": 7570,
+      "elapsed_ms": 8459,
       "error": "",
-      "checked_at": "2026-12-01T19:43:38+08:00"
+      "checked_at": "2026-12-03T02:10:25+08:00"
     },
     {
       "source": "Adobe · 绘画动态",
       "url": "https://blog.adobe.com/en/topics/creative-cloud",
       "status": "ok",
       "candidate_count": 1,
-      "elapsed_ms": 651,
+      "elapsed_ms": 434,
       "error": "",
-      "checked_at": "2026-12-01T19:43:38+08:00"
+      "checked_at": "2026-12-03T02:10:25+08:00"
     },
     {
       "source": "Civitai · 绘画动态",
       "url": "https://civitai.com/articles",
       "status": "ok",
       "candidate_count": 3,
-      "elapsed_ms": 1203,
+      "elapsed_ms": 1738,
       "error": "",
-      "checked_at": "2026-12-01T19:43:38+08:00"
+      "checked_at": "2026-12-03T02:10:25+08:00"
     },
     {
       "source": "LiblibAI · 绘画动态",
       "url": "https://www.liblib.art/",
       "status": "ok",
       "candidate_count": 0,
-      "elapsed_ms": 1059,
+      "elapsed_ms": 1750,
       "error": "",
-      "checked_at": "2026-12-01T19:43:38+08:00"
+      "checked_at": "2026-12-03T02:10:25+08:00"
     },
     {
       "source": "Runway 教程 · 视频生成",
       "url": "https://help.runwayml.com/hc/en-us/articles/46974685288467-Creating-with-Gen-4-5",
       "status": "ok",
       "candidate_count": 1,
-      "elapsed_ms": 176,
+      "elapsed_ms": 523,
       "error": "",
-      "checked_at": "2026-12-01T19:43:38+08:00"
+      "checked_at": "2026-12-03T02:10:25+08:00"
     },
     {
       "source": "ByteDance Seed · 视频生成",
       "url": "https://seed.bytedance.com/en/blog_list/visual",
       "status": "ok",
       "candidate_count": 6,
-      "elapsed_ms": 5846,
+      "elapsed_ms": 4709,
       "error": "",
-      "checked_at": "2026-12-01T19:43:38+08:00"
+      "checked_at": "2026-12-03T02:10:25+08:00"
     },
     {
       "source": "Seedance · 视频生成",
       "url": "https://seed.bytedance.com/zh/blog/official-launch-of-seedance-2-0",
       "status": "ok",
       "candidate_count": 1,
-      "elapsed_ms": 1942,
+      "elapsed_ms": 2196,
       "error": "",
-      "checked_at": "2026-12-01T19:43:38+08:00"
+      "checked_at": "2026-12-03T02:10:25+08:00"
     },
     {
       "source": "Kling 可灵 AI · 视频生成",
       "url": "https://klingai.com/",
       "status": "ok",
       "candidate_count": 36,
-      "elapsed_ms": 22377,
+      "elapsed_ms": 21171,
       "error": "",
-      "checked_at": "2026-12-01T19:43:38+08:00"
+      "checked_at": "2026-12-03T02:10:25+08:00"
     },
     {
       "source": "快手官方动态 · 视频生成",
       "url": "https://ir.kuaishou.com/news-events/company-news/",
       "status": "error",
       "candidate_count": 0,
-      "elapsed_ms": 312,
+      "elapsed_ms": 257,
       "error": "HTTPError: 403 Client Error: Forbidden for url: https://ir.kuaishou.com/news-events/company-news/",
-      "checked_at": "2026-12-01T19:43:38+08:00"
+      "checked_at": "2026-12-03T02:10:25+08:00"
     },
     {
       "source": "Pika · 视频生成",
       "url": "https://pika.art/blog",
       "status": "ok",
       "candidate_count": 40,
-      "elapsed_ms": 28957,
+      "elapsed_ms": 24306,
       "error": "",
-      "checked_at": "2026-12-01T19:43:38+08:00"
+      "checked_at": "2026-12-03T02:10:25+08:00"
     },
     {
       "source": "Adobe Firefly 教程 · 视频生成",
       "url": "https://helpx.adobe.com/firefly/web/work-with-audio-and-video/work-with-video/generate-videos-using-images.html",
       "status": "ok",
       "candidate_count": 1,
-      "elapsed_ms": 482,
+      "elapsed_ms": 148,
       "error": "",
-      "checked_at": "2026-12-01T19:43:38+08:00"
+      "checked_at": "2026-12-03T02:10:25+08:00"
     },
     {
       "source": "HeyGen · 视频生成",
       "url": "https://www.heygen.com/blog",
       "status": "ok",
       "candidate_count": 40,
-      "elapsed_ms": 19137,
+      "elapsed_ms": 15818,
       "error": "",
-      "checked_at": "2026-12-01T19:43:38+08:00"
+      "checked_at": "2026-12-03T02:10:25+08:00"
     },
     {
       "source": "ComfyUI Docs · 视频生成",
       "url": "https://docs.comfy.org/",
       "status": "ok",
       "candidate_count": 31,
-      "elapsed_ms": 12113,
+      "elapsed_ms": 12519,
       "error": "",
-      "checked_at": "2026-12-01T19:43:38+08:00"
+      "checked_at": "2026-12-03T02:10:25+08:00"
     }
   ]
 }

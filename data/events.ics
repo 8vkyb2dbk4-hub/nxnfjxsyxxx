@@ -3,80 +3,53 @@ VERSION:2.0
 PRODID:-//AI Frontier Daily//CN
 CALSCALE:GREGORIAN
 BEGIN:VEVENT
-UID:933d8cc05efb88@ai-brief
-DTSTAMP:20261201T114338Z
-DTSTART;VALUE=DATE:20261201
-DTEND;VALUE=DATE:20261202
-SUMMARY:才聚交大，Xin向未来！上海交通大学第四届电子信息与集成电路国际青年学者论坛成功举办 2026年12月01日
-DESCRIPTION:11月27日，上海交通大学集成电路学院（信息与电子工程学院）第四届电子信息与集成电路国际青年学者论坛在闵行校区成功举办。本次论坛汇聚海内外近20名优秀青年学者，采取线上线下相结合的形式，搭建前沿学术对话桥梁，为青年科研人才了解学院学科生态、探寻科研协作契机、共话领域发展新方向创造交流平台。论坛开幕式由学院党委副书记丁良辉主持。 https://news.sjtu.edu.cn/zhxw/20261201/228158.html
-LOCATION:
-END:VEVENT
-BEGIN:VEVENT
-UID:23872c71eb99fa@ai-brief
-DTSTAMP:20261201T114338Z
-DTSTART;VALUE=DATE:20261201
-DTEND;VALUE=DATE:20261202
-SUMMARY:市教卫工作党委举行理论学习中心组扩大学习会
-DESCRIPTION:12月1日，市教卫工作党委举行理论学习中心组扩大学习会，深入学习习近平总书记关于一体推进教育科技人才发展的重要论述，贯彻落实教育发展“十五五”规划有关重要部署，学习把握国内外科技创新、产业变革前沿动态。市教卫工作党委书记江帆主持学习会并讲话。第二十届中央候补委员、中国科学院院士、上海科技大学党委书记李儒新围绕一体推进教育科技人才发展的重要意义和高校实践作辅导报告。 https://edu.sh.gov.cn/xwzx_bsxw/20261201/1c28e0e6ea544903a730879bb3aa5c60.html
-LOCATION:
-END:VEVENT
-BEGIN:VEVENT
-UID:b554191e77abd6@ai-brief
-DTSTAMP:20261201T114338Z
-DTSTART;VALUE=DATE:20261201
-DTEND;VALUE=DATE:20261202
-SUMMARY:中国共产党复旦大学第十六届委员会第四次全体会议举行
-DESCRIPTION:11月30日，中国共产党复旦大学第十六届委员会召开第四次全体会议，审议通过了《复旦大学发展“十五五”规划》（以下简称《规划》）。校党委书记裘新主持会议并讲话，校长金力就《规划》起草情况作说明。 http://news.fudan.edu.cn/2026/1201/c1247a151356/page.htm
-LOCATION:
-END:VEVENT
-BEGIN:VEVENT
-UID:28b95aebf056a6@ai-brief
-DTSTAMP:20261201T114338Z
-DTSTART;VALUE=DATE:20261203
-DTEND;VALUE=DATE:20261206
-SUMMARY:Private Label Fair Asia
-DESCRIPTION:官方场馆日程：2026-12-03 至 2026-12-05，地点为上海新国际博览中心。参观票务及资格请查看主办方通知。 https://sniec.net/visit_exhibition.php?month=2026-12&exhibition_id=2913
+UID:21939ba2eb3d30@ai-brief
+DTSTAMP:20261202T181025Z
+DTSTART;VALUE=DATE:20261209
+DTEND;VALUE=DATE:20261212
+SUMMARY:23 th Asia Thermal Insulation Material and Energy-saving Technology Exhibition/Asia Green Factory Design， Construction & Facility Conference & Exhibition/Shanghai Clean technology and Equipment Exhibition
+DESCRIPTION:官方场馆日程：2026-12-09 至 2026-12-11，地点为上海新国际博览中心。参观票务及资格请查看主办方通知。 https://sniec.net/visit_exhibition.php?month=2026-12&exhibition_id=2921
 LOCATION:上海
 END:VEVENT
 BEGIN:VEVENT
-UID:f6021a9cf9058c@ai-brief
-DTSTAMP:20261201T114338Z
-DTSTART;VALUE=DATE:20261203
-DTEND;VALUE=DATE:20261206
-SUMMARY:MTM Expo Shanghai / 27th Shanghai International Metallurgical Industry Exhibition / 13th Shanghai International Refractory Exhibition / China International Thermal Technology and Industrial Furnace Exhibition
-DESCRIPTION:官方场馆日程：2026-12-03 至 2026-12-05，地点为上海新国际博览中心。参观票务及资格请查看主办方通知。 https://sniec.net/visit_exhibition.php?month=2026-12&exhibition_id=2914
+UID:dbf1c46b866c1c@ai-brief
+DTSTAMP:20261202T181025Z
+DTSTART;VALUE=DATE:20261209
+DTEND;VALUE=DATE:20261212
+SUMMARY:17th Shanghai International Thermal Management Materials Technology Expo 2026/8th Shanghai International Data Center Liquid Cooling Technology Exhibition 2026
+DESCRIPTION:官方场馆日程：2026-12-09 至 2026-12-11，地点为上海新国际博览中心。参观票务及资格请查看主办方通知。 https://sniec.net/visit_exhibition.php?month=2026-12&exhibition_id=2829
 LOCATION:上海
 END:VEVENT
 BEGIN:VEVENT
-UID:ba3b73e3900532@ai-brief
-DTSTAMP:20261201T114338Z
-DTSTART;VALUE=DATE:20261203
-DTEND;VALUE=DATE:20261206
-SUMMARY:MTM Expo Shanghai/ 17th Shanghai International Steel Pipe Exhibition / Shanghai International Alloy Materials Exhibition / Shanghai International Metal Wire Exhibition
-DESCRIPTION:官方场馆日程：2026-12-03 至 2026-12-05，地点为上海新国际博览中心。参观票务及资格请查看主办方通知。 https://sniec.net/visit_exhibition.php?month=2026-12&exhibition_id=2915
+UID:cba4ed0b8e546f@ai-brief
+DTSTAMP:20261202T181025Z
+DTSTART;VALUE=DATE:20261209
+DTEND;VALUE=DATE:20261212
+SUMMARY:Shanghai Evaporation & Crystallization Technology & Equipment Exhibition/The Shanghai Waste Incineration Power Generation Exhibition/Shanghai Waste Treatme/Shanghai International Exhibition on the Heat Pump Distillationnt & Resource Utilization Exhibition/
+DESCRIPTION:官方场馆日程：2026-12-09 至 2026-12-11，地点为上海新国际博览中心。参观票务及资格请查看主办方通知。 https://sniec.net/visit_exhibition.php?month=2026-12&exhibition_id=2918
 LOCATION:上海
 END:VEVENT
 BEGIN:VEVENT
-UID:3ac816dca18952@ai-brief
-DTSTAMP:20261201T114338Z
-DTSTART;VALUE=DATE:20261203
-DTEND;VALUE=DATE:20261206
-SUMMARY:CDCE International Data Center and Cloud Computing Industry Expo / Green Smart Computing Center and Computing Power Industry Expo
-DESCRIPTION:官方场馆日程：2026-12-03 至 2026-12-05，地点为上海新国际博览中心。参观票务及资格请查看主办方通知。 https://sniec.net/visit_exhibition.php?month=2026-12&exhibition_id=2910
+UID:1e84a4314b84ce@ai-brief
+DTSTAMP:20261202T181025Z
+DTSTART;VALUE=DATE:20261209
+DTEND;VALUE=DATE:20261212
+SUMMARY:The 15th Shanghai International Bus Exhibition
+DESCRIPTION:官方场馆日程：2026-12-09 至 2026-12-11，地点为上海新国际博览中心。参观票务及资格请查看主办方通知。 https://sniec.net/visit_exhibition.php?month=2026-12&exhibition_id=2925
 LOCATION:上海
 END:VEVENT
 BEGIN:VEVENT
-UID:f7951c347b627b@ai-brief
-DTSTAMP:20261201T114338Z
-DTSTART;VALUE=DATE:20261203
-DTEND;VALUE=DATE:20261206
-SUMMARY:The 33rd China International Electric Power Equipment and Technology Exhibition
-DESCRIPTION:官方场馆日程：2026-12-03 至 2026-12-05，地点为上海新国际博览中心。参观票务及资格请查看主办方通知。 https://sniec.net/visit_exhibition.php?month=2026-12&exhibition_id=2911
+UID:a8f1cf4b1b72db@ai-brief
+DTSTAMP:20261202T181025Z
+DTSTART;VALUE=DATE:20261209
+DTEND;VALUE=DATE:20261212
+SUMMARY:Interfoam China
+DESCRIPTION:官方场馆日程：2026-12-09 至 2026-12-11，地点为上海新国际博览中心。参观票务及资格请查看主办方通知。 https://sniec.net/visit_exhibition.php?month=2026-12&exhibition_id=2912
 LOCATION:上海
 END:VEVENT
 BEGIN:VEVENT
 UID:shm-E00004245@ai-brief
-DTSTAMP:20261201T114338Z
+DTSTAMP:20261202T181025Z
 DTSTART;VALUE=DATE:20260617
 DTEND;VALUE=DATE:20270223
 SUMMARY:暂得之乐：暂得楼捐赠明清瓷器展
@@ -85,7 +58,7 @@ LOCATION:上海
 END:VEVENT
 BEGIN:VEVENT
 UID:shm-E00004238@ai-brief
-DTSTAMP:20261201T114338Z
+DTSTAMP:20261202T181025Z
 DTSTART;VALUE=DATE:20260709
 DTEND;VALUE=DATE:20271115
 SUMMARY:世界树之巅：美洲古代文明大展
@@ -94,7 +67,7 @@ LOCATION:上海
 END:VEVENT
 BEGIN:VEVENT
 UID:shm-E00004251@ai-brief
-DTSTAMP:20261201T114338Z
+DTSTAMP:20261202T181025Z
 DTSTART;VALUE=DATE:20260923
 DTEND;VALUE=DATE:20270119
 SUMMARY:金冠之下：新罗文物精华展
@@ -103,16 +76,16 @@ LOCATION:上海
 END:VEVENT
 BEGIN:VEVENT
 UID:4239aa8dc1b2ef@ai-brief
-DTSTAMP:20261201T114338Z
+DTSTAMP:20261202T181025Z
 DTSTART;VALUE=DATE:20261001
 DTEND;VALUE=DATE:20270406
 SUMMARY:快乐公式·史莱姆感官漫游记
-DESCRIPTION:官方展期：2026-10-01 至 2027-04-05。场馆：上海宝龙美术馆。 https://art.powerlongmuseum.com/exhibition_detail/140.html
+DESCRIPTION:快乐公式·史莱姆感官漫游记，展期 2026-10-01 至 2027-04-05。开放日、票务与入场条件以馆方最新通知为准。 https://art.powerlongmuseum.com/exhibition_detail/140.html
 LOCATION:上海
 END:VEVENT
 BEGIN:VEVENT
 UID:3ecca9f43d3375@ai-brief
-DTSTAMP:20261201T114338Z
+DTSTAMP:20261202T181025Z
 DTSTART;VALUE=DATE:20261031
 DTEND;VALUE=DATE:20270222
 SUMMARY:约塔·蒙巴萨：（在潮汐里）困于流动中
@@ -121,7 +94,7 @@ LOCATION:上海
 END:VEVENT
 BEGIN:VEVENT
 UID:bfa37ba0f556e1@ai-brief
-DTSTAMP:20261201T114338Z
+DTSTAMP:20261202T181025Z
 DTSTART;VALUE=DATE:20261031
 DTEND;VALUE=DATE:20270222
 SUMMARY:洁宜黄：BANK-A-OKE / 黄洁宜：TEM-PLE-OKE
@@ -130,7 +103,7 @@ LOCATION:上海
 END:VEVENT
 BEGIN:VEVENT
 UID:3e0b6341ba6a43@ai-brief
-DTSTAMP:20261201T114338Z
+DTSTAMP:20261202T181025Z
 DTSTART;VALUE=DATE:20261031
 DTEND;VALUE=DATE:20270322
 SUMMARY:东方光影志：美术片《大闹天宫》的时代回响跨媒介艺术巡展
@@ -139,7 +112,7 @@ LOCATION:上海
 END:VEVENT
 BEGIN:VEVENT
 UID:psa-exhibition-liu-jianhua-the-great-beginning@ai-brief
-DTSTAMP:20261201T114338Z
+DTSTAMP:20261202T181025Z
 DTSTART;VALUE=DATE:20261107
 DTEND;VALUE=DATE:20270222
 SUMMARY:大始——刘建华个展
@@ -148,7 +121,7 @@ LOCATION:上海
 END:VEVENT
 BEGIN:VEVENT
 UID:29624b47e6a7f4@ai-brief
-DTSTAMP:20261201T114338Z
+DTSTAMP:20261202T181025Z
 DTSTART;VALUE=DATE:20261111
 DTEND;VALUE=DATE:20270301
 SUMMARY:申玲：满眼春风
@@ -157,7 +130,7 @@ LOCATION:上海
 END:VEVENT
 BEGIN:VEVENT
 UID:psa-exhibition-jiang-dahai-structure-cachee@ai-brief
-DTSTAMP:20261201T114338Z
+DTSTAMP:20261202T181025Z
 DTSTART;VALUE=DATE:20261113
 DTEND;VALUE=DATE:20270301
 SUMMARY:江大海：隐蔽的结构
@@ -166,7 +139,7 @@ LOCATION:上海
 END:VEVENT
 BEGIN:VEVENT
 UID:psa-exhibition-liu-jiakun-the-moon-and-the-well@ai-brief
-DTSTAMP:20261201T114338Z
+DTSTAMP:20261202T181025Z
 DTSTART;VALUE=DATE:20261114
 DTEND;VALUE=DATE:20270301
 SUMMARY:刘家琨：明月构想
@@ -175,7 +148,7 @@ LOCATION:上海
 END:VEVENT
 BEGIN:VEVENT
 UID:shm-E00004253@ai-brief
-DTSTAMP:20261201T114338Z
+DTSTAMP:20261202T181025Z
 DTSTART;VALUE=DATE:20261118
 DTEND;VALUE=DATE:20270506
 SUMMARY:环宇璀璨：大都会艺术博物馆珠宝珍藏展
@@ -183,35 +156,8 @@ DESCRIPTION:官方展期：2026-11-18 至 2027-05-05。场馆：上海博物馆�
 LOCATION:上海
 END:VEVENT
 BEGIN:VEVENT
-UID:933d8cc05efb88@ai-brief
-DTSTAMP:20261201T114338Z
-DTSTART;VALUE=DATE:20261201
-DTEND;VALUE=DATE:20261202
-SUMMARY:才聚交大，Xin向未来！上海交通大学第四届电子信息与集成电路国际青年学者论坛成功举办 2026年12月01日
-DESCRIPTION:11月27日，上海交通大学集成电路学院（信息与电子工程学院）第四届电子信息与集成电路国际青年学者论坛在闵行校区成功举办。本次论坛汇聚海内外近20名优秀青年学者，采取线上线下相结合的形式，搭建前沿学术对话桥梁，为青年科研人才了解学院学科生态、探寻科研协作契机、共话领域发展新方向创造交流平台。论坛开幕式由学院党委副书记丁良辉主持。 https://news.sjtu.edu.cn/zhxw/20261201/228158.html
-LOCATION:
-END:VEVENT
-BEGIN:VEVENT
-UID:23872c71eb99fa@ai-brief
-DTSTAMP:20261201T114338Z
-DTSTART;VALUE=DATE:20261201
-DTEND;VALUE=DATE:20261202
-SUMMARY:市教卫工作党委举行理论学习中心组扩大学习会
-DESCRIPTION:12月1日，市教卫工作党委举行理论学习中心组扩大学习会，深入学习习近平总书记关于一体推进教育科技人才发展的重要论述，贯彻落实教育发展“十五五”规划有关重要部署，学习把握国内外科技创新、产业变革前沿动态。市教卫工作党委书记江帆主持学习会并讲话。第二十届中央候补委员、中国科学院院士、上海科技大学党委书记李儒新围绕一体推进教育科技人才发展的重要意义和高校实践作辅导报告。 https://edu.sh.gov.cn/xwzx_bsxw/20261201/1c28e0e6ea544903a730879bb3aa5c60.html
-LOCATION:
-END:VEVENT
-BEGIN:VEVENT
-UID:b554191e77abd6@ai-brief
-DTSTAMP:20261201T114338Z
-DTSTART;VALUE=DATE:20261201
-DTEND;VALUE=DATE:20261202
-SUMMARY:中国共产党复旦大学第十六届委员会第四次全体会议举行
-DESCRIPTION:11月30日，中国共产党复旦大学第十六届委员会召开第四次全体会议，审议通过了《复旦大学发展“十五五”规划》（以下简称《规划》）。校党委书记裘新主持会议并讲话，校长金力就《规划》起草情况作说明。 http://news.fudan.edu.cn/2026/1201/c1247a151356/page.htm
-LOCATION:
-END:VEVENT
-BEGIN:VEVENT
 UID:948fcd37f6c34c@ai-brief
-DTSTAMP:20261201T114338Z
+DTSTAMP:20261202T181025Z
 DTSTART;VALUE=DATE:20261202
 DTEND;VALUE=DATE:20261206
 SUMMARY:2026上海国际汽车配件、维修检测诊断设备及服务用品展览会
@@ -220,7 +166,7 @@ LOCATION:上海
 END:VEVENT
 BEGIN:VEVENT
 UID:3ac816dca18952@ai-brief
-DTSTAMP:20261201T114338Z
+DTSTAMP:20261202T181025Z
 DTSTART;VALUE=DATE:20261203
 DTEND;VALUE=DATE:20261206
 SUMMARY:CDCE International Data Center and Cloud Computing Industry Expo / Green Smart Computing Center and Computing Power Industry Expo
@@ -229,7 +175,7 @@ LOCATION:上海
 END:VEVENT
 BEGIN:VEVENT
 UID:28b95aebf056a6@ai-brief
-DTSTAMP:20261201T114338Z
+DTSTAMP:20261202T181025Z
 DTSTART;VALUE=DATE:20261203
 DTEND;VALUE=DATE:20261206
 SUMMARY:Private Label Fair Asia
@@ -238,7 +184,7 @@ LOCATION:上海
 END:VEVENT
 BEGIN:VEVENT
 UID:f6021a9cf9058c@ai-brief
-DTSTAMP:20261201T114338Z
+DTSTAMP:20261202T181025Z
 DTSTART;VALUE=DATE:20261203
 DTEND;VALUE=DATE:20261206
 SUMMARY:MTM Expo Shanghai / 27th Shanghai International Metallurgical Industry Exhibition / 13th Shanghai International Refractory Exhibition / China International Thermal Technology and Industrial Furnace Exhibition
@@ -247,7 +193,7 @@ LOCATION:上海
 END:VEVENT
 BEGIN:VEVENT
 UID:f7951c347b627b@ai-brief
-DTSTAMP:20261201T114338Z
+DTSTAMP:20261202T181025Z
 DTSTART;VALUE=DATE:20261203
 DTEND;VALUE=DATE:20261206
 SUMMARY:The 33rd China International Electric Power Equipment and Technology Exhibition
@@ -256,7 +202,7 @@ LOCATION:上海
 END:VEVENT
 BEGIN:VEVENT
 UID:ba3b73e3900532@ai-brief
-DTSTAMP:20261201T114338Z
+DTSTAMP:20261202T181025Z
 DTSTART;VALUE=DATE:20261203
 DTEND;VALUE=DATE:20261206
 SUMMARY:MTM Expo Shanghai/ 17th Shanghai International Steel Pipe Exhibition / Shanghai International Alloy Materials Exhibition / Shanghai International Metal Wire Exhibition
@@ -265,7 +211,7 @@ LOCATION:上海
 END:VEVENT
 BEGIN:VEVENT
 UID:40c24d89aaa9de@ai-brief
-DTSTAMP:20261201T114338Z
+DTSTAMP:20261202T181025Z
 DTSTART;VALUE=DATE:20261209
 DTEND;VALUE=DATE:20261213
 SUMMARY:2026中国国际轴承及其专用装备展览会
@@ -273,8 +219,53 @@ DESCRIPTION:官方展期：2026-12-09 至 2026-12-12。场馆：国家会展中�
 LOCATION:上海
 END:VEVENT
 BEGIN:VEVENT
+UID:21939ba2eb3d30@ai-brief
+DTSTAMP:20261202T181025Z
+DTSTART;VALUE=DATE:20261209
+DTEND;VALUE=DATE:20261212
+SUMMARY:23 th Asia Thermal Insulation Material and Energy-saving Technology Exhibition/Asia Green Factory Design， Construction & Facility Conference & Exhibition/Shanghai Clean technology and Equipment Exhibition
+DESCRIPTION:官方场馆日程：2026-12-09 至 2026-12-11，地点为上海新国际博览中心。参观票务及资格请查看主办方通知。 https://sniec.net/visit_exhibition.php?month=2026-12&exhibition_id=2921
+LOCATION:上海
+END:VEVENT
+BEGIN:VEVENT
+UID:dbf1c46b866c1c@ai-brief
+DTSTAMP:20261202T181025Z
+DTSTART;VALUE=DATE:20261209
+DTEND;VALUE=DATE:20261212
+SUMMARY:17th Shanghai International Thermal Management Materials Technology Expo 2026/8th Shanghai International Data Center Liquid Cooling Technology Exhibition 2026
+DESCRIPTION:官方场馆日程：2026-12-09 至 2026-12-11，地点为上海新国际博览中心。参观票务及资格请查看主办方通知。 https://sniec.net/visit_exhibition.php?month=2026-12&exhibition_id=2829
+LOCATION:上海
+END:VEVENT
+BEGIN:VEVENT
+UID:cba4ed0b8e546f@ai-brief
+DTSTAMP:20261202T181025Z
+DTSTART;VALUE=DATE:20261209
+DTEND;VALUE=DATE:20261212
+SUMMARY:Shanghai Evaporation & Crystallization Technology & Equipment Exhibition/The Shanghai Waste Incineration Power Generation Exhibition/Shanghai Waste Treatme/Shanghai International Exhibition on the Heat Pump Distillationnt & Resource Utilization Exhibition/
+DESCRIPTION:官方场馆日程：2026-12-09 至 2026-12-11，地点为上海新国际博览中心。参观票务及资格请查看主办方通知。 https://sniec.net/visit_exhibition.php?month=2026-12&exhibition_id=2918
+LOCATION:上海
+END:VEVENT
+BEGIN:VEVENT
+UID:1e84a4314b84ce@ai-brief
+DTSTAMP:20261202T181025Z
+DTSTART;VALUE=DATE:20261209
+DTEND;VALUE=DATE:20261212
+SUMMARY:The 15th Shanghai International Bus Exhibition
+DESCRIPTION:官方场馆日程：2026-12-09 至 2026-12-11，地点为上海新国际博览中心。参观票务及资格请查看主办方通知。 https://sniec.net/visit_exhibition.php?month=2026-12&exhibition_id=2925
+LOCATION:上海
+END:VEVENT
+BEGIN:VEVENT
+UID:a8f1cf4b1b72db@ai-brief
+DTSTAMP:20261202T181025Z
+DTSTART;VALUE=DATE:20261209
+DTEND;VALUE=DATE:20261212
+SUMMARY:Interfoam China
+DESCRIPTION:官方场馆日程：2026-12-09 至 2026-12-11，地点为上海新国际博览中心。参观票务及资格请查看主办方通知。 https://sniec.net/visit_exhibition.php?month=2026-12&exhibition_id=2912
+LOCATION:上海
+END:VEVENT
+BEGIN:VEVENT
 UID:9e1f3eaf7c5c5f@ai-brief
-DTSTAMP:20261201T114338Z
+DTSTAMP:20261202T181025Z
 DTSTART;VALUE=DATE:20261226
 DTEND;VALUE=DATE:20261228
 SUMMARY:2026上海动漫文化博览会
