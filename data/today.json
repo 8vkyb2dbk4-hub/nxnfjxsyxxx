@@ -1,4 +1,42 @@
 {
-  "date": "2026-12-03",
-  "items": []
+  "date": "2026-12-04",
+  "items": [
+    {
+      "id": "51d9ddcebf6cc2",
+      "title": "MiniMax M4: The Intelligence Frontier Under Compute Constraints",
+      "url": "https://www.minimax.io/blog/m4",
+      "image": "https://file.cdn.minimax.io/public/m4-film-20261202-test1111/final-frame.jpg?x-oss-process=image/format,webp",
+      "image_source": "https://www.minimax.io/blog/m4",
+      "summary": "Allow us to introduce MiniMax M4. Natively multimodal with 2.74 trillion total parameters, 66 billion active parameters per token, and a 1-million-token context window, it is the most intelligent model we have ever trained。",
+      "why": "更新重点：让我们来介绍一下MiniMax M4。",
+      "action": "今天看",
+      "tier": "必看",
+      "source": "MiniMax · 海螺模型动态",
+      "source_type": "公司 / 官方",
+      "source_priority": 5,
+      "source_reliability": 10,
+      "published_at": "2026-12-04",
+      "date_confidence": "high",
+      "date_label": "2026-12-04",
+      "category": "AI 影视",
+      "status": "必看",
+      "deadline": null,
+      "event_date": null,
+      "event_end_date": null,
+      "location": "",
+      "score": 123,
+      "material_update": false,
+      "alternatives": [
+        {
+          "source": "MiniMax · 海螺模型动态",
+          "url": "https://www.minimax.io/blog/m4"
+        },
+        {
+          "source": "MiniMax · 海螺模型动态",
+          "url": "https://www.minimax.io/blog/m4"
+        }
+      ],
+      "why_original": "更新重点：Allow us to introduce MiniMax M4."
+    }
+  ]
 }
