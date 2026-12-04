@@ -339,7 +339,7 @@
     {
       "title": "Research Hub",
       "url": "https://runwayml.com/research",
-      "last_seen": "2026-12-03",
+      "last_seen": "2026-12-04",
       "content_hash": "6cfbb1bb027b18",
       "source": "Runway News"
     },
@@ -584,7 +584,7 @@
     {
       "title": "上海外滩美术馆 R ock b und A rt M useum",
       "url": "https://www.rockbundartmuseum.org/",
-      "last_seen": "2026-11-20",
+      "last_seen": "2026-12-04",
       "content_hash": "be809d12084770",
       "source": "上海外滩美术馆 · 展览档案与预告"
     },
@@ -843,21 +843,21 @@
     {
       "title": "Future of Programming, AI, Agentic Engineering, Vibe Coding & Linux",
       "url": "https://www.youtube.com/watch?v=NYFGCESmikA",
-      "last_seen": "2026-11-23",
+      "last_seen": "2026-12-04",
       "content_hash": "e2b036137f8e78",
       "source": "Lex Fridman · 官方文章与研究"
     },
     {
       "title": "The Viral AI Agent that Broke the Internet - Peter Steinberger",
       "url": "https://www.youtube.com/watch?v=YFjfBk8HI5o",
-      "last_seen": "2026-11-23",
+      "last_seen": "2026-12-04",
       "content_hash": "931c1a81fe1c7c",
       "source": "Lex Fridman · 官方文章与研究"
     },
     {
       "title": "FBI Agent Who Took Down Silk Road",
       "url": "https://www.youtube.com/watch?v=4KiO8GRgwDk",
-      "last_seen": "2026-11-23",
+      "last_seen": "2026-12-04",
       "content_hash": "23b333984ae83a",
       "source": "Lex Fridman · 官方文章与研究"
     },
@@ -3321,7 +3321,7 @@
     {
       "title": "‘The Book of the Human Body’ Surveys 2,000 Years of Remarkable Anatomical Inquiry",
       "url": "https://www.thisiscolossal.com/2026/11/the-book-of-the-human-body-taschen-anthology",
-      "last_seen": "2026-11-30",
+      "last_seen": "2026-12-04",
       "content_hash": "b99e1cd163a853",
       "source": "Colossal · 新兴手工与当代艺术"
     },
@@ -3459,10 +3459,10 @@
       "source": "Colossal · 新兴手工与当代艺术"
     },
     {
-      "title": "Introducing DR Tulu 2: An open deep research agent trained in diverse simulated environments allenai • 2 days ago • 13",
+      "title": "Introducing DR Tulu 2: An open deep research agent trained in diverse simulated environments allenai • 3 days ago • 14",
       "url": "https://huggingface.co/blog/allenai/dr-tulu2",
       "last_seen": "2026-12-04",
-      "content_hash": "17684492465902",
+      "content_hash": "7c860917b2a508",
       "source": "Hugging Face Blog"
     },
     {
@@ -3571,10 +3571,10 @@
       "source": "Stability AI"
     },
     {
-      "title": "Introducing Olmicro: Small, efficient hybrid models built in the open allenai • 3 days ago • 21",
+      "title": "Introducing Olmicro: Small, efficient hybrid models built in the open allenai • 4 days ago • 21",
       "url": "https://huggingface.co/blog/allenai/olmicro",
       "last_seen": "2026-12-04",
-      "content_hash": "66aa38aa3b6f39",
+      "content_hash": "213265e4bdd8a9",
       "source": "Hugging Face Blog"
     },
     {
@@ -3613,11 +3613,88 @@
       "source": "Tripo · 官方动态"
     },
     {
-      "title": "Introducing MolmoWeb 2: Advancing open visual web agents with reinforcement learning allenai • 1 day ago • 17",
+      "title": "Introducing MolmoWeb 2: Advancing open visual web agents with reinforcement learning allenai • 2 days ago • 17",
       "url": "https://huggingface.co/blog/allenai/molmoweb2",
       "last_seen": "2026-12-04",
-      "content_hash": "111e6142d40fe9",
+      "content_hash": "d6c3e210a53599",
       "source": "Hugging Face Blog"
+    },
+    {
+      "title": "Bringing Qwen 4 to Your Laptop: 1M Context Local Agentic Workflows with LiteRT-LM litert-community • about 9 hours ago • 15",
+      "url": "https://huggingface.co/blog/litert-community/qwen4-in-litertlm",
+      "last_seen": "2026-12-04",
+      "content_hash": "d89d867c86cc91",
+      "source": "Hugging Face Blog"
+    },
+    {
+      "title": "Joost Vandebrug’s Enigmatic Photo-Emulsion Transfers Capture the Slipperiness of Memory",
+      "url": "https://www.thisiscolossal.com/2026/12/joost-vandebrug-photography-emulsion-transfers-landscapes-memory",
+      "last_seen": "2026-12-04",
+      "content_hash": "0ba37d75f807b2",
+      "source": "Colossal · 新兴手工与当代艺术"
+    },
+    {
+      "title": "Dienke Dekker Meticulously Weaves Paper and Reeds into Supple Sculptures",
+      "url": "https://www.thisiscolossal.com/2026/12/dienke-dekker-weaving-paper-reeds-basket-sculptures",
+      "last_seen": "2026-12-04",
+      "content_hash": "8d7d1e7bb0175a",
+      "source": "Colossal · 新兴手工与当代艺术"
+    },
+    {
+      "title": "Forge V2.0: Cluster-Scale Agentic RL Systems and Algorithms Behind MiniMax M4",
+      "url": "https://www.minimax.io/blog/forge-v2",
+      "last_seen": "2026-12-04",
+      "content_hash": "4524efb1817e11",
+      "source": "MiniMax · 海螺模型动态"
+    },
+    {
+      "title": "From Prompt to a Running Web Scene: Generate a GLB in Tripo and Import It into PlayCanvas",
+      "url": "https://www.tripo3d.ai/blog/tripo-glb-to-playcanvas",
+      "last_seen": "2026-12-04",
+      "content_hash": "e3dd0bf89c69cb",
+      "source": "Tripo · 官方动态"
+    },
+    {
+      "title": "How to Make a Custom 3D-Printed Phone Fidget Toy with Tripo Studio",
+      "url": "https://www.tripo3d.ai/blog/how-to-make-a-custom-3d-printed-phone-fidget-toy",
+      "last_seen": "2026-12-04",
+      "content_hash": "04e48cdf8408f9",
+      "source": "Tripo · 官方动态"
+    },
+    {
+      "title": "From Dog Photo to AR Head Mascot with Tripo Studio",
+      "url": "https://www.tripo3d.ai/blog/dog-photo-to-ar-head-mascot",
+      "last_seen": "2026-12-04",
+      "content_hash": "e1c1efe6500cac",
+      "source": "Tripo · 官方动态"
+    },
+    {
+      "title": "Danger of AI Superintelligence and the Future of Human Civilization",
+      "url": "https://www.youtube.com/watch?v=69lmLakvDdE",
+      "last_seen": "2026-12-04",
+      "content_hash": "71fa71de34828d",
+      "source": "Lex Fridman · 官方文章与研究"
+    },
+    {
+      "title": "qwen4 multimodal local-ai Welcome Qwen 4: Cutting-edge intelligence on-device +5 110 December 4, 2026",
+      "url": "https://huggingface.co/blog/qwen4",
+      "last_seen": "2026-12-04",
+      "content_hash": "4bc5d03486d161",
+      "source": "Hugging Face Blog"
+    },
+    {
+      "title": "徐汇区委书记吴金城一行专题调研上海交通大学人工智能学院 2026年12月04日",
+      "url": "https://news.sjtu.edu.cn/jdyw/20261204/228256.html",
+      "last_seen": "2026-12-04",
+      "content_hash": "d7d34d8e445869",
+      "source": "上海交通大学 · 新闻与论坛"
+    },
+    {
+      "title": "研究宇宙这么酷的事，这群交大人咋就不爱声张？",
+      "url": "https://news.sjtu.edu.cn/hlxy/20261204/228268.html",
+      "last_seen": "2026-12-04",
+      "content_hash": "bf7f6d3c874862",
+      "source": "上海交通大学 · 新闻与论坛"
     }
   ]
 }
