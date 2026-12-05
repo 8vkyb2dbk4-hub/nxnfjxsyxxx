@@ -381,5 +381,11 @@
   "16e6bb197bcfc387ad76e5e86bcb5bcfc53c99de6e51210bad46f76c5dd6e024": "了解如何在 Windows 或 macOS 上安装 Tripo DCC Bridge，并将 3D 模型直接从 Tripo Studio 发送到 Adobe Substance 3D Painter。",
   "c14577b9ae99ceb12ca38c15caa142bd23f9b704bb705ba15d18352e448159ed": "如今，绝大多数企业都依赖开源软件，使其成为软件行业不可或缺的一部分。",
   "023b0f73bfe6bd22de5de456a294d38e828bbd4d218a01c87e8aa30bb43f66be": "致力于增进对软件漏洞的了解和检测，并阐释来自 GitHub 安全实验室的最新漏洞研究。",
-  "14eee8d5a75bc43cbf1405f761369ec04da85e3f6faf8f81ace79b87902a322d": "📄 技术报告 | 🤗 模型和数据 | 💻 代码 | 🌐 演示"
+  "14eee8d5a75bc43cbf1405f761369ec04da85e3f6faf8f81ace79b87902a322d": "📄 技术报告 | 🤗 模型和数据 | 💻 代码 | 🌐 演示",
+  "61ec23510ce73f25f464a3dbb1c4dfa487118098b05c7cde0b3eac7f61cf38b9": "MiniMax 在 Hugging Face 上发布的博客文章",
+  "32b84172bce0e87d319c0f64dd0ed7d9a47f4aab52ac078c868749460fe58de3": "我们最近发布了 MiniMax M4，在编码、长视野代理任务和多模态推理等方面的开放权重模型中树立了新的标杆。",
+  "81b2548ba126904da540ca4f9c3f0cae83470851ce5b4ee39094971daf6f1151": "在参考保真度、复杂图案和细节几何形状方面，Tripo H3.5 优于 Meshy 7.5。",
+  "cc672bd19a99f451d8930ac1c230b8daeb14db51a9548f4c7850d1f656fc1223": "Hirmer出版社新出版的一本书介绍了来自13个国家的70多位拉丁美洲女性的颠覆性实践。",
+  "c0c93b1c060042a7b02715828f98af7b94bc1ab1dc960b45bed5e0971cc92274": "了解如何使用 Claude Fable 5.2 和 Tripo 制作 3D 模型：六款模型的比较，然后是包含骨架、武器和动画的完整角色建模。",
+  "95c90887e36baacb86dca42c2a944f7f4d9d09741a380da664d0e42adf33058c": "了解 Tripo AI 如何通过组件生成、AI 重拓扑、提示迭代以及对生产资产的专家级清理来加速游戏角色建模。"
 }
