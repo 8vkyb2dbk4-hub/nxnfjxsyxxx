@@ -1,41 +1,41 @@
 {
-  "generated_at": "2026-12-05T04:18:49",
+  "generated_at": "2026-12-06T03:55:57",
   "history_days": 13,
   "enough_history": true,
   "minimum_days_needed": 3,
   "topics": [
     {
       "topic": "Agent",
-      "mentions": 107,
+      "mentions": 110,
       "unique_days": 13,
       "sources": 11,
-      "recent_mentions": 30,
-      "baseline_mentions": 55,
-      "velocity_ratio": 1.59,
+      "recent_mentions": 31,
+      "baseline_mentions": 56,
+      "velocity_ratio": 1.64,
       "direction": "持续",
       "strength": 100,
-      "avg_score": 103.4
+      "avg_score": 104.2
     },
     {
       "topic": "3D / 游戏",
-      "mentions": 106,
+      "mentions": 108,
       "unique_days": 13,
       "sources": 10,
-      "recent_mentions": 26,
-      "baseline_mentions": 49,
-      "velocity_ratio": 1.49,
-      "direction": "持续",
-      "strength": 100,
-      "avg_score": 130.2
-    },
-    {
-      "topic": "Codex / 编程",
-      "mentions": 105,
-      "unique_days": 13,
-      "sources": 14,
       "recent_mentions": 28,
       "baseline_mentions": 50,
       "velocity_ratio": 1.68,
+      "direction": "持续",
+      "strength": 100,
+      "avg_score": 131.8
+    },
+    {
+      "topic": "Codex / 编程",
+      "mentions": 106,
+      "unique_days": 13,
+      "sources": 14,
+      "recent_mentions": 28,
+      "baseline_mentions": 52,
+      "velocity_ratio": 1.54,
       "direction": "持续",
       "strength": 100,
       "avg_score": 104.3
@@ -50,77 +50,77 @@
       "velocity_ratio": 1.32,
       "direction": "持续",
       "strength": 100,
-      "avg_score": 113.2
+      "avg_score": 112.8
     },
     {
       "topic": "AI 图像",
       "mentions": 92,
       "unique_days": 13,
-      "sources": 11,
-      "recent_mentions": 24,
-      "baseline_mentions": 46,
+      "sources": 10,
+      "recent_mentions": 25,
+      "baseline_mentions": 48,
       "velocity_ratio": 1.44,
       "direction": "持续",
       "strength": 100,
-      "avg_score": 122.5
+      "avg_score": 122.4
     },
     {
       "topic": "AI 视频",
       "mentions": 81,
       "unique_days": 13,
-      "sources": 10,
+      "sources": 9,
       "recent_mentions": 17,
-      "baseline_mentions": 38,
-      "velocity_ratio": 1.08,
+      "baseline_mentions": 37,
+      "velocity_ratio": 1.13,
       "direction": "持续",
       "strength": 100,
-      "avg_score": 125.7
+      "avg_score": 126.4
     },
     {
       "topic": "多模态",
-      "mentions": 34,
+      "mentions": 36,
       "unique_days": 13,
-      "sources": 5,
-      "recent_mentions": 11,
-      "baseline_mentions": 19,
-      "velocity_ratio": 1.78,
+      "sources": 6,
+      "recent_mentions": 12,
+      "baseline_mentions": 21,
+      "velocity_ratio": 1.73,
       "direction": "持续",
       "strength": 100,
-      "avg_score": 123.4
-    },
-    {
-      "topic": "语音 / 音频",
-      "mentions": 31,
-      "unique_days": 13,
-      "sources": 5,
-      "recent_mentions": 3,
-      "baseline_mentions": 8,
-      "velocity_ratio": 0.82,
-      "direction": "持续",
-      "strength": 100,
-      "avg_score": 131.6
+      "avg_score": 124.1
     },
     {
       "topic": "AI for Science",
-      "mentions": 29,
+      "mentions": 28,
       "unique_days": 12,
       "sources": 4,
-      "recent_mentions": 7,
-      "baseline_mentions": 17,
-      "velocity_ratio": 0.94,
+      "recent_mentions": 5,
+      "baseline_mentions": 15,
+      "velocity_ratio": 0.69,
       "direction": "持续",
       "strength": 100,
-      "avg_score": 116.1
+      "avg_score": 116.2
+    },
+    {
+      "topic": "语音 / 音频",
+      "mentions": 26,
+      "unique_days": 13,
+      "sources": 4,
+      "recent_mentions": 3,
+      "baseline_mentions": 7,
+      "velocity_ratio": 1.0,
+      "direction": "持续",
+      "strength": 100,
+      "avg_score": 132.6
     },
     {
       "topic": "世界模型",
-      "mentions": 12,
-      "unique_days": 12,
+      "mentions": 11,
+      "unique_days": 11,
       "sources": 1,
-      "recent_mentions": 2,
-      "baseline_mentions": 5,
-      "velocity_ratio": 0.91,
-      "direction": "持续",
+      "recent_mentions": 1,
+      "baseline_mentions": 4,
+      "velocity_ratio": 0.54,
+      "direction": "降温",
       "strength": 100,
       "avg_score": 119.0
     }
@@ -128,7 +128,7 @@
   "source_velocity": [
     {
       "source": "Hugging Face Blog",
-      "mentions": 74,
+      "mentions": 72,
       "unique_days": 13
     },
     {
@@ -138,42 +138,42 @@
     },
     {
       "source": "Colossal · 新兴手工与当代艺术",
-      "mentions": 50,
+      "mentions": 52,
       "unique_days": 13
     },
     {
       "source": "OpenAI News",
-      "mentions": 48,
+      "mentions": 45,
       "unique_days": 12
     },
     {
       "source": "Google DeepMind Blog",
-      "mentions": 26,
-      "unique_days": 13
-    },
-    {
-      "source": "ElevenLabs Blog",
-      "mentions": 24,
+      "mentions": 27,
       "unique_days": 13
     },
     {
       "source": "GitHub Blog",
-      "mentions": 23,
+      "mentions": 25,
       "unique_days": 9
     },
     {
+      "source": "ElevenLabs Blog",
+      "mentions": 23,
+      "unique_days": 13
+    },
+    {
+      "source": "Tripo · 官方动态",
+      "mentions": 22,
+      "unique_days": 10
+    },
+    {
       "source": "Runway News",
-      "mentions": 21,
-      "unique_days": 12
+      "mentions": 20,
+      "unique_days": 11
     },
     {
       "source": "Google AI",
       "mentions": 19,
-      "unique_days": 13
-    },
-    {
-      "source": "上海交通大学 · 新闻与论坛",
-      "mentions": 18,
       "unique_days": 13
     }
   ],

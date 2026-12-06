@@ -1,8 +1,8 @@
 {
-  "date": "2026-12-05",
-  "edition": "AUTO-20261205-5min",
+  "date": "2026-12-06",
+  "edition": "AUTO-20261206-5min",
   "reading_minutes": 5,
-  "headline": "今天筛出 38 条高优先级 AI 信息",
+  "headline": "今天筛出 42 条高优先级 AI 信息",
   "note": "5min 模式：优先一手来源；发布日期不确定的内容会降权；最近重复出现的旧条目默认不再推送。",
   "top3": [
     {
@@ -53,7 +53,7 @@
     },
     {
       "id": "fa6d35def0fef7",
-      "title": "Forge V2.0: Cluster-Scale Agentic RL Systems and Algorithms Behind MiniMax M4 MiniMaxAI • about 17 hours ago • 18",
+      "title": "Forge V2.0: Cluster-Scale Agentic RL Systems and Algorithms Behind MiniMax M4 MiniMaxAI • 1 day ago • 34",
       "url": "https://huggingface.co/blog/MiniMaxAI/forge-v2",
       "image": "https://cdn-uploads.huggingface.co/production/uploads/676e38ad04af5bec20bc9faf/vTJaM3yy5YqUwriamsO1o.png",
       "image_source": "https://huggingface.co/blog/MiniMaxAI/forge-v2",
@@ -77,6 +77,7 @@
       "score": 141,
       "material_update": true,
       "alternatives": [],
+      "resurfaced": true,
       "why_original": "关注内容：A Blog post by MiniMax on Hugging Face（原文未明确列出版本变化。）"
     },
     {
@@ -121,7 +122,7 @@
       "items": [
         {
           "id": "294380d1fa5d8b",
-          "title": "Ash: a leading Physical AI model built for the edge 12 December 4, 2026",
+          "title": "Ash: a leading Physical AI model built for the edge 19 December 4, 2026",
           "url": "https://huggingface.co/blog/MultiverseComputingCAI/ash-a-compact-robot-model",
           "image": "https://cdn-uploads.huggingface.co/production/uploads/68aea9113e6515ab6246bc1a/qlHcLMa3T031GlcmUkMbY.png",
           "image_source": "https://huggingface.co/blog/MultiverseComputingCAI/ash-a-compact-robot-model",
@@ -145,11 +146,12 @@
           "score": 135,
           "material_update": true,
           "alternatives": [],
+          "resurfaced": true,
           "why_original": "关注内容：A Blog post by Multiverse Computing on Hugging Face（原文未明确列出版本变化。）"
         },
         {
           "id": "7d9b2122caf561",
-          "title": "Granite Docling V2: Compact Vision-Language Models for End-to-End Document Conversion 44 November 30, 2026",
+          "title": "Granite Docling V2: Compact Vision-Language Models for End-to-End Document Conversion 46 November 30, 2026",
           "url": "https://huggingface.co/blog/ibm-granite/granite-docling-v2-compact-vision-language-models",
           "image": "https://cdn-uploads.huggingface.co/production/uploads/63c64fdd77caf00391006211/w26nJ_bJx4XwNsIpoSSLJ.png",
           "image_source": "https://huggingface.co/blog/ibm-granite/granite-docling-v2-compact-vision-language-models",
@@ -212,33 +214,32 @@
           "why_original": "更新重点：Ultra-realistic text-to-speech supports 90 languages and TTS API integrations."
         },
         {
-          "id": "93408d32a891eb",
-          "title": "Forge V2.0: Cluster-Scale Agentic RL Systems and Algorithms Behind MiniMax M4",
-          "url": "https://www.minimax.io/blog/forge-v2",
-          "image": "https://filecdn.minimax.chat/public/fig-6-1-forge-architecture-1-1796377733189.png?x-oss-process=image/format,webp",
-          "image_source": "https://www.minimax.io/blog/forge-v2",
-          "summary": "We recently released MiniMax M4, setting a new state of the art among open-weight models across coding, long-horizon agentic tasks, and multimodal reasoning。",
-          "why": "更新重点：我们最近发布了 MiniMax M4，在编码、长视野代理任务和多模态推理等方面的开放权重模型中树立了新的标杆。",
+          "id": "35a29ccb9603f6",
+          "title": "King 4.0",
+          "url": "https://klingai.com/quickstart/kling-4-model-user-guide",
+          "image": "https://static-61.klingai-cdn-aws.com/kling-blog/presigned_url/e782a0f8-b922-4435-b6e8-d184c9b81181_Kim%202026-11-10%20160321.png",
+          "image_source": "https://klingai.com/quickstart/kling-4-model-user-guide",
+          "summary": "Kling 4.0 is a next-generation native multimodal AI model for video creation. It delivers more stable complex motion, stronger consistency across diverse references, and more coherent, precise, and controllable storytelling. It en。",
+          "why": "关注内容：Kling 4.0 是一款用于视频创作的下一代原生多模态 AI 模型。（原文未明确列出版本变化。）",
           "action": "今天看",
           "tier": "必看",
-          "source": "MiniMax · 海螺模型动态",
-          "source_type": "公司 / 官方",
+          "source": "Kling 可灵 AI · 视频生成",
+          "source_type": "官方 / 视频生成",
           "source_priority": 5,
           "source_reliability": 10,
-          "published_at": "2026-12-04",
+          "published_at": "2026-11-18",
           "date_confidence": "high",
-          "date_label": "2026-12-04",
+          "date_label": "2026-11-18",
           "category": "AI 影视",
           "status": "必看",
           "deadline": null,
           "event_date": null,
           "event_end_date": null,
           "location": "",
-          "score": 129,
+          "score": 131,
           "material_update": true,
           "alternatives": [],
-          "resurfaced": true,
-          "why_original": "更新重点：We recently released MiniMax M4, setting a new state of the art among open-weight models across coding, long-horizon agentic tasks, and multimodal reasoning."
+          "why_original": "关注内容：Kling 4.0 is a next-generation native multimodal AI model for video creation.（原文未明确列出版本变化。）"
         }
       ]
     },
@@ -351,7 +352,7 @@
       "items": [
         {
           "id": "dbb2285f26a416",
-          "title": "qwen4 multimodal local-ai Hot Welcome Qwen 4: Cutting-edge intelligence on-device +6 203 December 4, 2026",
+          "title": "qwen4 multimodal local-ai Hot Welcome Qwen 4: Cutting-edge intelligence on-device +6 242 December 4, 2026",
           "url": "https://huggingface.co/blog/qwen4",
           "image": "https://huggingface.co/blog/assets/qwen4/thumbnail.png",
           "image_source": "https://huggingface.co/blog/qwen4",

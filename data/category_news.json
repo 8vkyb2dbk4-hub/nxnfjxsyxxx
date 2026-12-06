@@ -1,7 +1,33 @@
 {
-  "date": "2026-12-05",
-  "start_date": "2026-09-05",
+  "date": "2026-12-06",
+  "start_date": "2026-09-06",
   "items": [
+    {
+      "id": "35a29ccb9603f6",
+      "title": "King 4.0",
+      "url": "https://klingai.com/quickstart/kling-4-model-user-guide",
+      "image": "https://static-61.klingai-cdn-aws.com/kling-blog/presigned_url/e782a0f8-b922-4435-b6e8-d184c9b81181_Kim%202026-11-10%20160321.png",
+      "image_source": "https://klingai.com/quickstart/kling-4-model-user-guide",
+      "summary": "Kling 4.0 is a next-generation native multimodal AI model for video creation. It delivers more stable complex motion, stronger consistency across diverse references, and more coherent, precise, and controllable storytelling. It en。",
+      "why": "关注内容：Kling 4.0 is a next-generation native multimodal AI model for video creation.（原文未明确列出版本变化。）",
+      "action": "今天看",
+      "tier": "必看",
+      "source": "Kling 可灵 AI · 视频生成",
+      "source_type": "官方 / 视频生成",
+      "source_priority": 5,
+      "source_reliability": 10,
+      "published_at": "2026-11-18",
+      "date_confidence": "high",
+      "date_label": "2026-11-18",
+      "category": "AI 影视",
+      "status": "必看",
+      "deadline": null,
+      "event_date": null,
+      "event_end_date": null,
+      "location": "",
+      "score": 131,
+      "material_update": true
+    },
     {
       "id": "6edef90de05fa4",
       "title": "Kling IMAGE 4.0",
@@ -79,32 +105,6 @@
       "location": "",
       "score": 129,
       "material_update": false
-    },
-    {
-      "id": "35a29ccb9603f6",
-      "title": "King 4.0",
-      "url": "https://klingai.com/quickstart/kling-4-model-user-guide",
-      "image": "https://static-66.klingai-cdn-aws.com/kling-blog/file/68b408a00c855eba57d74859fd4781f127683264f092485626413ec116d2628e.png",
-      "image_source": "https://klingai.com/quickstart/kling-4-model-user-guide",
-      "summary": "This manual is based on the capabilities of the Kling 4.0 model and the platform’s launch specifications. Features and parameters are subject to the actual product interface。",
-      "why": "更新重点：This manual is based on the capabilities of the Kling 4.0 model and the platform’s launch specifications.",
-      "action": "今天看",
-      "tier": "必看",
-      "source": "Kling 可灵 AI · 视频生成",
-      "source_type": "官方 / 视频生成",
-      "source_priority": 5,
-      "source_reliability": 10,
-      "published_at": "2026-11-04",
-      "date_confidence": "high",
-      "date_label": "2026-11-04",
-      "category": "AI 影视",
-      "status": "必看",
-      "deadline": null,
-      "event_date": null,
-      "event_end_date": null,
-      "location": "",
-      "score": 127,
-      "material_update": true
     },
     {
       "id": "870262e3ffd938",
@@ -461,14 +461,6 @@
       "error": "HTTPError: 403 Client Error: Forbidden for url: https://www.unrealengine.com/news"
     },
     {
-      "source": "上海图书馆 · 公益讲座",
-      "error": "ConnectionError: HTTPSConnectionPool(host='www.library.sh.cn', port=443): Max retries exceeded with url: / (Caused by NewConnectionError(\"HTTPSConnection(host='www.library.sh.cn', port=443): Failed to establish a new connection: [Errno 101] Network is unreachable\"))"
-    },
-    {
-      "source": "上海教育 · 特级教师公益课堂",
-      "error": "ConnectionError: HTTPSConnectionPool(host='edu.sh.gov.cn', port=443): Max retries exceeded with url: /xwzx_bsxw/ (Caused by NewConnectionError(\"HTTPSConnection(host='edu.sh.gov.cn', port=443): Failed to establish a new connection: [Errno 101] Network is unreachable\"))"
-    },
-    {
       "source": "Epic Games · Unreal Fest 官方排期",
       "error": "HTTPError: 403 Client Error: Forbidden for url: https://www.unrealengine.com/unreal-fest?lang=zh-CN"
     },
@@ -513,16 +505,16 @@
       "error": "RuntimeError: 未配置 X API 授权；使用该机构官网备用来源"
     },
     {
+      "source": "Runway · 官方更新",
+      "error": "ConnectionError: ('Connection aborted.', ConnectionResetError(104, 'Connection reset by peer'))"
+    },
+    {
       "source": "DeepSeek · 官方 X",
       "error": "RuntimeError: 未配置 X API 授权；使用该机构官网备用来源"
     },
     {
       "source": "Qwen · 官方 X",
       "error": "RuntimeError: 未配置 X API 授权；使用该机构官网备用来源"
-    },
-    {
-      "source": "普陀区图书馆 · 官方讲座",
-      "error": "ConnectionError: HTTPSConnectionPool(host='www.shanghai.gov.cn', port=443): Max retries exceeded with url: /nw17239/20260929/63b0648ee7764da7a4f9be4f74a409e0.html (Caused by NewConnectionError(\"HTTPSConnection(host='www.shanghai.gov.cn', port=443): Failed to establish a new connection: [Errno 101] Network is unreachable\"))"
     },
     {
       "source": "Demis Hassabis · 专家分享",

@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-05T12:15:21+08:00",
+  "generated_at": "2026-12-06T11:53:49+08:00",
   "range_days": 7,
   "headline": "过去一周真正值得记住的 AI 变化",
   "items": [
@@ -39,11 +39,11 @@
         },
         {
           "source": "Meshy · API 更新日志",
-          "url": "https://docs.meshy.ai/en/api/changelog#update-8b66a341bc"
+          "url": "https://docs.meshy.ai/en/api/changelog#update-965aed0cc6"
         },
         {
           "source": "Meshy · API 更新日志",
-          "url": "https://docs.meshy.ai/en/api/changelog#update-04e59e5d88"
+          "url": "https://docs.meshy.ai/en/api/changelog#update-8b66a341bc"
         }
       ],
       "resurfaced": true,
@@ -79,7 +79,7 @@
     },
     {
       "id": "fa6d35def0fef7",
-      "title": "Forge V2.0: Cluster-Scale Agentic RL Systems and Algorithms Behind MiniMax M4 MiniMaxAI • about 17 hours ago • 18",
+      "title": "Forge V2.0: Cluster-Scale Agentic RL Systems and Algorithms Behind MiniMax M4 MiniMaxAI • 1 day ago • 34",
       "url": "https://huggingface.co/blog/MiniMaxAI/forge-v2",
       "image": "https://cdn-uploads.huggingface.co/production/uploads/676e38ad04af5bec20bc9faf/vTJaM3yy5YqUwriamsO1o.png",
       "image_source": "https://huggingface.co/blog/MiniMaxAI/forge-v2",
@@ -102,7 +102,13 @@
       "location": "",
       "score": 141,
       "material_update": true,
-      "alternatives": [],
+      "alternatives": [
+        {
+          "source": "Hugging Face Blog",
+          "url": "https://huggingface.co/blog/MiniMaxAI/forge-v2"
+        }
+      ],
+      "resurfaced": true,
       "why_original": "关注内容：A Blog post by MiniMax on Hugging Face（原文未明确列出版本变化。）"
     },
     {
@@ -131,6 +137,10 @@
       "score": 137,
       "material_update": true,
       "alternatives": [
+        {
+          "source": "OpenAI News",
+          "url": "https://openai.com/products/release-notes"
+        },
         {
           "source": "OpenAI News",
           "url": "https://openai.com/products/release-notes"
@@ -193,10 +203,6 @@
       "score": 135,
       "material_update": true,
       "alternatives": [
-        {
-          "source": "ElevenLabs Blog",
-          "url": "https://elevenlabs.io/blog/nyc-summit"
-        },
         {
           "source": "ElevenLabs Blog",
           "url": "https://elevenlabs.io/blog/nyc-summit"
