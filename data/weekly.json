@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-06T11:53:49+08:00",
+  "generated_at": "2026-12-07T12:12:56+08:00",
   "range_days": 7,
   "headline": "过去一周真正值得记住的 AI 变化",
   "items": [
@@ -43,43 +43,15 @@
         },
         {
           "source": "Meshy · API 更新日志",
-          "url": "https://docs.meshy.ai/en/api/changelog#update-8b66a341bc"
+          "url": "https://docs.meshy.ai/en/api/changelog#update-965aed0cc6"
         }
       ],
       "resurfaced": true,
       "why_original": "更新重点：API v2 is now generally available. It gets no new features after January 15, 2027."
     },
     {
-      "id": "8b70d99b098dc6",
-      "title": "Kotoba is joining ElevenLabs",
-      "url": "https://elevenlabs.io/blog/kotoba",
-      "image": "https://eleven-public-cdn.elevenlabs.io/payloadcms/7bmftwo9yq5-Kotoba-and-ElevenLabs-2.webp",
-      "image_source": "https://elevenlabs.io/blog/kotoba",
-      "summary": "ElevenLabs is acquiring Kotoba, the leading Japanese voice AI lab, to bring natural, culturally fluent AI agents and voice interfaces to Japan。",
-      "why": "关注内容：ElevenLabs正在收购日本领先的语音AI实验室Kotoba，以期为日本带来自然、文化上流利的AI代理和语音界面。（原文未明确列出版本变化。）",
-      "action": "今天看",
-      "tier": "必看",
-      "source": "ElevenLabs Blog",
-      "source_type": "声音 / 创作工具",
-      "source_priority": 5,
-      "source_reliability": 6,
-      "published_at": "2026-11-16",
-      "date_confidence": "high",
-      "date_label": "2026-11-16",
-      "category": "AI 影视",
-      "status": "必看",
-      "deadline": null,
-      "event_date": null,
-      "event_end_date": null,
-      "location": "",
-      "score": 143,
-      "material_update": false,
-      "alternatives": [],
-      "why_original": "关注内容：ElevenLabs is acquiring Kotoba, the leading Japanese voice AI lab, to bring natural, culturally fluent AI agents and voice interfaces to Japan.（原文未明确列出版本变化。）"
-    },
-    {
       "id": "fa6d35def0fef7",
-      "title": "Forge V2.0: Cluster-Scale Agentic RL Systems and Algorithms Behind MiniMax M4 MiniMaxAI • 1 day ago • 34",
+      "title": "Forge V2.0: Cluster-Scale Agentic RL Systems and Algorithms Behind MiniMax M4 MiniMaxAI • 3 days ago • 46",
       "url": "https://huggingface.co/blog/MiniMaxAI/forge-v2",
       "image": "https://cdn-uploads.huggingface.co/production/uploads/676e38ad04af5bec20bc9faf/vTJaM3yy5YqUwriamsO1o.png",
       "image_source": "https://huggingface.co/blog/MiniMaxAI/forge-v2",
@@ -103,6 +75,10 @@
       "score": 141,
       "material_update": true,
       "alternatives": [
+        {
+          "source": "Hugging Face Blog",
+          "url": "https://huggingface.co/blog/MiniMaxAI/forge-v2"
+        },
         {
           "source": "Hugging Face Blog",
           "url": "https://huggingface.co/blog/MiniMaxAI/forge-v2"
@@ -266,6 +242,34 @@
       "score": 133,
       "material_update": false,
       "alternatives": []
+    },
+    {
+      "id": "932be85884233e",
+      "title": "Made to order: generating personalised home pages ProsusAI • about 3 hours ago • 10",
+      "url": "https://huggingface.co/blog/ProsusAI/made-to-order-generating-personalised-home-pages",
+      "image": "https://cdn-uploads.huggingface.co/production/uploads/6b0ff7c99205e7fcc3475ab2/wpGdBS8QmZHvtgAQMp8ns.png",
+      "image_source": "https://huggingface.co/blog/ProsusAI/made-to-order-generating-personalised-home-pages",
+      "summary": "A Blog post by Prosus AI on Hugging Face。",
+      "why": "关注内容：Prosus AI 在 Hugging Face 上发布的博客文章（原文未明确列出版本变化。）",
+      "action": "今天看",
+      "tier": "必看",
+      "source": "Hugging Face Blog",
+      "source_type": "开源社区",
+      "source_priority": 5,
+      "source_reliability": 8,
+      "published_at": "2026-12-02",
+      "date_confidence": "high",
+      "date_label": "2026-12-02",
+      "category": "AI 绘画",
+      "status": "必看",
+      "deadline": null,
+      "event_date": null,
+      "event_end_date": null,
+      "location": "",
+      "score": 133,
+      "material_update": false,
+      "alternatives": [],
+      "why_original": "关注内容：A Blog post by Prosus AI on Hugging Face（原文未明确列出版本变化。）"
     }
   ]
 }

@@ -1,4 +1,33 @@
 {
-  "date": "2026-12-06",
-  "items": []
+  "date": "2026-12-07",
+  "items": [
+    {
+      "id": "efc208f8ad044f",
+      "title": "Speech to Text",
+      "url": "https://elevenlabs.io/speech-to-text",
+      "image": "https://eleven-public-cdn.elevenlabs.io/payloadcms/31lhlc8km88-Scribe%20v2.webp",
+      "image_source": "https://elevenlabs.io/speech-to-text",
+      "summary": "Convert speech to text online with Scribe. Transcribe in 99 languages, auto-generate captions, and edit transcripts with STT。",
+      "why": "关注内容：使用 Scribe 在线将语音转换为文本。（原文未明确列出版本变化。）",
+      "action": "建议收藏",
+      "tier": "建议看",
+      "source": "ElevenLabs Blog",
+      "source_type": "声音 / 创作工具",
+      "source_priority": 5,
+      "source_reliability": 6,
+      "published_at": "2026-12-07",
+      "date_confidence": "medium",
+      "date_label": "2026-12-07",
+      "category": "新模型 / 开源",
+      "status": "建议看",
+      "deadline": null,
+      "event_date": null,
+      "event_end_date": null,
+      "location": "",
+      "score": 94,
+      "material_update": false,
+      "alternatives": [],
+      "why_original": "关注内容：Convert speech to text online with Scribe.（原文未明确列出版本变化。）"
+    }
+  ]
 }
