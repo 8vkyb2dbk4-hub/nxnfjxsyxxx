@@ -31,7 +31,7 @@
     {
       "title": "Text to Speech",
       "url": "https://elevenlabs.io/text-to-speech",
-      "last_seen": "2026-12-07",
+      "last_seen": "2026-12-08",
       "content_hash": "eb0cf1e8fbf201",
       "source": "ElevenLabs Blog"
     },
@@ -108,7 +108,7 @@
     {
       "title": "Meshy · API 更新日志 · 2026-12-02 更新",
       "url": "https://docs.meshy.ai/en/api/changelog#update-965aed0cc6",
-      "last_seen": "2026-12-07",
+      "last_seen": "2026-12-08",
       "content_hash": "dea4db65fe2397",
       "source": "Meshy · API 更新日志"
     },
@@ -192,7 +192,7 @@
     {
       "title": "DeepSeek, China, OpenAI, NVIDIA, xAI, TSMC, Stargate, and AI Megaclusters",
       "url": "https://www.youtube.com/watch?v=_1f-o0nqpEI",
-      "last_seen": "2026-11-27",
+      "last_seen": "2026-12-08",
       "content_hash": "8646a50739854c",
       "source": "Lex Fridman · 官方文章与研究"
     },
@@ -213,7 +213,7 @@
     {
       "title": "Release Notes",
       "url": "https://openai.com/products/release-notes",
-      "last_seen": "2026-12-07",
+      "last_seen": "2026-12-08",
       "content_hash": "182fc23f0d1914",
       "source": "OpenAI News"
     },
@@ -248,21 +248,21 @@
     {
       "title": "VIMA: General Robot Manipulation with Multimodal Prompts",
       "url": "https://vimalabs.github.io/",
-      "last_seen": "2026-11-27",
+      "last_seen": "2026-12-08",
       "content_hash": "d1198366711678",
       "source": "Jim Fan · 官方文章与研究"
     },
     {
       "title": "Training and Deploying Visual Agents at Scale",
       "url": "https://searchworks.stanford.edu/view/13967796",
-      "last_seen": "2026-11-27",
+      "last_seen": "2026-12-08",
       "content_hash": "720eef6bcae227",
       "source": "Jim Fan · 官方文章与研究"
     },
     {
       "title": "2021 commencement address at IIT Mumbai",
       "url": "https://www.cs.toronto.edu/~hinton/HintonMumbai.pdf",
-      "last_seen": "2026-11-27",
+      "last_seen": "2026-12-08",
       "content_hash": "38e8a9f53c40c6",
       "source": "Geoffrey Hinton · 官方文章与研究"
     },
@@ -358,13 +358,6 @@
       "source": "Hugging Face Blog"
     },
     {
-      "title": "Niklas Roy Constructs a Functional Pendulum Clock Made Entirely of Trash",
-      "url": "https://www.thisiscolossal.com/2026/09/niklas-roy-glashutte-trash-clock-mechanical-sculpture",
-      "last_seen": "2026-10-08",
-      "content_hash": "4e1d1a9b04f5c8",
-      "source": "Colossal · 新兴手工与当代艺术"
-    },
-    {
       "title": "FLUX 3 Video",
       "url": "https://bfl.ai/models/flux-3-video",
       "last_seen": "2026-10-12",
@@ -374,14 +367,14 @@
     {
       "title": "Responsible AI Development Policy",
       "url": "https://bfl.ai/legal/responsible-ai-development-policy",
-      "last_seen": "2026-12-06",
+      "last_seen": "2026-12-08",
       "content_hash": "52cd0412af3806",
       "source": "Black Forest Labs · 绘画动态"
     },
     {
       "title": "FLUX Tools",
       "url": "https://bfl.ai/models/flux-tools",
-      "last_seen": "2026-11-27",
+      "last_seen": "2026-12-08",
       "content_hash": "f8a1f77ab3c28a",
       "source": "Black Forest Labs · 绘画动态"
     },
@@ -423,8 +416,8 @@
     {
       "title": "Google Antigravity Our agentic development platform",
       "url": "https://antigravity.google/",
-      "last_seen": "2026-12-07",
-      "content_hash": "a9742c3bda38c9",
+      "last_seen": "2026-12-08",
+      "content_hash": "aadf4352d4a389",
       "source": "Google DeepMind Blog"
     },
     {
@@ -491,25 +484,11 @@
       "source": "Black Forest Labs · 绘画动态"
     },
     {
-      "title": "Sharing AI progress in mathematics Research Oct 6, 2026",
-      "url": "https://openai.com/index/sharing-ai-progress-in-mathematics",
-      "last_seen": "2026-10-08",
-      "content_hash": "bbdd6aec495d24",
-      "source": "OpenAI News"
-    },
-    {
       "title": "Atlassian and OpenAI expand their partnership Company Oct 6, 2026",
       "url": "https://openai.com/index/atlassian-partnership",
       "last_seen": "2026-10-18",
       "content_hash": "3ade55da83d165",
       "source": "OpenAI News"
-    },
-    {
-      "title": "How we found 24 Android vulnerabilities using our open source AI security agent",
-      "url": "https://github.blog/security/how-we-found-24-android-vulnerabilities-using-our-open-source-ai-security-agent",
-      "last_seen": "2026-10-08",
-      "content_hash": "4a72882a2763d8",
-      "source": "GitHub Blog"
     },
     {
       "title": "Building Git infrastructure for agent-scale development",
@@ -535,7 +514,7 @@
     {
       "title": "Google Developers blog",
       "url": "https://developers.googleblog.com/",
-      "last_seen": "2026-12-07",
+      "last_seen": "2026-12-08",
       "content_hash": "9d7990042f21b4",
       "source": "Google AI"
     },
@@ -568,38 +547,10 @@
       "source": "Hugging Face Blog"
     },
     {
-      "title": "One Model Family, Two Gold-Level Results: Fine-Tuning Nemotron for IOI and IMO 8 October 7, 2026",
-      "url": "https://huggingface.co/blog/nvidia/nemotron-ioi-and-imo-2026",
-      "last_seen": "2026-10-08",
-      "content_hash": "f9512b097faa0a",
-      "source": "Hugging Face Blog"
-    },
-    {
-      "title": "Purpose-built model for leaked secret detection",
-      "url": "https://github.blog/changelog/2026-10-07-purpose-built-model-for-leaked-secret-detection",
-      "last_seen": "2026-10-08",
-      "content_hash": "cdcf0202bfe6f7",
-      "source": "GitHub Blog"
-    },
-    {
-      "title": "We're making it easier to identify AI-generated content globally.",
-      "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/synth-id-ai-content",
-      "last_seen": "2026-10-08",
-      "content_hash": "40a417cb730953",
-      "source": "Google AI"
-    },
-    {
       "title": "Introducing Claude Haiku 5.5 Claude Haiku 5.5 is our fastest, most capable small model. Built for high-volume work like summarization, subagents, and browser use.",
       "url": "https://www.anthropic.com/claude-haiku-5-5",
       "last_seen": "2026-10-21",
       "content_hash": "1bb93923b43bdb",
-      "source": "Anthropic News"
-    },
-    {
-      "title": "Oct 1, 2026 Announcements Barclays scales Claude to upgrade operations and improve client experience",
-      "url": "https://www.anthropic.com/news/barclays-scales-claude",
-      "last_seen": "2026-10-08",
-      "content_hash": "5e09ffbbf4c37d",
       "source": "Anthropic News"
     },
     {
@@ -2054,7 +2005,7 @@
     {
       "title": "Google Labs Try our AI experiments",
       "url": "https://labs.google/",
-      "last_seen": "2026-11-27",
+      "last_seen": "2026-12-08",
       "content_hash": "065a7d30bd0917",
       "source": "Google DeepMind Blog"
     },
@@ -2544,7 +2495,7 @@
     {
       "title": "“AI百景”｜AI走进教务：AI修业导师，为每位本科生精准解答修业问题 AI 百景 2026年11月13日",
       "url": "https://news.sjtu.edu.cn/aibaijing/20261113/227594.html",
-      "last_seen": "2026-12-07",
+      "last_seen": "2026-12-08",
       "content_hash": "d2b59c3a2a8485",
       "source": "上海交通大学 · 新闻与论坛"
     },
@@ -3125,7 +3076,7 @@
     {
       "title": "Tripo H3.5 Preview: A New Standard for True Fidelity and 3D Printability",
       "url": "https://www.tripo3d.ai/blog/tripo-h3-5",
-      "last_seen": "2026-12-07",
+      "last_seen": "2026-12-08",
       "content_hash": "ea767da4b18bab",
       "source": "Tripo · 官方动态"
     },
@@ -3195,7 +3146,7 @@
     {
       "title": "‘The Book of the Human Body’ Surveys 2,000 Years of Remarkable Anatomical Inquiry",
       "url": "https://www.thisiscolossal.com/2026/11/the-book-of-the-human-body-taschen-anthology",
-      "last_seen": "2026-12-07",
+      "last_seen": "2026-12-08",
       "content_hash": "b99e1cd163a853",
       "source": "Colossal · 新兴手工与当代艺术"
     },
@@ -3265,7 +3216,7 @@
     {
       "title": "Granite Docling V2: Compact Vision-Language Models for End-to-End Document Conversion 48 November 30, 2026",
       "url": "https://huggingface.co/blog/ibm-granite/granite-docling-v2-compact-vision-language-models",
-      "last_seen": "2026-12-07",
+      "last_seen": "2026-12-08",
       "content_hash": "fc79591fa8d81e",
       "source": "Hugging Face Blog"
     },
@@ -3333,10 +3284,10 @@
       "source": "Colossal · 新兴手工与当代艺术"
     },
     {
-      "title": "Introducing DR Tulu 2: An open deep research agent trained in diverse simulated environments allenai • 6 days ago • 15",
+      "title": "Introducing DR Tulu 2: An open deep research agent trained in diverse simulated environments allenai • 7 days ago • 15",
       "url": "https://huggingface.co/blog/allenai/dr-tulu2",
-      "last_seen": "2026-12-07",
-      "content_hash": "d2faede4cdc352",
+      "last_seen": "2026-12-08",
+      "content_hash": "144659279996ed",
       "source": "Hugging Face Blog"
     },
     {
@@ -3356,21 +3307,21 @@
     {
       "title": "23 th Asia Thermal Insulation Material and Energy-saving Technology Exhibition/Asia Green Factory Design, Construction & Facility Conference & Exhibition/Shanghai Clean technology and Equipment Exhibition",
       "url": "https://sniec.net/visit_exhibition.php?month=2026-12&exhibition_id=2921",
-      "last_seen": "2026-12-07",
+      "last_seen": "2026-12-08",
       "content_hash": "eaea11e936e200",
       "source": "上海新国际博览中心 · 展会日程"
     },
     {
       "title": "17th Shanghai International Thermal Management Materials Technology Expo 2026/8th Shanghai International Data Center Liquid Cooling Technology Exhibition 2026",
       "url": "https://sniec.net/visit_exhibition.php?month=2026-12&exhibition_id=2829",
-      "last_seen": "2026-12-07",
+      "last_seen": "2026-12-08",
       "content_hash": "b133b3476c6e47",
       "source": "上海新国际博览中心 · 展会日程"
     },
     {
       "title": "Shanghai Evaporation & Crystallization Technology & Equipment Exhibition/The Shanghai Waste Incineration Power Generation Exhibition/Shanghai Waste Treatme/Shanghai International Exhibition on the Heat Pump Distillationnt & Resource Utilization Exhibition/",
       "url": "https://sniec.net/visit_exhibition.php?month=2026-12&exhibition_id=2918",
-      "last_seen": "2026-12-07",
+      "last_seen": "2026-12-08",
       "content_hash": "a09b691882d627",
       "source": "上海新国际博览中心 · 展会日程"
     },
@@ -3454,7 +3405,7 @@
     {
       "title": "Kling IMAGE 4.0",
       "url": "https://klingai.com/quickstart/kling-image-4-user-guide",
-      "last_seen": "2026-12-07",
+      "last_seen": "2026-12-08",
       "content_hash": "1a72a5abf54be4",
       "source": "Kling 可灵 AI · 视频生成"
     },
@@ -3475,7 +3426,7 @@
     {
       "title": "High-Fidelity AI 3D Generators Compared: Tripo H3.5 vs Meshy 7.5 vs Rodin vs Hi3D (2026)",
       "url": "https://www.tripo3d.ai/blog/tripo-h3-5-vs-meshy-vs-rodin-vs-hi3d",
-      "last_seen": "2026-12-07",
+      "last_seen": "2026-12-08",
       "content_hash": "bd94a139570998",
       "source": "Tripo · 官方动态"
     },
@@ -3517,7 +3468,7 @@
     {
       "title": "Forge V2.0: Cluster-Scale Agentic RL Systems and Algorithms Behind MiniMax M4",
       "url": "https://www.minimax.io/blog/forge-v2",
-      "last_seen": "2026-12-07",
+      "last_seen": "2026-12-08",
       "content_hash": "4524efb1817e11",
       "source": "MiniMax · 海螺模型动态"
     },
@@ -3550,10 +3501,10 @@
       "source": "Lex Fridman · 官方文章与研究"
     },
     {
-      "title": "qwen4 multimodal local-ai Hot Welcome Qwen 4: Cutting-edge intelligence on-device +6 290 December 4, 2026",
+      "title": "qwen4 multimodal local-ai Hot Welcome Qwen 4: Cutting-edge intelligence on-device +6 332 December 4, 2026",
       "url": "https://huggingface.co/blog/qwen4",
-      "last_seen": "2026-12-07",
-      "content_hash": "aad2766738b0ce",
+      "last_seen": "2026-12-08",
+      "content_hash": "8d31b4834c8db7",
       "source": "Hugging Face Blog"
     },
     {
@@ -3571,16 +3522,16 @@
       "source": "上海交通大学 · 新闻与论坛"
     },
     {
-      "title": "Forge V2.0: Cluster-Scale Agentic RL Systems and Algorithms Behind MiniMax M4 MiniMaxAI • 3 days ago • 46",
+      "title": "Forge V2.0: Cluster-Scale Agentic RL Systems and Algorithms Behind MiniMax M4 MiniMaxAI • 4 days ago • 51",
       "url": "https://huggingface.co/blog/MiniMaxAI/forge-v2",
-      "last_seen": "2026-12-07",
-      "content_hash": "1568e1f244f97b",
+      "last_seen": "2026-12-08",
+      "content_hash": "bdd2e93f4022f8",
       "source": "Hugging Face Blog"
     },
     {
       "title": "‘Vanguardistas’ Celebrates 70+ Women Artists Across 100 Years of Latin American History",
       "url": "https://www.thisiscolossal.com/2026/12/vanguardistas-latin-american-women-artists-book",
-      "last_seen": "2026-12-07",
+      "last_seen": "2026-12-08",
       "content_hash": "f3809913b97327",
       "source": "Colossal · 新兴手工与当代艺术"
     },
@@ -3592,10 +3543,10 @@
       "source": "American Craft Council · 手工艺报道"
     },
     {
-      "title": "Ash: a leading Physical AI model built for the edge 30 December 4, 2026",
+      "title": "Ash: a leading Physical AI model built for the edge 37 December 4, 2026",
       "url": "https://huggingface.co/blog/MultiverseComputingCAI/ash-a-compact-robot-model",
-      "last_seen": "2026-12-07",
-      "content_hash": "481b90949529da",
+      "last_seen": "2026-12-08",
+      "content_hash": "6afb62a30ad23f",
       "source": "Hugging Face Blog"
     },
     {
@@ -3643,9 +3594,79 @@
     {
       "title": "Joint statement from Anthropic and OpenAI on recent advances in cryptography",
       "url": "https://www.anthropic.com/news/joint-statement-cryptography",
-      "last_seen": "2026-12-07",
+      "last_seen": "2026-12-08",
       "content_hash": "214b73e32737df",
       "source": "Anthropic News"
+    },
+    {
+      "title": "From Trending Product to 3D Model: An Agent Workflow with AIsa and Tripo",
+      "url": "https://www.tripo3d.ai/blog/aisa-tripo-trending-products-to-3d",
+      "last_seen": "2026-12-08",
+      "content_hash": "92cc1699a50ae0",
+      "source": "Tripo · 官方动态"
+    },
+    {
+      "title": "Through Ethereal Paintings, Ian Beck Balances Dappled Light and Soft Shadows",
+      "url": "https://www.thisiscolossal.com/2026/12/ian-beck-paintings",
+      "last_seen": "2026-12-08",
+      "content_hash": "96705bfcf7bf02",
+      "source": "Colossal · 新兴手工与当代艺术"
+    },
+    {
+      "title": "Doris Salcedo’s Spectral, Life-Size House Is a Web of Human Hair and Wire",
+      "url": "https://www.thisiscolossal.com/2026/12/doris-salcedo-hair-wire-house-installation",
+      "last_seen": "2026-12-08",
+      "content_hash": "0e38ab9b443734",
+      "source": "Colossal · 新兴手工与当代艺术"
+    },
+    {
+      "title": "Sacred Trees Yield Hundreds of Clay Tiles in RojoNegro’s Tribute to Indigenous Knowledge",
+      "url": "https://www.thisiscolossal.com/2026/12/rojonegro-la-asamblea-del-barro-public-sculpture",
+      "last_seen": "2026-12-08",
+      "content_hash": "384c318abc2ef4",
+      "source": "Colossal · 新兴手工与当代艺术"
+    },
+    {
+      "title": "Agent Your 24/7 creative agent",
+      "url": "https://runwayml.com/product/agent",
+      "last_seen": "2026-12-08",
+      "content_hash": "bdaace7323be19",
+      "source": "Runway News"
+    },
+    {
+      "title": "What's New on Tripo | November",
+      "url": "https://www.tripo3d.ai/blog/tripo-november-update",
+      "last_seen": "2026-12-08",
+      "content_hash": "730df44c62bab6",
+      "source": "Tripo · 官方动态"
+    },
+    {
+      "title": "Introducing Tripo App: 3D Any Idea, Anywhere",
+      "url": "https://www.tripo3d.ai/blog/introducing-tripo-app",
+      "last_seen": "2026-12-08",
+      "content_hash": "a5546e17028617",
+      "source": "Tripo · 官方动态"
+    },
+    {
+      "title": "Copilot Fusion: #1 among coding agents, at one-third the cost",
+      "url": "https://github.blog/ai-and-ml/copilot-fusion-1-among-coding-agents-at-one-third-the-cost",
+      "last_seen": "2026-12-08",
+      "content_hash": "9594c6c0071992",
+      "source": "GitHub Blog"
+    },
+    {
+      "title": "声生百卅守初心，薪火赓续颂长征 ——2026上海交通大学学生合唱团专场音乐会圆满举行 2026年12月08日",
+      "url": "https://news.sjtu.edu.cn/jdyw/20261208/228379.html",
+      "last_seen": "2026-12-08",
+      "content_hash": "765e06313771cd",
+      "source": "上海交通大学 · 新闻与论坛"
+    },
+    {
+      "title": "人文学院与上海市文史研究馆联合开展主题党日活动 2026年12月08日",
+      "url": "https://news.sjtu.edu.cn/zhxw/20261208/228370.html",
+      "last_seen": "2026-12-08",
+      "content_hash": "4ffa010c071f33",
+      "source": "上海交通大学 · 新闻与论坛"
     }
   ]
 }

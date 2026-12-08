@@ -1,59 +1,46 @@
 {
-  "date": "2026-12-07",
-  "edition": "AUTO-20261207-5min",
+  "date": "2026-12-08",
+  "edition": "AUTO-20261208-5min",
   "reading_minutes": 5,
-  "headline": "今天筛出 38 条高优先级 AI 信息",
+  "headline": "今天筛出 59 条高优先级 AI 信息",
   "note": "5min 模式：优先一手来源；发布日期不确定的内容会降权；最近重复出现的旧条目默认不再推送。",
   "top3": [
     {
-      "id": "c749f00521f241",
-      "title": "Meshy · API 更新日志 · 2026-12-02 更新",
-      "url": "https://docs.meshy.ai/en/api/changelog#update-965aed0cc6",
-      "image": "https://cdn.meshy.ai/landing-assets/og-images/docs_og.webp",
-      "image_source": "https://docs.meshy.ai/en/api/changelog#update-965aed0cc6",
-      "summary": " API v2 is now generally available. Every task type has one response shape, one set of task routes, and one error format, all under https://api.meshy.ai/openapi/v2/ . Start with the API v2 docs and the v2 Quickstart . To move your。",
-      "why": "更新重点：API v2 现已正式发布。2027 年 1 月 15 日之后，它将不再有新功能。",
+      "id": "15c718aa6af58d",
+      "title": "From Trending Product to 3D Model: An Agent Workflow with AIsa and Tripo",
+      "url": "https://www.tripo3d.ai/blog/aisa-tripo-trending-products-to-3d",
+      "image": "https://cdn-blog.holymolly.ai/media/production/aisa-tripo-trending-products-to-3d-aisa-and-tripo-cover-showing-a-marketplace-listing-and-a-potted-plant-with-a-wireframe-overlay-547a88f9b025.webp",
+      "image_source": "https://www.tripo3d.ai/blog/aisa-tripo-trending-products-to-3d",
+      "summary": "Use AIsa to find trending products, select suitable listing images, and turn them into 3D drafts with Tripo for previews, reviews, or prototyping。",
+      "why": "关注内容：使用 AIsa 查找热门产品，选择合适的商品图片，然后使用 Tripo 将其转换为 3D 草稿，以便预览、审核或制作原型。（原文未明确列出版本变化。）",
       "action": "今天看",
       "tier": "必看",
-      "source": "Meshy · API 更新日志",
+      "source": "Tripo · 官方动态",
       "source_type": "公司 / 官方",
       "source_priority": 5,
       "source_reliability": 10,
-      "published_at": "2026-12-02",
+      "published_at": "2026-12-07",
       "date_confidence": "high",
-      "date_label": "2026-12-02",
+      "date_label": "2026-12-07",
       "category": "游戏与 3D",
       "status": "必看",
       "deadline": null,
       "event_date": null,
       "event_end_date": null,
       "location": "",
-      "score": 163,
+      "score": 165,
       "material_update": true,
       "alternatives": [
         {
-          "source": "Meshy · API 更新日志",
-          "url": "https://docs.meshy.ai/en/api/changelog#update-84b9c5a270"
-        },
-        {
-          "source": "Meshy · API 更新日志",
-          "url": "https://docs.meshy.ai/en/api/changelog#update-8b66a341bc"
-        },
-        {
-          "source": "Meshy · API 更新日志",
-          "url": "https://docs.meshy.ai/en/api/changelog#update-0e5da59471"
-        },
-        {
-          "source": "Meshy · API 更新日志",
-          "url": "https://docs.meshy.ai/en/api/changelog#update-04e59e5d88"
+          "source": "Tripo · 官方动态",
+          "url": "https://www.tripo3d.ai/blog/category/partners"
         }
       ],
-      "resurfaced": true,
-      "why_original": "更新重点：API v2 is now generally available. It gets no new features after January 15, 2027."
+      "why_original": "关注内容：Use AIsa to find trending products, select suitable listing images, and turn them into 3D drafts with Tripo for previews, reviews, or prototyping.（原文未明确列出版本变化。）"
     },
     {
       "id": "fa6d35def0fef7",
-      "title": "Forge V2.0: Cluster-Scale Agentic RL Systems and Algorithms Behind MiniMax M4 MiniMaxAI • 3 days ago • 46",
+      "title": "Forge V2.0: Cluster-Scale Agentic RL Systems and Algorithms Behind MiniMax M4 MiniMaxAI • 4 days ago • 51",
       "url": "https://huggingface.co/blog/MiniMaxAI/forge-v2",
       "image": "https://cdn-uploads.huggingface.co/production/uploads/676e38ad04af5bec20bc9faf/vTJaM3yy5YqUwriamsO1o.png",
       "image_source": "https://huggingface.co/blog/MiniMaxAI/forge-v2",
@@ -122,7 +109,7 @@
       "items": [
         {
           "id": "294380d1fa5d8b",
-          "title": "Ash: a leading Physical AI model built for the edge 30 December 4, 2026",
+          "title": "Ash: a leading Physical AI model built for the edge 37 December 4, 2026",
           "url": "https://huggingface.co/blog/MultiverseComputingCAI/ash-a-compact-robot-model",
           "image": "https://cdn-uploads.huggingface.co/production/uploads/68aea9113e6515ab6246bc1a/qlHcLMa3T031GlcmUkMbY.png",
           "image_source": "https://huggingface.co/blog/MultiverseComputingCAI/ash-a-compact-robot-model",
@@ -214,33 +201,32 @@
           "why_original": "更新重点：Ultra-realistic text-to-speech supports 90 languages and TTS API integrations."
         },
         {
-          "id": "93408d32a891eb",
-          "title": "Forge V2.0: Cluster-Scale Agentic RL Systems and Algorithms Behind MiniMax M4",
-          "url": "https://www.minimax.io/blog/forge-v2",
-          "image": "https://filecdn.minimax.chat/public/fig-6-1-forge-architecture-1-1796377733189.png?x-oss-process=image/format,webp",
-          "image_source": "https://www.minimax.io/blog/forge-v2",
-          "summary": "We recently released MiniMax M4, setting a new state of the art among open-weight models across coding, long-horizon agentic tasks, and multimodal reasoning。",
-          "why": "更新重点：我们最近发布了 MiniMax M4，在编码、长视野代理任务和多模态推理等方面的开放权重模型中树立了新的标杆。",
+          "id": "057316e0125688",
+          "title": "DeepSeek, China, OpenAI, NVIDIA, xAI, TSMC, Stargate, and AI Megaclusters",
+          "url": "https://www.youtube.com/watch?v=_1f-o0nqpEI",
+          "image": "",
+          "image_source": "https://www.youtube.com/watch?v=_1f-o0nqpEI",
+          "summary": "Enjoy the videos and music you love, upload original content, and share it all with friends, family, and the world on YouTube。",
+          "why": "关注内容：享受您喜爱的视频和音乐，上传原创内容，并在YouTube上与朋友、家人和全世界分享。（原文未明确列出版本变化。）",
           "action": "今天看",
           "tier": "必看",
-          "source": "MiniMax · 海螺模型动态",
-          "source_type": "公司 / 官方",
+          "source": "Lex Fridman · 官方文章与研究",
+          "source_type": "专家观点 / 官方主页",
           "source_priority": 5,
           "source_reliability": 10,
-          "published_at": "2026-12-04",
-          "date_confidence": "high",
-          "date_label": "2026-12-04",
+          "published_at": "",
+          "date_confidence": "unknown",
+          "date_label": "日期待确认",
           "category": "AI 影视",
           "status": "必看",
           "deadline": null,
           "event_date": null,
           "event_end_date": null,
           "location": "",
-          "score": 129,
-          "material_update": true,
+          "score": 131,
+          "material_update": false,
           "alternatives": [],
-          "resurfaced": true,
-          "why_original": "更新重点：We recently released MiniMax M4, setting a new state of the art among open-weight models across coding, long-horizon agentic tasks, and multimodal reasoning."
+          "why_original": "关注内容：Enjoy the videos and music you love, upload original content, and share it all with friends, family, and the world on YouTube.（原文未明确列出版本变化。）"
         }
       ]
     },
@@ -249,22 +235,22 @@
       "icon": "◆",
       "items": [
         {
-          "id": "e6da9a143a6899",
-          "title": "Tripo Studio MCP: Create 3D in Your AI Agent",
-          "url": "https://www.tripo3d.ai/blog/category/announcements",
-          "image": "https://cdn-blog.holymolly.ai/media/production/Tripo3D_og.webp",
-          "image_source": "https://www.tripo3d.ai/blog/category/announcements",
-          "summary": "Explore Announcements articles on the Tripo Blog。",
-          "why": "关注内容：在 Tripo 博客上浏览公告文章。（原文未明确列出版本变化。）",
+          "id": "c749f00521f241",
+          "title": "Meshy · API 更新日志 · 2026-12-02 更新",
+          "url": "https://docs.meshy.ai/en/api/changelog#update-965aed0cc6",
+          "image": "https://cdn.meshy.ai/landing-assets/og-images/docs_og.webp",
+          "image_source": "https://docs.meshy.ai/en/api/changelog#update-965aed0cc6",
+          "summary": " API v2 is now generally available. Every task type has one response shape, one set of task routes, and one error format, all under https://api.meshy.ai/openapi/v2/ . Start with the API v2 docs and the v2 Quickstart . To move your。",
+          "why": "更新重点：API v2 现已正式发布。2027 年 1 月 15 日之后，它将不再有新功能。",
           "action": "今天看",
           "tier": "必看",
-          "source": "Tripo · 官方动态",
+          "source": "Meshy · API 更新日志",
           "source_type": "公司 / 官方",
           "source_priority": 5,
           "source_reliability": 10,
-          "published_at": "2026-11-27",
-          "date_confidence": "medium",
-          "date_label": "2026-11-27",
+          "published_at": "2026-12-02",
+          "date_confidence": "high",
+          "date_label": "2026-12-02",
           "category": "游戏与 3D",
           "status": "必看",
           "deadline": null,
@@ -275,30 +261,42 @@
           "material_update": true,
           "alternatives": [
             {
-              "source": "Tripo · 官方动态",
-              "url": "https://www.tripo3d.ai/blog/category/announcements"
+              "source": "Meshy · API 更新日志",
+              "url": "https://docs.meshy.ai/en/api/changelog#update-d8fbcdd1f6"
+            },
+            {
+              "source": "Meshy · API 更新日志",
+              "url": "https://docs.meshy.ai/en/api/changelog#update-84b9c5a270"
+            },
+            {
+              "source": "Meshy · API 更新日志",
+              "url": "https://docs.meshy.ai/en/api/changelog#update-8b66a341bc"
+            },
+            {
+              "source": "Meshy · API 更新日志",
+              "url": "https://docs.meshy.ai/en/api/changelog#update-0e5da59471"
             }
           ],
           "resurfaced": true,
-          "why_original": "关注内容：Explore Announcements articles on the Tripo Blog.（原文未明确列出版本变化。）"
+          "why_original": "更新重点：API v2 is now generally available. It gets no new features after January 15, 2027."
         },
         {
-          "id": "0c85f0994b0dc2",
-          "title": "High-Fidelity AI 3D Generators Compared: Tripo H3.5 vs Meshy 7.5 vs Rodin vs Hi3D (2026)",
-          "url": "https://www.tripo3d.ai/blog/tripo-h3-5-vs-meshy-vs-rodin-vs-hi3d",
-          "image": "https://cdn-blog.holymolly.ai/media/production/h35-comparison-aa0207608d06fb90.webp",
-          "image_source": "https://www.tripo3d.ai/blog/tripo-h3-5-vs-meshy-vs-rodin-vs-hi3d",
-          "summary": "Tripo H3.5 outperforms Meshy 7.5 in reference fidelity, intricate patterns, and detailed geometry. Compare reference fidelity and geometry with Meshy, Rodin, and Hi3D。",
-          "why": "关注内容：在参考保真度、复杂图案和细节几何形状方面，Tripo H3.5 优于 Meshy 7.5。（原文未明确列出版本变化。）",
+          "id": "02f519a1151a43",
+          "title": "What's New on Tripo | November",
+          "url": "https://www.tripo3d.ai/blog/tripo-november-update",
+          "image": "https://cdn-blog.holymolly.ai/media/production/tripo-november-update-tripo-mascot-jumping-against-a-blue-sky-on-the-november-updates-cover-with-callouts-for-h3-5-preview-3d-printability-and-tripo-studio-mcp-32dbd5fa8802.webp",
+          "image_source": "https://www.tripo3d.ai/blog/tripo-november-update",
+          "summary": "Explore Tripo’s November updates, including H3.5 Preview, printability checks and Auto Fix, playable 3D games in Agentic Canvas, and Tripo Studio MCP。",
+          "why": "更新重点：探索 Tripo 的 11 月更新，包括 H3.5 预览版、可打印性检查和自动修复、Agentic Canvas 中的可玩 3D 游戏以及 Tripo Studio MCP。",
           "action": "今天看",
           "tier": "必看",
           "source": "Tripo · 官方动态",
           "source_type": "公司 / 官方",
           "source_priority": 5,
           "source_reliability": 10,
-          "published_at": "2026-12-04",
+          "published_at": "2026-12-07",
           "date_confidence": "high",
-          "date_label": "2026-12-04",
+          "date_label": "2026-12-07",
           "category": "游戏与 3D",
           "status": "必看",
           "deadline": null,
@@ -307,9 +305,17 @@
           "location": "",
           "score": 161,
           "material_update": true,
-          "alternatives": [],
-          "resurfaced": true,
-          "why_original": "关注内容：Tripo H3.5 outperforms Meshy 7.5 in reference fidelity, intricate patterns, and detailed geometry.（原文未明确列出版本变化。）"
+          "alternatives": [
+            {
+              "source": "Tripo · 官方动态",
+              "url": "https://www.tripo3d.ai/blog/category/announcements"
+            },
+            {
+              "source": "Tripo · 官方动态",
+              "url": "https://www.tripo3d.ai/blog/category/announcements"
+            }
+          ],
+          "why_original": "更新重点：Explore Tripo’s November updates, including H3.5 Preview, printability checks and Auto Fix, playable 3D games in Agentic Canvas, and Tripo Studio MCP."
         }
       ]
     },
@@ -318,17 +324,17 @@
       "icon": "⌘",
       "items": [
         {
-          "id": "628fadab515390",
-          "title": "“AI百景”｜AI走进教务：AI修业导师，为每位本科生精准解答修业问题 AI 百景 2026年11月13日",
-          "url": "https://news.sjtu.edu.cn/aibaijing/20261113/227594.html",
+          "id": "bd07a882e9ae3a",
+          "title": "VIMA: General Robot Manipulation with Multimodal Prompts",
+          "url": "https://vimalabs.github.io/",
           "image": "",
-          "image_source": "https://news.sjtu.edu.cn/aibaijing/20261113/227594.html",
-          "summary": "大一新生若计划大二修读辅修，选课时就要提前规划、弄清目标专业的先修课程要求；对新到岗的教务老师来说，学习指南、学生手册等不同学年版本多，既担心一时掌握不全、答不准学生的问题，也常被日常咨询占去大量时间。而现在，无论是学生的选课规划，还是老师的日常答疑，都可以交给AI修业导师。",
-          "why": "关注内容：大一新生若计划大二修读辅修，选课时就要提前规划、弄清目标专业的先修课程要求；对新到岗的教务老师来说，学习指南、学生手册等不同学年版本多，既担心一时掌握不全、答不准学生的问题，也常被日常咨询占去大量时间。而现在，无论是学生的选课规划，还是老师的日常答疑，都可以交给AI修业导师。（原文未明确列出版本变化。）",
+          "image_source": "https://vimalabs.github.io/",
+          "summary": "We answer three main questions during experiments: 1. What is the best recipe for building multi-task transformer-based robot agents with multimodal prompts? 2. What are the scaling properties of our approach in model capacity and。",
+          "why": "关注内容：我们在实验中回答了三个主要问题： 1.（原文未明确列出版本变化。）",
           "action": "建议收藏",
           "tier": "建议看",
-          "source": "上海交通大学 · 新闻与论坛",
-          "source_type": "高校",
+          "source": "Jim Fan · 官方文章与研究",
+          "source_type": "专家观点 / 官方主页",
           "source_priority": 5,
           "source_reliability": 10,
           "published_at": "",
@@ -340,10 +346,43 @@
           "event_date": null,
           "event_end_date": null,
           "location": "",
-          "score": 92,
-          "material_update": true,
+          "score": 104,
+          "material_update": false,
+          "alternatives": [
+            {
+              "source": "Jim Fan · 官方文章与研究",
+              "url": "https://vimalabs.github.io/"
+            }
+          ],
+          "why_original": "关注内容：We answer three main questions during experiments: 1.（原文未明确列出版本变化。）"
+        },
+        {
+          "id": "a797f18c074d01",
+          "title": "Training and Deploying Visual Agents at Scale",
+          "url": "https://searchworks.stanford.edu/view/13967796",
+          "image": "",
+          "image_source": "https://searchworks.stanford.edu/view/13967796",
+          "summary": "官方来源出现与“Training and Deploying Visual Agents at Scale”相关的新条目，完整内容需进入原始来源确认。",
+          "why": "关注内容：大规模培训和部署可视化代理；具体能力与更新细节需查看原文。",
+          "action": "建议收藏",
+          "tier": "建议看",
+          "source": "Jim Fan · 官方文章与研究",
+          "source_type": "专家观点 / 官方主页",
+          "source_priority": 5,
+          "source_reliability": 10,
+          "published_at": "",
+          "date_confidence": "unknown",
+          "date_label": "日期待确认",
+          "category": "Agent / 编程",
+          "status": "建议看",
+          "deadline": null,
+          "event_date": null,
+          "event_end_date": null,
+          "location": "",
+          "score": 100,
+          "material_update": false,
           "alternatives": [],
-          "resurfaced": true
+          "why_original": "关注主题：Training and Deploying Visual Agents at Scale；具体能力与更新细节需查看原文。"
         }
       ]
     },
@@ -353,7 +392,7 @@
       "items": [
         {
           "id": "dbb2285f26a416",
-          "title": "qwen4 multimodal local-ai Hot Welcome Qwen 4: Cutting-edge intelligence on-device +6 290 December 4, 2026",
+          "title": "qwen4 multimodal local-ai Hot Welcome Qwen 4: Cutting-edge intelligence on-device +6 332 December 4, 2026",
           "url": "https://huggingface.co/blog/qwen4",
           "image": "https://huggingface.co/blog/assets/qwen4/thumbnail.png",
           "image_source": "https://huggingface.co/blog/qwen4",
@@ -381,17 +420,17 @@
           "why_original": "关注内容：We’re on a journey to advance and democratize artificial intelligence through open source and open science.（原文未明确列出版本变化。）"
         },
         {
-          "id": "a8f7183c4f7398",
-          "title": "Google Developers blog",
-          "url": "https://developers.googleblog.com/",
-          "image": "https://storage.googleapis.com/gweb-developer-goog-blog-assets/meta/developers-social-media.png",
-          "image_source": "https://developers.googleblog.com/",
-          "summary": "When building a custom enterprise UI on top of Gemini Enterprise's :streamAssist API, developers must manually implement three core authentication layers. These include authenticating users or workloads via Google Identity or Work。",
-          "why": "关注内容：在 Gemini Enterprise 的 :streamAssist API 之上构建自定义企业 UI 时，开发者必须手动实现三个核心身份验证层。（原文未明确列出版本变化。）",
+          "id": "6c76d2d3b0ecad",
+          "title": "Google Antigravity Our agentic development platform",
+          "url": "https://antigravity.google/",
+          "image": "https://antigravity.google/og/index.png",
+          "image_source": "https://antigravity.google/",
+          "summary": "Build, verify, and run Gemini-powered AI agents with Google Antigravity. Available free on macOS, Windows, and Linux as a Desktop App, IDE, CLI, and Python SDK。",
+          "why": "关注内容：使用 Google Antigravity 构建、验证和运行由 Gemini 提供支持的 AI 代理。（原文未明确列出版本变化。）",
           "action": "今天看",
           "tier": "必看",
-          "source": "Google AI",
-          "source_type": "公司 / 官方",
+          "source": "Google DeepMind Blog",
+          "source_type": "实验室 / 官方",
           "source_priority": 5,
           "source_reliability": 10,
           "published_at": "",
@@ -407,14 +446,69 @@
           "material_update": true,
           "alternatives": [],
           "resurfaced": true,
-          "why_original": "关注内容：When building a custom enterprise UI on top of Gemini Enterprise's :streamAssist API, developers must manually implement three core authentication layers.（原文未明确列出版本变化。）"
+          "why_original": "关注内容：Build, verify, and run Gemini-powered AI agents with Google Antigravity.（原文未明确列出版本变化。）"
         }
       ]
     },
     {
       "name": "论坛 / 展会",
       "icon": "◉",
-      "items": []
+      "items": [
+        {
+          "id": "a2419f81cd2083",
+          "title": "声生百卅守初心，薪火赓续颂长征 ——2026上海交通大学学生合唱团专场音乐会圆满举行 2026年12月08日",
+          "url": "https://news.sjtu.edu.cn/jdyw/20261208/228379.html",
+          "image": "",
+          "image_source": "https://news.sjtu.edu.cn/jdyw/20261208/228379.html",
+          "summary": "“声”，是思源湖畔的弦歌不辍，是声驰四海的回响；“生”，是生生不息的长征薪火，是一代代交大人饮水思源、爱国荣校的赤子之心。",
+          "why": "关注内容：“声”，是思源湖畔的弦歌不辍，是声驰四海的回响；“生”，是生生不息的长征薪火，是一代代交大人饮水思源、爱国荣校的赤子之心。（原文未明确列出版本变化。）",
+          "action": "建议收藏",
+          "tier": "建议看",
+          "source": "上海交通大学 · 新闻与论坛",
+          "source_type": "高校",
+          "source_priority": 5,
+          "source_reliability": 10,
+          "published_at": "",
+          "date_confidence": "unknown",
+          "date_label": "日期待确认",
+          "category": "论坛 / 展会",
+          "status": "建议看",
+          "deadline": null,
+          "event_date": "2026-12-08",
+          "event_end_date": null,
+          "location": "",
+          "score": 108,
+          "material_update": false,
+          "alternatives": []
+        },
+        {
+          "id": "bf34179c2fa585",
+          "title": "人文学院与上海市文史研究馆联合开展主题党日活动 2026年12月08日",
+          "url": "https://news.sjtu.edu.cn/zhxw/20261208/228370.html",
+          "image": "",
+          "image_source": "https://news.sjtu.edu.cn/zhxw/20261208/228370.html",
+          "summary": "为进一步加强基层党组织建设，引导党员从上海丰富的历史文化中汲取奋进力量，12月2日下午，上海交通大学人文学院中文系党支部、行政党支部与上海市文史研究馆办公室党支部联合开展主题党日活动。三个支部以书画观展、座谈交流和旧址研学等多元形式，共同探索党建工作与人文研究、文化服务相互促进的新路径。",
+          "why": "关注内容：为进一步加强基层党组织建设，引导党员从上海丰富的历史文化中汲取奋进力量，12月2日下午，上海交通大学人文学院中文系党支部、行政党支部与上海市文史研究馆办公室党支部联合开展主题党日活动。三个支部以书画观展、座谈交流和旧址研学等多元形式，共同探索党建工作与人文研究、文化服务相互促进的新路径。（原文未明确列出版本变化。）",
+          "action": "建议收藏",
+          "tier": "建议看",
+          "source": "上海交通大学 · 新闻与论坛",
+          "source_type": "高校",
+          "source_priority": 5,
+          "source_reliability": 10,
+          "published_at": "",
+          "date_confidence": "unknown",
+          "date_label": "日期待确认",
+          "category": "论坛 / 展会",
+          "status": "建议看",
+          "deadline": null,
+          "event_date": "2026-12-08",
+          "event_end_date": null,
+          "location": "",
+          "score": 108,
+          "material_update": false,
+          "alternatives": []
+        }
+      ]
     }
   ]
 }
