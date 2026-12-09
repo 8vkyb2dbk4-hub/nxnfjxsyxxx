@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-08T16:09:16+08:00",
+  "generated_at": "2026-12-09T15:38:48+08:00",
   "range_days": 7,
   "headline": "过去一周真正值得记住的 AI 变化",
   "items": [
@@ -28,7 +28,12 @@
       "location": "",
       "score": 165,
       "material_update": true,
-      "alternatives": [],
+      "alternatives": [
+        {
+          "source": "Tripo · 官方动态",
+          "url": "https://www.tripo3d.ai/blog/category/partners"
+        }
+      ],
       "why_original": "关注内容：Use AIsa to find trending products, select suitable listing images, and turn them into 3D drafts with Tripo for previews, reviews, or prototyping.（原文未明确列出版本变化。）"
     },
     {
@@ -79,7 +84,7 @@
     },
     {
       "id": "fa6d35def0fef7",
-      "title": "Forge V2.0: Cluster-Scale Agentic RL Systems and Algorithms Behind MiniMax M4 MiniMaxAI • 4 days ago • 51",
+      "title": "Forge V2.0: Cluster-Scale Agentic RL Systems and Algorithms Behind MiniMax M4 MiniMaxAI • 5 days ago • 55",
       "url": "https://huggingface.co/blog/MiniMaxAI/forge-v2",
       "image": "https://cdn-uploads.huggingface.co/production/uploads/676e38ad04af5bec20bc9faf/vTJaM3yy5YqUwriamsO1o.png",
       "image_source": "https://huggingface.co/blog/MiniMaxAI/forge-v2",
@@ -103,6 +108,10 @@
       "score": 141,
       "material_update": true,
       "alternatives": [
+        {
+          "source": "Hugging Face Blog",
+          "url": "https://huggingface.co/blog/MiniMaxAI/forge-v2"
+        },
         {
           "source": "Hugging Face Blog",
           "url": "https://huggingface.co/blog/MiniMaxAI/forge-v2"
@@ -156,6 +165,10 @@
         {
           "source": "OpenAI News",
           "url": "https://openai.com/products/release-notes"
+        },
+        {
+          "source": "OpenAI News",
+          "url": "https://openai.com/products/release-notes"
         }
       ],
       "resurfaced": true,
@@ -188,35 +201,6 @@
       "material_update": false,
       "alternatives": [],
       "why_original": "关注内容：A Blog post by LiteRT Community (FKA TFLite) on Hugging Face（原文未明确列出版本变化。）"
-    },
-    {
-      "id": "a5c3d321385253",
-      "title": "Building the interaction layer for AI: Everything announced at ElevenLabs Summit NYC",
-      "url": "https://elevenlabs.io/blog/nyc-summit",
-      "image": "https://eleven-public-cdn.elevenlabs.io/payloadcms/jd8xet1p04m-Horizontal.webp",
-      "image_source": "https://elevenlabs.io/blog/nyc-summit",
-      "summary": "Everything ElevenLabs announced at its NYC Summit: fine-tuning, Interaction Engine, Memory, Routines, ElevenAI, Partner Program, and Marketplace。",
-      "why": "关注内容：ElevenLabs 在纽约峰会上宣布的所有内容：微调、交互引擎、记忆、例程、ElevenAI、合作伙伴计划和市场。（原文未明确列出版本变化。）",
-      "action": "今天看",
-      "tier": "必看",
-      "source": "ElevenLabs Blog",
-      "source_type": "声音 / 创作工具",
-      "source_priority": 5,
-      "source_reliability": 6,
-      "published_at": "2026-11-11",
-      "date_confidence": "high",
-      "date_label": "2026-11-11",
-      "category": "AI 影视",
-      "status": "必看",
-      "deadline": null,
-      "event_date": null,
-      "event_end_date": null,
-      "location": "",
-      "score": 135,
-      "material_update": true,
-      "alternatives": [],
-      "resurfaced": true,
-      "why_original": "关注内容：Everything ElevenLabs announced at its NYC Summit: fine-tuning, Interaction Engine, Memory, Routines, ElevenAI, Partner Program, and Marketplace.（原文未明确列出版本变化。）"
     },
     {
       "id": "7d9b2122caf561",
@@ -273,6 +257,34 @@
       "score": 133,
       "material_update": false,
       "alternatives": []
+    },
+    {
+      "id": "932be85884233e",
+      "title": "Made to order: generating personalised home pages ProsusAI • about 3 hours ago • 10",
+      "url": "https://huggingface.co/blog/ProsusAI/made-to-order-generating-personalised-home-pages",
+      "image": "https://cdn-uploads.huggingface.co/production/uploads/6b0ff7c99205e7fcc3475ab2/wpGdBS8QmZHvtgAQMp8ns.png",
+      "image_source": "https://huggingface.co/blog/ProsusAI/made-to-order-generating-personalised-home-pages",
+      "summary": "A Blog post by Prosus AI on Hugging Face。",
+      "why": "关注内容：Prosus AI 在 Hugging Face 上发布的博客文章（原文未明确列出版本变化。）",
+      "action": "今天看",
+      "tier": "必看",
+      "source": "Hugging Face Blog",
+      "source_type": "开源社区",
+      "source_priority": 5,
+      "source_reliability": 8,
+      "published_at": "2026-12-02",
+      "date_confidence": "high",
+      "date_label": "2026-12-02",
+      "category": "AI 绘画",
+      "status": "必看",
+      "deadline": null,
+      "event_date": null,
+      "event_end_date": null,
+      "location": "",
+      "score": 133,
+      "material_update": false,
+      "alternatives": [],
+      "why_original": "关注内容：A Blog post by Prosus AI on Hugging Face（原文未明确列出版本变化。）"
     }
   ]
 }
