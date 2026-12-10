@@ -1,6 +1,6 @@
 {
-  "date": "2026-12-09",
-  "start_date": "2026-09-09",
+  "date": "2026-12-10",
+  "start_date": "2026-09-10",
   "items": [
     {
       "id": "6edef90de05fa4",
@@ -444,14 +444,6 @@
     }
   ],
   "errors": [
-    {
-      "source": "浙江大学人工智能研究所",
-      "error": "ConnectionError: HTTPConnectionPool(host='www.cs.zju.edu.cn', port=80): Max retries exceeded with url: /csen/27047/list.htm (Caused by NewConnectionError(\"HTTPConnection(host='www.cs.zju.edu.cn', port=80): Failed to establish a new connection: [Errno 101] Network is unreachable\"))"
-    },
-    {
-      "source": "浙江大学大数据研究中心 · 学术报告",
-      "error": "ConnectionError: HTTPSConnectionPool(host='bcds.zju.edu.cn', port=443): Max retries exceeded with url: /xsjz/list.htm (Caused by NewConnectionError(\"HTTPSConnection(host='bcds.zju.edu.cn', port=443): Failed to establish a new connection: [Errno 101] Network is unreachable\"))"
-    },
     {
       "source": "中国航海博物馆 · 展览与讲座",
       "error": "ConnectionError: HTTPSConnectionPool(host='www.shmmc.com.cn', port=443): Max retries exceeded with url: / (Caused by NewConnectionError(\"HTTPSConnection(host='www.shmmc.com.cn', port=443): Failed to establish a new connection: [Errno 101] Network is unreachable\"))"
