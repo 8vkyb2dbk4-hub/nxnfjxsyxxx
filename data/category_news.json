@@ -1,6 +1,6 @@
 {
-  "date": "2026-12-10",
-  "start_date": "2026-09-10",
+  "date": "2026-12-11",
+  "start_date": "2026-09-11",
   "items": [
     {
       "id": "6edef90de05fa4",
@@ -415,35 +415,13 @@
       "location": "",
       "score": 137,
       "material_update": false
-    },
-    {
-      "id": "09a3075dd45c6a",
-      "title": "Universal Music Group and ElevenLabs announce multi-year strategic agreement",
-      "url": "https://elevenlabs.io/blog/umg",
-      "image": "https://eleven-public-cdn.elevenlabs.io/payloadcms/y7imvrvroa7-Updated-UMG-logo-lock-up.webp",
-      "image_source": "https://elevenlabs.io/blog/umg",
-      "summary": "Multi-year licensing agreement and strategic collaboration, starting with launch of a new AI-powered music platform for fans。",
-      "why": "更新重点：Multi-year licensing agreement and strategic collaboration, starting with launch of a new AI-powered music platform for fans.",
-      "action": "今天看",
-      "tier": "必看",
-      "source": "ElevenLabs Blog",
-      "source_type": "声音 / 创作工具",
-      "source_priority": 5,
-      "source_reliability": 6,
-      "published_at": "2026-09-10",
-      "date_confidence": "high",
-      "date_label": "2026-09-10",
-      "category": "AI 影视",
-      "status": "必看",
-      "deadline": null,
-      "event_date": null,
-      "event_end_date": null,
-      "location": "",
-      "score": 135,
-      "material_update": false
     }
   ],
   "errors": [
+    {
+      "source": "上海博物馆 · 展览与公共活动",
+      "error": "HTTPError: 502 Server Error: Bad Gateway for url: https://www.shanghaimuseum.cn/mu/frontend/pg/index"
+    },
     {
       "source": "中国航海博物馆 · 展览与讲座",
       "error": "ConnectionError: HTTPSConnectionPool(host='www.shmmc.com.cn', port=443): Max retries exceeded with url: / (Caused by NewConnectionError(\"HTTPSConnection(host='www.shmmc.com.cn', port=443): Failed to establish a new connection: [Errno 101] Network is unreachable\"))"
@@ -471,6 +449,10 @@
     {
       "source": "浙江省游戏行业协会 · 会展活动",
       "error": "HTTPError: 404 Client Error: Not Found for url: https://www.zjgia.org.cn/pic.aspx?classid=183"
+    },
+    {
+      "source": "上海博物馆 · 当前特别展览",
+      "error": "HTTPError: 502 Server Error: Bad Gateway for url: https://www.shanghaimuseum.cn/mu/frontend/pg/display/offline-exhibit"
     },
     {
       "source": "OpenAI · 官方 X",
