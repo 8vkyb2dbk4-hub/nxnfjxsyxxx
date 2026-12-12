@@ -1,6 +1,6 @@
 {
-  "date": "2026-12-11",
-  "start_date": "2026-09-11",
+  "date": "2026-12-12",
+  "start_date": "2026-09-12",
   "items": [
     {
       "id": "6edef90de05fa4",
@@ -419,10 +419,6 @@
   ],
   "errors": [
     {
-      "source": "上海博物馆 · 展览与公共活动",
-      "error": "HTTPError: 502 Server Error: Bad Gateway for url: https://www.shanghaimuseum.cn/mu/frontend/pg/index"
-    },
-    {
       "source": "中国航海博物馆 · 展览与讲座",
       "error": "ConnectionError: HTTPSConnectionPool(host='www.shmmc.com.cn', port=443): Max retries exceeded with url: / (Caused by NewConnectionError(\"HTTPSConnection(host='www.shmmc.com.cn', port=443): Failed to establish a new connection: [Errno 101] Network is unreachable\"))"
     },
@@ -449,10 +445,6 @@
     {
       "source": "浙江省游戏行业协会 · 会展活动",
       "error": "HTTPError: 404 Client Error: Not Found for url: https://www.zjgia.org.cn/pic.aspx?classid=183"
-    },
-    {
-      "source": "上海博物馆 · 当前特别展览",
-      "error": "HTTPError: 502 Server Error: Bad Gateway for url: https://www.shanghaimuseum.cn/mu/frontend/pg/display/offline-exhibit"
     },
     {
       "source": "OpenAI · 官方 X",
@@ -529,10 +521,6 @@
     {
       "source": "Lex Fridman · 专家分享",
       "error": "RuntimeError: 未配置 X API 授权；使用该机构官网备用来源"
-    },
-    {
-      "source": "快手官方动态 · 视频生成",
-      "error": "HTTPError: 403 Client Error: Forbidden for url: https://ir.kuaishou.com/news-events/company-news/"
     }
   ]
 }

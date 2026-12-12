@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-11T19:59:49+08:00",
+  "generated_at": "2026-12-12T20:17:57+08:00",
   "range_days": 7,
   "headline": "过去一周真正值得记住的 AI 变化",
   "items": [
@@ -29,6 +29,10 @@
       "score": 165,
       "material_update": true,
       "alternatives": [
+        {
+          "source": "Tripo · 官方动态",
+          "url": "https://www.tripo3d.ai/blog/category/partners"
+        },
         {
           "source": "Tripo · 官方动态",
           "url": "https://www.tripo3d.ai/blog/category/partners"
@@ -73,10 +77,6 @@
         {
           "source": "Meshy · API 更新日志",
           "url": "https://docs.meshy.ai/en/api/changelog#update-965aed0cc6"
-        },
-        {
-          "source": "Meshy · API 更新日志",
-          "url": "https://docs.meshy.ai/en/api/changelog#update-965aed0cc6"
         }
       ],
       "resurfaced": true,
@@ -84,7 +84,7 @@
     },
     {
       "id": "fa6d35def0fef7",
-      "title": "Forge V2.0: Cluster-Scale Agentic RL Systems and Algorithms Behind MiniMax M4 MiniMaxAI • 7 days ago • 61",
+      "title": "Forge V2.0: Cluster-Scale Agentic RL Systems and Algorithms Behind MiniMax M4 MiniMaxAI • 8 days ago • 62",
       "url": "https://huggingface.co/blog/MiniMaxAI/forge-v2",
       "image": "https://cdn-uploads.huggingface.co/production/uploads/676e38ad04af5bec20bc9faf/vTJaM3yy5YqUwriamsO1o.png",
       "image_source": "https://huggingface.co/blog/MiniMaxAI/forge-v2",
