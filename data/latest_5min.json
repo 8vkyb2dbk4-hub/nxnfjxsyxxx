@@ -1,8 +1,8 @@
 {
-  "date": "2026-12-12",
-  "edition": "AUTO-20261212-5min",
+  "date": "2026-12-13",
+  "edition": "AUTO-20261213-5min",
   "reading_minutes": 5,
-  "headline": "今天筛出 76 条高优先级 AI 信息",
+  "headline": "今天筛出 77 条高优先级 AI 信息",
   "note": "5min 模式：优先一手来源；发布日期不确定的内容会降权；最近重复出现的旧条目默认不再推送。",
   "top3": [
     {
@@ -36,7 +36,7 @@
     },
     {
       "id": "fa6d35def0fef7",
-      "title": "Forge V2.0: Cluster-Scale Agentic RL Systems and Algorithms Behind MiniMax M4 MiniMaxAI • 8 days ago • 62",
+      "title": "Forge V2.0: Cluster-Scale Agentic RL Systems and Algorithms Behind MiniMax M4 MiniMaxAI • 9 days ago • 63",
       "url": "https://huggingface.co/blog/MiniMaxAI/forge-v2",
       "image": "https://cdn-uploads.huggingface.co/production/uploads/676e38ad04af5bec20bc9faf/vTJaM3yy5YqUwriamsO1o.png",
       "image_source": "https://huggingface.co/blog/MiniMaxAI/forge-v2",
@@ -133,22 +133,22 @@
           "why_original": "关注内容：A Blog post by Multiverse Computing on Hugging Face（原文未明确列出版本变化。）"
         },
         {
-          "id": "faa8c5f208cf38",
-          "title": "MaxSim, Explained: Why One Line of Text Can Hijack ColPali k21993 • 6 days ago • 4",
-          "url": "https://huggingface.co/blog/k21993/spike-hijacking",
-          "image": "https://cdn-uploads.huggingface.co/production/uploads/64c16a72369e2f615f5c74f9/NdQ5le-WixTiO7pyrcGuk.png",
-          "image_source": "https://huggingface.co/blog/k21993/spike-hijacking",
-          "summary": "A Blog post by karthik suresh on Hugging Face。",
-          "why": "中文关注重点暂未生成；该内容的具体能力和更新需查看原文。",
+          "id": "475539a3fdecb9",
+          "title": "The Brain Teaching Challenge: How Would You Teach 1,024 Digital Neurons? FINAL-Bench • about 20 hours ago • 7",
+          "url": "https://huggingface.co/blog/FINAL-Bench/the-brain-teaching-challenge-how-would-you-teach-1",
+          "image": "https://cdn-uploads.huggingface.co/production/uploads/6905bc786cb49b1f11d32728/k6oi8iV6SKk-jSauYFxVs.png",
+          "image_source": "https://huggingface.co/blog/FINAL-Bench/the-brain-teaching-challenge-how-would-you-teach-1",
+          "summary": "A Blog post by FINAL_Bench on Hugging Face。",
+          "why": "关注内容：FINAL_Bench在拥抱脸上的博客帖子（原文未明确列出版本变化。）",
           "action": "今天看",
           "tier": "必看",
           "source": "Hugging Face Blog",
           "source_type": "开源社区",
           "source_priority": 5,
           "source_reliability": 8,
-          "published_at": "2026-12-06",
+          "published_at": "2026-12-12",
           "date_confidence": "high",
-          "date_label": "2026-12-06",
+          "date_label": "2026-12-12",
           "category": "AI 绘画",
           "status": "必看",
           "deadline": null,
@@ -158,7 +158,7 @@
           "score": 133,
           "material_update": false,
           "alternatives": [],
-          "why_original": "关注内容：A Blog post by karthik suresh on Hugging Face（原文未明确列出版本变化。）"
+          "why_original": "关注内容：A Blog post by FINAL_Bench on Hugging Face（原文未明确列出版本变化。）"
         }
       ]
     },
@@ -347,39 +347,6 @@
           "material_update": true,
           "alternatives": [],
           "resurfaced": true
-        },
-        {
-          "id": "49c4703f140ca3",
-          "title": "NVIDIA - The $4 Trillion Company & the AI Revolution",
-          "url": "https://www.youtube.com/watch?v=vif8NQcjVf0",
-          "image": "",
-          "image_source": "https://www.youtube.com/watch?v=vif8NQcjVf0",
-          "summary": "官方来源出现与“NVIDIA - The $4 Trillion Company & the AI Revo”相关的新条目，完整内容需进入原始来源确认。",
-          "why": "关注内容：英伟达- $ 4万亿美元的公司和人工智能革命；具体能力与更新细节需查看原文。",
-          "action": "建议收藏",
-          "tier": "建议看",
-          "source": "Lex Fridman · 官方文章与研究",
-          "source_type": "专家观点 / 官方主页",
-          "source_priority": 5,
-          "source_reliability": 10,
-          "published_at": "",
-          "date_confidence": "unknown",
-          "date_label": "日期待确认",
-          "category": "Agent / 编程",
-          "status": "建议看",
-          "deadline": null,
-          "event_date": null,
-          "event_end_date": null,
-          "location": "",
-          "score": 92,
-          "material_update": false,
-          "alternatives": [
-            {
-              "source": "Lex Fridman · 官方文章与研究",
-              "url": "https://www.youtube.com/watch?v=vif8NQcjVf0"
-            }
-          ],
-          "why_original": "关注主题：NVIDIA - The $4 Trillion Company & the AI Revolution；具体能力与更新细节需查看原文。"
         }
       ]
     },
@@ -418,7 +385,7 @@
         },
         {
           "id": "cf110853a2fa5f",
-          "title": "Training the next Olmo with Google Cloud TPUs 12 December 10, 2026",
+          "title": "Training the next Olmo with Google Cloud TPUs 16 December 10, 2026",
           "url": "https://huggingface.co/blog/allenai/google-cloud-neurips",
           "image": "https://cdn-uploads.huggingface.co/production/uploads/638e39b249de7ae552d977b5/Wk_3rI123oP2lzt2RJjVt.png",
           "image_source": "https://huggingface.co/blog/allenai/google-cloud-neurips",

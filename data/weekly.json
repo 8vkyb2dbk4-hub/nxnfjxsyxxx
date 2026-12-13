@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-12T20:17:57+08:00",
+  "generated_at": "2026-12-13T17:59:01+08:00",
   "range_days": 7,
   "headline": "过去一周真正值得记住的 AI 变化",
   "items": [
@@ -73,18 +73,13 @@
       "location": "",
       "score": 163,
       "material_update": true,
-      "alternatives": [
-        {
-          "source": "Meshy · API 更新日志",
-          "url": "https://docs.meshy.ai/en/api/changelog#update-965aed0cc6"
-        }
-      ],
+      "alternatives": [],
       "resurfaced": true,
       "why_original": "更新重点：API v2 is now generally available. It gets no new features after January 15, 2027."
     },
     {
       "id": "fa6d35def0fef7",
-      "title": "Forge V2.0: Cluster-Scale Agentic RL Systems and Algorithms Behind MiniMax M4 MiniMaxAI • 8 days ago • 62",
+      "title": "Forge V2.0: Cluster-Scale Agentic RL Systems and Algorithms Behind MiniMax M4 MiniMaxAI • 9 days ago • 63",
       "url": "https://huggingface.co/blog/MiniMaxAI/forge-v2",
       "image": "https://cdn-uploads.huggingface.co/production/uploads/676e38ad04af5bec20bc9faf/vTJaM3yy5YqUwriamsO1o.png",
       "image_source": "https://huggingface.co/blog/MiniMaxAI/forge-v2",

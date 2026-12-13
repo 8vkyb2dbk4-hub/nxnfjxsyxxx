@@ -1,4 +1,33 @@
 {
-  "date": "2026-12-12",
-  "items": []
+  "date": "2026-12-13",
+  "items": [
+    {
+      "id": "891aff42f74027",
+      "title": "How to Make 3D Models with GPT-6.3 Astra",
+      "url": "https://www.tripo3d.ai/blog/gpt-6-3-astra-3d-models",
+      "image": "https://cdn-blog.holymolly.ai/media/production/how-to-make-3d-models-with-gpt-6-3-astra-gpt-6-3-astra-3d-modeling-cover-comparing-a-blender-rider-with-a-rider-built-using-tripo-d0b0359d8e.webp",
+      "image_source": "https://www.tripo3d.ai/blog/gpt-6-3-astra-3d-models",
+      "summary": "Compare six image-to-3D tests, then see how GPT-6.3 Astra uses a reference video to animate a rider built from textured Tripo meshes in Blender。",
+      "why": "关注内容：比较六项图像转 3D 测试，然后看看 GPT-6.3 Astra 如何使用参考视频为在 Blender 中由带纹理的 Tripo 网格构建的骑手赋予动画效果。（原文未明确列出版本变化。）",
+      "action": "今天看",
+      "tier": "必看",
+      "source": "Tripo · 官方动态",
+      "source_type": "公司 / 官方",
+      "source_priority": 5,
+      "source_reliability": 10,
+      "published_at": "2026-12-13",
+      "date_confidence": "high",
+      "date_label": "2026-12-13",
+      "category": "游戏与 3D",
+      "status": "必看",
+      "deadline": null,
+      "event_date": null,
+      "event_end_date": null,
+      "location": "",
+      "score": 155,
+      "material_update": true,
+      "alternatives": [],
+      "why_original": "关注内容：Compare six image-to-3D tests, then see how GPT-6.3 Astra uses a reference video to animate a rider built from textured Tripo meshes in Blender.（原文未明确列出版本变化。）"
+    }
+  ]
 }
