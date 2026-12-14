@@ -1,8 +1,8 @@
 {
-  "date": "2026-12-13",
-  "edition": "AUTO-20261213-5min",
+  "date": "2026-12-14",
+  "edition": "AUTO-20261214-5min",
   "reading_minutes": 5,
-  "headline": "今天筛出 77 条高优先级 AI 信息",
+  "headline": "今天筛出 79 条高优先级 AI 信息",
   "note": "5min 模式：优先一手来源；发布日期不确定的内容会降权；最近重复出现的旧条目默认不再推送。",
   "top3": [
     {
@@ -36,7 +36,7 @@
     },
     {
       "id": "fa6d35def0fef7",
-      "title": "Forge V2.0: Cluster-Scale Agentic RL Systems and Algorithms Behind MiniMax M4 MiniMaxAI • 9 days ago • 63",
+      "title": "Forge V2.0: Cluster-Scale Agentic RL Systems and Algorithms Behind MiniMax M4 MiniMaxAI • 10 days ago • 65",
       "url": "https://huggingface.co/blog/MiniMaxAI/forge-v2",
       "image": "https://cdn-uploads.huggingface.co/production/uploads/676e38ad04af5bec20bc9faf/vTJaM3yy5YqUwriamsO1o.png",
       "image_source": "https://huggingface.co/blog/MiniMaxAI/forge-v2",
@@ -105,7 +105,7 @@
       "items": [
         {
           "id": "294380d1fa5d8b",
-          "title": "Ash: a leading Physical AI model built for the edge 42 December 4, 2026",
+          "title": "Ash: a leading Physical AI model built for the edge 43 December 4, 2026",
           "url": "https://huggingface.co/blog/MultiverseComputingCAI/ash-a-compact-robot-model",
           "image": "https://cdn-uploads.huggingface.co/production/uploads/68aea9113e6515ab6246bc1a/qlHcLMa3T031GlcmUkMbY.png",
           "image_source": "https://huggingface.co/blog/MultiverseComputingCAI/ash-a-compact-robot-model",
@@ -133,22 +133,22 @@
           "why_original": "关注内容：A Blog post by Multiverse Computing on Hugging Face（原文未明确列出版本变化。）"
         },
         {
-          "id": "475539a3fdecb9",
-          "title": "The Brain Teaching Challenge: How Would You Teach 1,024 Digital Neurons? FINAL-Bench • about 20 hours ago • 7",
-          "url": "https://huggingface.co/blog/FINAL-Bench/the-brain-teaching-challenge-how-would-you-teach-1",
-          "image": "https://cdn-uploads.huggingface.co/production/uploads/6905bc786cb49b1f11d32728/k6oi8iV6SKk-jSauYFxVs.png",
-          "image_source": "https://huggingface.co/blog/FINAL-Bench/the-brain-teaching-challenge-how-would-you-teach-1",
-          "summary": "A Blog post by FINAL_Bench on Hugging Face。",
-          "why": "关注内容：FINAL_Bench在拥抱脸上的博客帖子（原文未明确列出版本变化。）",
+          "id": "cc116cbd7a9e49",
+          "title": "Beyond Free Speech: Why Controlling Your AI Is a Fight for Free Thought darkc0de • about 24 hours ago • 3",
+          "url": "https://huggingface.co/blog/darkc0de/beyond-free-speech-why-controlling-your-ai-is-a-fi",
+          "image": "https://cdn-uploads.huggingface.co/production/uploads/6540a02d1389943fef4d2640/e1nenfRWxAA9X1V18xMii.png",
+          "image_source": "https://huggingface.co/blog/darkc0de/beyond-free-speech-why-controlling-your-ai-is-a-fi",
+          "summary": "A Blog post by Sonny DeSorbo on Hugging Face。",
+          "why": "关注内容：Sonny DeSorbo在Hugging Face上发布的博客文章（原文未明确列出版本变化。）",
           "action": "今天看",
           "tier": "必看",
           "source": "Hugging Face Blog",
           "source_type": "开源社区",
           "source_priority": 5,
           "source_reliability": 8,
-          "published_at": "2026-12-12",
+          "published_at": "2026-12-13",
           "date_confidence": "high",
-          "date_label": "2026-12-12",
+          "date_label": "2026-12-13",
           "category": "AI 绘画",
           "status": "必看",
           "deadline": null,
@@ -158,7 +158,7 @@
           "score": 133,
           "material_update": false,
           "alternatives": [],
-          "why_original": "关注内容：A Blog post by FINAL_Bench on Hugging Face（原文未明确列出版本变化。）"
+          "why_original": "关注内容：A Blog post by Sonny DeSorbo on Hugging Face（原文未明确列出版本变化。）"
         }
       ]
     },
@@ -180,9 +180,9 @@
           "source_type": "声音 / 创作工具",
           "source_priority": 5,
           "source_reliability": 6,
-          "published_at": "2026-12-11",
+          "published_at": "2026-12-14",
           "date_confidence": "medium",
-          "date_label": "2026-12-11",
+          "date_label": "2026-12-14",
           "category": "AI 影视",
           "status": "必看",
           "deadline": null,
@@ -321,6 +321,33 @@
       "icon": "⌘",
       "items": [
         {
+          "id": "6b19d10af9fbd9",
+          "title": "The dangerous myth behind AI agent hacks",
+          "url": "https://www.ft.com/content/7afaf77b-b027-4a0f-8d53-5e88e7d6f5e4",
+          "image": "",
+          "image_source": "https://www.ft.com/content/7afaf77b-b027-4a0f-8d53-5e88e7d6f5e4",
+          "summary": "官方来源出现与“The dangerous myth behind AI agent hacks”相关的新条目，完整内容需进入原始来源确认。",
+          "why": "关注主题：The dangerous myth behind AI agent hacks；具体能力与更新细节需查看原文。",
+          "action": "建议收藏",
+          "tier": "建议看",
+          "source": "Yoshua Bengio · 官方文章与研究",
+          "source_type": "专家观点 / 官方主页",
+          "source_priority": 5,
+          "source_reliability": 10,
+          "published_at": "",
+          "date_confidence": "unknown",
+          "date_label": "日期待确认",
+          "category": "Agent / 编程",
+          "status": "建议看",
+          "deadline": null,
+          "event_date": null,
+          "event_end_date": null,
+          "location": "",
+          "score": 100,
+          "material_update": false,
+          "alternatives": []
+        },
+        {
           "id": "628fadab515390",
           "title": "“AI百景”｜AI走进教务：AI修业导师，为每位本科生精准解答修业问题 AI 百景 2026年11月13日",
           "url": "https://news.sjtu.edu.cn/aibaijing/20261113/227594.html",
@@ -385,7 +412,7 @@
         },
         {
           "id": "cf110853a2fa5f",
-          "title": "Training the next Olmo with Google Cloud TPUs 16 December 10, 2026",
+          "title": "Training the next Olmo with Google Cloud TPUs 21 December 10, 2026",
           "url": "https://huggingface.co/blog/allenai/google-cloud-neurips",
           "image": "https://cdn-uploads.huggingface.co/production/uploads/638e39b249de7ae552d977b5/Wk_3rI123oP2lzt2RJjVt.png",
           "image_source": "https://huggingface.co/blog/allenai/google-cloud-neurips",
@@ -417,7 +444,62 @@
     {
       "name": "论坛 / 展会",
       "icon": "◉",
-      "items": []
+      "items": [
+        {
+          "id": "a5d81c52fd91b7",
+          "title": "第九届创新设计国际青年学者论坛举行 2026年12月14日",
+          "url": "https://news.sjtu.edu.cn/zhxw/20261214/228547.html",
+          "image": "",
+          "image_source": "https://news.sjtu.edu.cn/zhxw/20261214/228547.html",
+          "summary": "2026年12月8日，由上海交通大学设计学院主办的上海交通大学第九届创新设计国际青年学者论坛在闵行校区设计大楼举行。设计学院党委书记张凯，学校文科建设处副处长刘钊，副院长陈睿山、常丹妮、张子琪，学院师生代表，与来自哈佛大学、剑桥大学、帝国理工学院、维也纳工业大学、香港理工大学、清华大学、同济大学及中国科学院生态环境研究中心等海内外知名高校和科研机构的30余名青年学者共同参加。论坛开幕式由学院党委副书记李杨主持。",
+          "why": "关注内容：2026年12月8日，由上海交通大学设计学院主办的上海交通大学第九届创新设计国际青年学者论坛在闵行校区设计大楼举行。设计学院党委书记张凯，学校文科建设处副处长刘钊，副院长陈睿山、常丹妮、张子琪，学院师生代表，与来自哈佛大学、剑桥大学、帝国理工学院、维也纳工业大学、香港理工大学、清华大学、同济大学及中国科学院生态环境研究中心等海内外知名高校和科研机构的30余名青年学者共同参加。论坛开幕式由学院党委副书记李杨主持。（原文未明确列出版本变化。）",
+          "action": "今天看",
+          "tier": "必看",
+          "source": "上海交通大学 · 新闻与论坛",
+          "source_type": "高校",
+          "source_priority": 5,
+          "source_reliability": 10,
+          "published_at": "",
+          "date_confidence": "unknown",
+          "date_label": "日期待确认",
+          "category": "论坛 / 展会",
+          "status": "必看",
+          "deadline": null,
+          "event_date": "2026-12-14",
+          "event_end_date": null,
+          "location": "",
+          "score": 117,
+          "material_update": true,
+          "alternatives": []
+        },
+        {
+          "id": "bfffe0107a5343",
+          "title": "自动化与感知学院“心灵氧吧”心理工作辅导站正式启用 2026年12月14日",
+          "url": "https://news.sjtu.edu.cn/zhxw/20261214/228551.html",
+          "image": "",
+          "image_source": "https://news.sjtu.edu.cn/zhxw/20261214/228551.html",
+          "summary": "12月7日，上海交通大学自动化与感知学院“心灵氧吧”心理工作辅导站成立大会在电信群楼3-208会议室举行。上海市精神卫生中心终身荣誉教授、校中国文化心理学研究院副院长谢斌，校人民武装部部长、学生处副处长、研究生院副院长（兼）孟祥琦，校心理健康教育与咨询中心主任张洪英，自动化与感知学院党委书记韩韬，副书记杲光伟，心理工作辅导站负责人皇甫桦彦，以及辅导站兼职心理咨询师、学院思政教师等出席会议。会议由学院学生工作办公室主任马丽丹主持。",
+          "why": "关注内容：12月7日，上海交通大学自动化与感知学院“心灵氧吧”心理工作辅导站成立大会在电信群楼3-208会议室举行。上海市精神卫生中心终身荣誉教授、校中国文化心理学研究院副院长谢斌，校人民武装部部长、学生处副处长、研究生院副院长（兼）孟祥琦，校心理健康教育与咨询中心主任张洪英，自动化与感知学院党委书记韩韬，副书记杲光伟，心理工作辅导站负责人皇甫桦彦，以及辅导站兼职心理咨询师、学院思政教师等出席会议。会议由学院学生工作办公室主任马丽丹主持。（原文未明确列出版本变化。）",
+          "action": "建议收藏",
+          "tier": "建议看",
+          "source": "上海交通大学 · 新闻与论坛",
+          "source_type": "高校",
+          "source_priority": 5,
+          "source_reliability": 10,
+          "published_at": "",
+          "date_confidence": "unknown",
+          "date_label": "日期待确认",
+          "category": "论坛 / 展会",
+          "status": "建议看",
+          "deadline": null,
+          "event_date": "2026-12-14",
+          "event_end_date": null,
+          "location": "",
+          "score": 114,
+          "material_update": false,
+          "alternatives": []
+        }
+      ]
     }
   ]
 }

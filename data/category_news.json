@@ -1,6 +1,6 @@
 {
-  "date": "2026-12-13",
-  "start_date": "2026-09-13",
+  "date": "2026-12-14",
+  "start_date": "2026-09-14",
   "items": [
     {
       "id": "6edef90de05fa4",
@@ -418,10 +418,6 @@
     }
   ],
   "errors": [
-    {
-      "source": "复旦大学 · 通知与学术活动",
-      "error": "ConnectionError: HTTPSConnectionPool(host='www.fudan.edu.cn', port=443): Max retries exceeded with url: / (Caused by NewConnectionError(\"HTTPSConnection(host='www.fudan.edu.cn', port=443): Failed to establish a new connection: [Errno 101] Network is unreachable\"))"
-    },
     {
       "source": "中国航海博物馆 · 展览与讲座",
       "error": "ConnectionError: HTTPSConnectionPool(host='www.shmmc.com.cn', port=443): Max retries exceeded with url: / (Caused by NewConnectionError(\"HTTPSConnection(host='www.shmmc.com.cn', port=443): Failed to establish a new connection: [Errno 101] Network is unreachable\"))"
