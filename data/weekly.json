@@ -1,16 +1,16 @@
 {
-  "generated_at": "2026-12-14T18:40:16+08:00",
+  "generated_at": "2026-12-16T00:43:16+08:00",
   "range_days": 7,
   "headline": "过去一周真正值得记住的 AI 变化",
   "items": [
     {
-      "id": "15c718aa6af58d",
+      "id": "1e1eabf928bbd1",
       "title": "From Trending Product to 3D Model: An Agent Workflow with AIsa and Tripo",
-      "url": "https://www.tripo3d.ai/blog/aisa-tripo-trending-products-to-3d",
-      "image": "https://cdn-blog.holymolly.ai/media/production/aisa-tripo-trending-products-to-3d-aisa-and-tripo-cover-showing-a-marketplace-listing-and-a-potted-plant-with-a-wireframe-overlay-547a88f9b025.webp",
-      "image_source": "https://www.tripo3d.ai/blog/aisa-tripo-trending-products-to-3d",
-      "summary": "Use AIsa to find trending products, select suitable listing images, and turn them into 3D drafts with Tripo for previews, reviews, or prototyping。",
-      "why": "关注内容：使用 AIsa 查找热门产品，选择合适的商品图片，然后使用 Tripo 将其转换为 3D 草稿，以便预览、审核或制作原型。（原文未明确列出版本变化。）",
+      "url": "https://www.tripo3d.ai/blog/category/partners",
+      "image": "https://cdn-blog.holymolly.ai/media/production/Tripo3D_og.webp",
+      "image_source": "https://www.tripo3d.ai/blog/category/partners",
+      "summary": "Explore Partners articles on the Tripo Blog。",
+      "why": "关注内容：在 Tripo 博客上浏览合作伙伴文章。（原文未明确列出版本变化。）",
       "action": "今天看",
       "tier": "必看",
       "source": "Tripo · 官方动态",
@@ -18,7 +18,7 @@
       "source_priority": 5,
       "source_reliability": 10,
       "published_at": "2026-12-07",
-      "date_confidence": "high",
+      "date_confidence": "medium",
       "date_label": "2026-12-07",
       "category": "游戏与 3D",
       "status": "必看",
@@ -46,11 +46,12 @@
           "url": "https://www.tripo3d.ai/blog/category/partners"
         }
       ],
-      "why_original": "关注内容：Use AIsa to find trending products, select suitable listing images, and turn them into 3D drafts with Tripo for previews, reviews, or prototyping.（原文未明确列出版本变化。）"
+      "resurfaced": true,
+      "why_original": "关注内容：Explore Partners articles on the Tripo Blog.（原文未明确列出版本变化。）"
     },
     {
       "id": "fa6d35def0fef7",
-      "title": "Forge V2.0: Cluster-Scale Agentic RL Systems and Algorithms Behind MiniMax M4 MiniMaxAI • 10 days ago • 65",
+      "title": "Forge V2.0: Cluster-Scale Agentic RL Systems and Algorithms Behind MiniMax M4 MiniMaxAI • 11 days ago • 67",
       "url": "https://huggingface.co/blog/MiniMaxAI/forge-v2",
       "image": "https://cdn-uploads.huggingface.co/production/uploads/676e38ad04af5bec20bc9faf/vTJaM3yy5YqUwriamsO1o.png",
       "image_source": "https://huggingface.co/blog/MiniMaxAI/forge-v2",

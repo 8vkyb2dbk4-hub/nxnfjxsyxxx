@@ -3,53 +3,8 @@ VERSION:2.0
 PRODID:-//AI Frontier Daily//CN
 CALSCALE:GREGORIAN
 BEGIN:VEVENT
-UID:a5d81c52fd91b7@ai-brief
-DTSTAMP:20261214T104016Z
-DTSTART;VALUE=DATE:20261214
-DTEND;VALUE=DATE:20261215
-SUMMARY:第九届创新设计国际青年学者论坛举行 2026年12月14日
-DESCRIPTION:2026年12月8日，由上海交通大学设计学院主办的上海交通大学第九届创新设计国际青年学者论坛在闵行校区设计大楼举行。设计学院党委书记张凯，学校文科建设处副处长刘钊，副院长陈睿山、常丹妮、张子琪，学院师生代表，与来自哈佛大学、剑桥大学、帝国理工学院、维也纳工业大学、香港理工大学、清华大学、同济大学及中国科学院生态环境研究中心等海内外知名高校和科研机构的30余名青年学者共同参加。论坛开幕式由学院党委副书记李杨主持。 https://news.sjtu.edu.cn/zhxw/20261214/228547.html
-LOCATION:
-END:VEVENT
-BEGIN:VEVENT
-UID:bfffe0107a5343@ai-brief
-DTSTAMP:20261214T104016Z
-DTSTART;VALUE=DATE:20261214
-DTEND;VALUE=DATE:20261215
-SUMMARY:自动化与感知学院“心灵氧吧”心理工作辅导站正式启用 2026年12月14日
-DESCRIPTION:12月7日，上海交通大学自动化与感知学院“心灵氧吧”心理工作辅导站成立大会在电信群楼3-208会议室举行。上海市精神卫生中心终身荣誉教授、校中国文化心理学研究院副院长谢斌，校人民武装部部长、学生处副处长、研究生院副院长（兼）孟祥琦，校心理健康教育与咨询中心主任张洪英，自动化与感知学院党委书记韩韬，副书记杲光伟，心理工作辅导站负责人皇甫桦彦，以及辅导站兼职心理咨询师、学院思政教师等出席会议。会议由学院学生工作办公室主任马丽丹主持。 https://news.sjtu.edu.cn/zhxw/20261214/228551.html
-LOCATION:
-END:VEVENT
-BEGIN:VEVENT
-UID:affc334d5603e6@ai-brief
-DTSTAMP:20261214T104016Z
-DTSTART;VALUE=DATE:20261214
-DTEND;VALUE=DATE:20261215
-SUMMARY:中共上海交通大学第十二届委员会第三次全体会议审议通过《上海交通大学发展“十五五”规划》 2026年12月14日
-DESCRIPTION:12月14日，中国共产党上海交通大学第十二届委员会第三次全体会议在闵行校区召开。全体校领导、十二届党委委员出席会议，校党委书记杨振斌主持会议。 https://news.sjtu.edu.cn/jdyw/20261214/228556.html
-LOCATION:
-END:VEVENT
-BEGIN:VEVENT
-UID:5713b5b4ab9a1e@ai-brief
-DTSTAMP:20261214T104016Z
-DTSTART;VALUE=DATE:20261214
-DTEND;VALUE=DATE:20261215
-SUMMARY:对标一流 谋划发展——自动化与感知学院赴多所高校开展专题调研 2026年12月14日
-DESCRIPTION:为科学谋划学院“十五五”时期发展方向，对标学习兄弟院校在学科建设、人才培养、科研创新、队伍建设等方面的先进经验，近期，上海交通大学自动化与感知学院党委书记韩韬、院长杨博率专题调研组，先后赴北京理工大学光电学院、清华大学精密仪器系、哈尔滨工业大学仪器科学与工程学院开展调研交流。学院学术委员会主任关新平，副院长李元龙，学术委员会委员陶卫、裴凌，院长助理杨佳苗，党政综合办主任郁美娟、人力资源与科研办公室副主任梁靖分别参加各站调研。 https://news.sjtu.edu.cn/zhxw/20261214/228552.html
-LOCATION:
-END:VEVENT
-BEGIN:VEVENT
-UID:bdbead10b11004@ai-brief
-DTSTAMP:20261214T104016Z
-DTSTART;VALUE=DATE:20261214
-DTEND;VALUE=DATE:20261215
-SUMMARY:自动化与感知学院联合系统控制与信息处理教育部重点实验室举办第二期青年教师学术沙龙 2026年12月14日
-DESCRIPTION:12月2日，自动化与感知学院联合系统控制与信息处理教育部重点实验室举办第二期青年教师学术沙龙。系统控制与信息处理教育部重点实验室主任陈彩莲，学院副院长、实验室副主任殷翔，以及二十余位学院教师代表共同参会。 https://news.sjtu.edu.cn/zhxw/20261214/228550.html
-LOCATION:
-END:VEVENT
-BEGIN:VEVENT
 UID:shm-E00004245@ai-brief
-DTSTAMP:20261214T104016Z
+DTSTAMP:20261215T164316Z
 DTSTART;VALUE=DATE:20260617
 DTEND;VALUE=DATE:20270223
 SUMMARY:暂得之乐：暂得楼捐赠明清瓷器展
@@ -58,7 +13,7 @@ LOCATION:上海
 END:VEVENT
 BEGIN:VEVENT
 UID:shm-E00004238@ai-brief
-DTSTAMP:20261214T104016Z
+DTSTAMP:20261215T164316Z
 DTSTART;VALUE=DATE:20260709
 DTEND;VALUE=DATE:20271115
 SUMMARY:世界树之巅：美洲古代文明大展
@@ -67,7 +22,7 @@ LOCATION:上海
 END:VEVENT
 BEGIN:VEVENT
 UID:shm-E00004251@ai-brief
-DTSTAMP:20261214T104016Z
+DTSTAMP:20261215T164316Z
 DTSTART;VALUE=DATE:20260923
 DTEND;VALUE=DATE:20270119
 SUMMARY:金冠之下：新罗文物精华展
@@ -76,7 +31,7 @@ LOCATION:上海
 END:VEVENT
 BEGIN:VEVENT
 UID:4239aa8dc1b2ef@ai-brief
-DTSTAMP:20261214T104016Z
+DTSTAMP:20261215T164316Z
 DTSTART;VALUE=DATE:20261001
 DTEND;VALUE=DATE:20270406
 SUMMARY:快乐公式·史莱姆感官漫游记
@@ -85,7 +40,7 @@ LOCATION:上海
 END:VEVENT
 BEGIN:VEVENT
 UID:3ecca9f43d3375@ai-brief
-DTSTAMP:20261214T104016Z
+DTSTAMP:20261215T164316Z
 DTSTART;VALUE=DATE:20261031
 DTEND;VALUE=DATE:20270222
 SUMMARY:约塔·蒙巴萨：（在潮汐里）困于流动中
@@ -94,7 +49,7 @@ LOCATION:上海
 END:VEVENT
 BEGIN:VEVENT
 UID:bfa37ba0f556e1@ai-brief
-DTSTAMP:20261214T104016Z
+DTSTAMP:20261215T164316Z
 DTSTART;VALUE=DATE:20261031
 DTEND;VALUE=DATE:20270222
 SUMMARY:洁宜黄：BANK-A-OKE / 黄洁宜：TEM-PLE-OKE
@@ -103,7 +58,7 @@ LOCATION:上海
 END:VEVENT
 BEGIN:VEVENT
 UID:3e0b6341ba6a43@ai-brief
-DTSTAMP:20261214T104016Z
+DTSTAMP:20261215T164316Z
 DTSTART;VALUE=DATE:20261031
 DTEND;VALUE=DATE:20270322
 SUMMARY:东方光影志：美术片《大闹天宫》的时代回响跨媒介艺术巡展
@@ -112,7 +67,7 @@ LOCATION:上海
 END:VEVENT
 BEGIN:VEVENT
 UID:psa-exhibition-liu-jianhua-the-great-beginning@ai-brief
-DTSTAMP:20261214T104016Z
+DTSTAMP:20261215T164316Z
 DTSTART;VALUE=DATE:20261107
 DTEND;VALUE=DATE:20270222
 SUMMARY:大始——刘建华个展
@@ -121,7 +76,7 @@ LOCATION:上海
 END:VEVENT
 BEGIN:VEVENT
 UID:29624b47e6a7f4@ai-brief
-DTSTAMP:20261214T104016Z
+DTSTAMP:20261215T164316Z
 DTSTART;VALUE=DATE:20261111
 DTEND;VALUE=DATE:20270301
 SUMMARY:申玲：满眼春风
@@ -130,7 +85,7 @@ LOCATION:上海
 END:VEVENT
 BEGIN:VEVENT
 UID:psa-exhibition-jiang-dahai-structure-cachee@ai-brief
-DTSTAMP:20261214T104016Z
+DTSTAMP:20261215T164316Z
 DTSTART;VALUE=DATE:20261113
 DTEND;VALUE=DATE:20270301
 SUMMARY:江大海：隐蔽的结构
@@ -139,7 +94,7 @@ LOCATION:上海
 END:VEVENT
 BEGIN:VEVENT
 UID:psa-exhibition-liu-jiakun-the-moon-and-the-well@ai-brief
-DTSTAMP:20261214T104016Z
+DTSTAMP:20261215T164316Z
 DTSTART;VALUE=DATE:20261114
 DTEND;VALUE=DATE:20270301
 SUMMARY:刘家琨：明月构想
@@ -148,7 +103,7 @@ LOCATION:上海
 END:VEVENT
 BEGIN:VEVENT
 UID:shm-E00004253@ai-brief
-DTSTAMP:20261214T104016Z
+DTSTAMP:20261215T164316Z
 DTSTART;VALUE=DATE:20261118
 DTEND;VALUE=DATE:20270506
 SUMMARY:环宇璀璨：大都会艺术博物馆珠宝珍藏展
@@ -156,53 +111,8 @@ DESCRIPTION:官方展期：2026-11-18 至 2027-05-05。场馆：上海博物馆�
 LOCATION:上海
 END:VEVENT
 BEGIN:VEVENT
-UID:a5d81c52fd91b7@ai-brief
-DTSTAMP:20261214T104016Z
-DTSTART;VALUE=DATE:20261214
-DTEND;VALUE=DATE:20261215
-SUMMARY:第九届创新设计国际青年学者论坛举行 2026年12月14日
-DESCRIPTION:2026年12月8日，由上海交通大学设计学院主办的上海交通大学第九届创新设计国际青年学者论坛在闵行校区设计大楼举行。设计学院党委书记张凯，学校文科建设处副处长刘钊，副院长陈睿山、常丹妮、张子琪，学院师生代表，与来自哈佛大学、剑桥大学、帝国理工学院、维也纳工业大学、香港理工大学、清华大学、同济大学及中国科学院生态环境研究中心等海内外知名高校和科研机构的30余名青年学者共同参加。论坛开幕式由学院党委副书记李杨主持。 https://news.sjtu.edu.cn/zhxw/20261214/228547.html
-LOCATION:
-END:VEVENT
-BEGIN:VEVENT
-UID:bfffe0107a5343@ai-brief
-DTSTAMP:20261214T104016Z
-DTSTART;VALUE=DATE:20261214
-DTEND;VALUE=DATE:20261215
-SUMMARY:自动化与感知学院“心灵氧吧”心理工作辅导站正式启用 2026年12月14日
-DESCRIPTION:12月7日，上海交通大学自动化与感知学院“心灵氧吧”心理工作辅导站成立大会在电信群楼3-208会议室举行。上海市精神卫生中心终身荣誉教授、校中国文化心理学研究院副院长谢斌，校人民武装部部长、学生处副处长、研究生院副院长（兼）孟祥琦，校心理健康教育与咨询中心主任张洪英，自动化与感知学院党委书记韩韬，副书记杲光伟，心理工作辅导站负责人皇甫桦彦，以及辅导站兼职心理咨询师、学院思政教师等出席会议。会议由学院学生工作办公室主任马丽丹主持。 https://news.sjtu.edu.cn/zhxw/20261214/228551.html
-LOCATION:
-END:VEVENT
-BEGIN:VEVENT
-UID:affc334d5603e6@ai-brief
-DTSTAMP:20261214T104016Z
-DTSTART;VALUE=DATE:20261214
-DTEND;VALUE=DATE:20261215
-SUMMARY:中共上海交通大学第十二届委员会第三次全体会议审议通过《上海交通大学发展“十五五”规划》 2026年12月14日
-DESCRIPTION:12月14日，中国共产党上海交通大学第十二届委员会第三次全体会议在闵行校区召开。全体校领导、十二届党委委员出席会议，校党委书记杨振斌主持会议。 https://news.sjtu.edu.cn/jdyw/20261214/228556.html
-LOCATION:
-END:VEVENT
-BEGIN:VEVENT
-UID:5713b5b4ab9a1e@ai-brief
-DTSTAMP:20261214T104016Z
-DTSTART;VALUE=DATE:20261214
-DTEND;VALUE=DATE:20261215
-SUMMARY:对标一流 谋划发展——自动化与感知学院赴多所高校开展专题调研 2026年12月14日
-DESCRIPTION:为科学谋划学院“十五五”时期发展方向，对标学习兄弟院校在学科建设、人才培养、科研创新、队伍建设等方面的先进经验，近期，上海交通大学自动化与感知学院党委书记韩韬、院长杨博率专题调研组，先后赴北京理工大学光电学院、清华大学精密仪器系、哈尔滨工业大学仪器科学与工程学院开展调研交流。学院学术委员会主任关新平，副院长李元龙，学术委员会委员陶卫、裴凌，院长助理杨佳苗，党政综合办主任郁美娟、人力资源与科研办公室副主任梁靖分别参加各站调研。 https://news.sjtu.edu.cn/zhxw/20261214/228552.html
-LOCATION:
-END:VEVENT
-BEGIN:VEVENT
-UID:bdbead10b11004@ai-brief
-DTSTAMP:20261214T104016Z
-DTSTART;VALUE=DATE:20261214
-DTEND;VALUE=DATE:20261215
-SUMMARY:自动化与感知学院联合系统控制与信息处理教育部重点实验室举办第二期青年教师学术沙龙 2026年12月14日
-DESCRIPTION:12月2日，自动化与感知学院联合系统控制与信息处理教育部重点实验室举办第二期青年教师学术沙龙。系统控制与信息处理教育部重点实验室主任陈彩莲，学院副院长、实验室副主任殷翔，以及二十余位学院教师代表共同参会。 https://news.sjtu.edu.cn/zhxw/20261214/228550.html
-LOCATION:
-END:VEVENT
-BEGIN:VEVENT
 UID:9e1f3eaf7c5c5f@ai-brief
-DTSTAMP:20261214T104016Z
+DTSTAMP:20261215T164316Z
 DTSTART;VALUE=DATE:20261226
 DTEND;VALUE=DATE:20261228
 SUMMARY:2026上海动漫文化博览会
