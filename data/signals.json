@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-15T16:45:36",
+  "generated_at": "2026-12-16T10:13:54",
   "history_days": 13,
   "enough_history": true,
   "minimum_days_needed": 3,
@@ -8,49 +8,49 @@
       "topic": "Agent",
       "mentions": 139,
       "unique_days": 13,
-      "sources": 13,
+      "sources": 12,
       "recent_mentions": 21,
       "baseline_mentions": 65,
       "velocity_ratio": 0.64,
       "direction": "降温",
       "strength": 100,
-      "avg_score": 115.0
+      "avg_score": 114.8
     },
     {
       "topic": "Codex / 编程",
-      "mentions": 113,
+      "mentions": 112,
       "unique_days": 13,
       "sources": 11,
-      "recent_mentions": 16,
-      "baseline_mentions": 48,
-      "velocity_ratio": 0.67,
-      "direction": "持续",
+      "recent_mentions": 15,
+      "baseline_mentions": 47,
+      "velocity_ratio": 0.63,
+      "direction": "降温",
       "strength": 100,
-      "avg_score": 108.3
+      "avg_score": 108.0
     },
     {
       "topic": "3D / 游戏",
-      "mentions": 109,
+      "mentions": 110,
       "unique_days": 13,
       "sources": 8,
-      "recent_mentions": 16,
-      "baseline_mentions": 48,
-      "velocity_ratio": 0.67,
+      "recent_mentions": 17,
+      "baseline_mentions": 49,
+      "velocity_ratio": 0.71,
       "direction": "持续",
       "strength": 100,
-      "avg_score": 146.8
+      "avg_score": 146.7
     },
     {
       "topic": "AI 图像",
-      "mentions": 104,
+      "mentions": 106,
       "unique_days": 13,
       "sources": 9,
-      "recent_mentions": 14,
-      "baseline_mentions": 47,
-      "velocity_ratio": 0.57,
-      "direction": "降温",
+      "recent_mentions": 16,
+      "baseline_mentions": 49,
+      "velocity_ratio": 0.65,
+      "direction": "持续",
       "strength": 100,
-      "avg_score": 125.8
+      "avg_score": 126.4
     },
     {
       "topic": "开源模型",
@@ -62,31 +62,31 @@
       "velocity_ratio": 0.72,
       "direction": "持续",
       "strength": 100,
-      "avg_score": 117.8
+      "avg_score": 117.6
     },
     {
       "topic": "AI 视频",
-      "mentions": 74,
+      "mentions": 75,
       "unique_days": 13,
       "sources": 10,
-      "recent_mentions": 13,
-      "baseline_mentions": 35,
-      "velocity_ratio": 0.79,
+      "recent_mentions": 14,
+      "baseline_mentions": 36,
+      "velocity_ratio": 0.85,
       "direction": "持续",
       "strength": 100,
-      "avg_score": 126.8
+      "avg_score": 127.1
     },
     {
       "topic": "多模态",
-      "mentions": 41,
+      "mentions": 42,
       "unique_days": 13,
-      "sources": 6,
-      "recent_mentions": 4,
-      "baseline_mentions": 15,
-      "velocity_ratio": 0.51,
+      "sources": 7,
+      "recent_mentions": 5,
+      "baseline_mentions": 16,
+      "velocity_ratio": 0.63,
       "direction": "降温",
       "strength": 100,
-      "avg_score": 126.7
+      "avg_score": 126.3
     },
     {
       "topic": "AI for Science",
@@ -102,21 +102,21 @@
     },
     {
       "topic": "语音 / 音频",
-      "mentions": 19,
+      "mentions": 18,
       "unique_days": 13,
       "sources": 4,
-      "recent_mentions": 5,
-      "baseline_mentions": 10,
-      "velocity_ratio": 1.3,
+      "recent_mentions": 4,
+      "baseline_mentions": 9,
+      "velocity_ratio": 1.06,
       "direction": "持续",
       "strength": 100,
-      "avg_score": 127.5
+      "avg_score": 129.1
     }
   ],
   "source_velocity": [
     {
       "source": "Hugging Face Blog",
-      "mentions": 83,
+      "mentions": 82,
       "unique_days": 13
     },
     {
@@ -131,12 +131,22 @@
     },
     {
       "source": "MiniMax · 海螺模型动态",
-      "mentions": 29,
+      "mentions": 28,
+      "unique_days": 13
+    },
+    {
+      "source": "上海交通大学 · 新闻与论坛",
+      "mentions": 27,
+      "unique_days": 13
+    },
+    {
+      "source": "Google DeepMind Blog",
+      "mentions": 26,
       "unique_days": 13
     },
     {
       "source": "OpenAI News",
-      "mentions": 27,
+      "mentions": 26,
       "unique_days": 12
     },
     {
@@ -145,19 +155,9 @@
       "unique_days": 6
     },
     {
-      "source": "Google DeepMind Blog",
-      "mentions": 25,
-      "unique_days": 13
-    },
-    {
-      "source": "上海交通大学 · 新闻与论坛",
-      "mentions": 24,
-      "unique_days": 13
-    },
-    {
       "source": "GitHub Blog",
-      "mentions": 22,
-      "unique_days": 9
+      "mentions": 25,
+      "unique_days": 10
     },
     {
       "source": "Meshy · API 更新日志",

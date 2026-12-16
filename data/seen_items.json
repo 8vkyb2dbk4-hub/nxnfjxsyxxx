@@ -178,7 +178,7 @@
     {
       "title": "Seedance · 视频生成",
       "url": "https://seed.bytedance.com/zh/blog/official-launch-of-seedance-2-0",
-      "last_seen": "2026-12-14",
+      "last_seen": "2026-12-16",
       "content_hash": "d5016d28e5e11d",
       "source": "Seedance · 视频生成"
     },
@@ -353,7 +353,7 @@
     {
       "title": "Generative AI",
       "url": "https://github.blog/ai-and-ml/generative-ai",
-      "last_seen": "2026-12-14",
+      "last_seen": "2026-12-16",
       "content_hash": "8ebbcd1b3998f6",
       "source": "GitHub Blog"
     },
@@ -1599,7 +1599,7 @@
     {
       "title": "Google AI Studio Build with our next-gen models",
       "url": "https://aistudio.google.com/prompts/new_chat",
-      "last_seen": "2026-12-05",
+      "last_seen": "2026-12-16",
       "content_hash": "fdad2819143c32",
       "source": "Google DeepMind Blog"
     },
@@ -3193,10 +3193,10 @@
       "source": "上海交通大学 · 新闻与论坛"
     },
     {
-      "title": "Forge V2.0: Cluster-Scale Agentic RL Systems and Algorithms Behind MiniMax M4 MiniMaxAI • 11 days ago • 67",
+      "title": "Forge V2.0: Cluster-Scale Agentic RL Systems and Algorithms Behind MiniMax M4 MiniMaxAI • 12 days ago • 67",
       "url": "https://huggingface.co/blog/MiniMaxAI/forge-v2",
       "last_seen": "2026-12-16",
-      "content_hash": "feb46060f02da6",
+      "content_hash": "25981f68efb01d",
       "source": "Hugging Face Blog"
     },
     {
@@ -3321,7 +3321,7 @@
     {
       "title": "Copilot Fusion: #1 among coding agents, at one-third the cost",
       "url": "https://github.blog/ai-and-ml/copilot-fusion-1-among-coding-agents-at-one-third-the-cost",
-      "last_seen": "2026-12-14",
+      "last_seen": "2026-12-16",
       "content_hash": "9594c6c0071992",
       "source": "GitHub Blog"
     },
@@ -3515,10 +3515,10 @@
       "source": "Hugging Face Blog"
     },
     {
-      "title": "The Open Data Behind Nemotron Models 50 December 10, 2026",
+      "title": "The Open Data Behind Nemotron Models nvidia • 6 days ago • 51",
       "url": "https://huggingface.co/blog/nvidia/open-data-behind-nemotron-models",
       "last_seen": "2026-12-16",
-      "content_hash": "276e0b550b75cf",
+      "content_hash": "06134a199fb4b5",
       "source": "Hugging Face Blog"
     },
     {
@@ -3550,10 +3550,10 @@
       "source": "Tripo · 官方动态"
     },
     {
-      "title": "Training the next Olmo with Google Cloud TPUs 22 December 10, 2026",
+      "title": "Training the next Olmo with Google Cloud TPUs 23 December 10, 2026",
       "url": "https://huggingface.co/blog/allenai/google-cloud-neurips",
       "last_seen": "2026-12-16",
-      "content_hash": "8be9f013aeea8e",
+      "content_hash": "2e8af463b79e3d",
       "source": "Hugging Face Blog"
     },
     {
@@ -3636,7 +3636,7 @@
     {
       "title": "How to Make 3D Models with GPT-6.3 Astra",
       "url": "https://www.tripo3d.ai/blog/gpt-6-3-astra-3d-models",
-      "last_seen": "2026-12-13",
+      "last_seen": "2026-12-16",
       "content_hash": "98f2bae9d3f915",
       "source": "Tripo · 官方动态"
     },
@@ -3772,6 +3772,97 @@
       "last_seen": "2026-12-16",
       "content_hash": "44d88630fd68a2",
       "source": "Lex Fridman · 官方文章与研究"
+    },
+    {
+      "title": "Glowing Boulders Merge with Modern Tech in ENESS’ Otherworldly Installations",
+      "url": "https://www.thisiscolossal.com/2026/12/eness-immersive-inflatable-public-installations-technology",
+      "last_seen": "2026-12-16",
+      "content_hash": "27b6f1d4b28b52",
+      "source": "Colossal · 新兴手工与当代艺术"
+    },
+    {
+      "title": "Zim&Zou Illuminate a Snowy Christmas Village Made Entirely of Paper",
+      "url": "https://www.thisiscolossal.com/2026/12/zim-zou-christmas-village-loop-porsche-paper-sculpture",
+      "last_seen": "2026-12-16",
+      "content_hash": "cda30bde5b7a16",
+      "source": "Colossal · 新兴手工与当代艺术"
+    },
+    {
+      "title": "Qwen4-35B-A3B on 16 GB and 24 GB Laptops: Up to 10K tok/s on RTX, Full Context, One File litert-community • about 18 hours ago • 13",
+      "url": "https://huggingface.co/blog/litert-community/qwen4-16gb-24gb-litertlm",
+      "last_seen": "2026-12-16",
+      "content_hash": "97379347badf87",
+      "source": "Hugging Face Blog"
+    },
+    {
+      "title": "Research news",
+      "url": "https://bfl.ai/research",
+      "last_seen": "2026-12-16",
+      "content_hash": "a2ec21d8ee4f0b",
+      "source": "Black Forest Labs · 绘画动态"
+    },
+    {
+      "title": "NVIDIA Kumo-Labs Tabular Language Prediction Model Brings Tabular In-Context Learning to LLMs 32 December 15, 2026",
+      "url": "https://huggingface.co/blog/nvidia/nvidia-kumo-labs-tabular-language-prediction-model",
+      "last_seen": "2026-12-16",
+      "content_hash": "786499854e8a50",
+      "source": "Hugging Face Blog"
+    },
+    {
+      "title": "Tripo H3.5 vs Seed 3D V3.0: Zoom In. Turn It Around. What Sets Them Apart?",
+      "url": "https://www.tripo3d.ai/blog/tripo-h3-5-vs-seed-3d-v3",
+      "last_seen": "2026-12-16",
+      "content_hash": "200a4395d72b68",
+      "source": "Tripo · 官方动态"
+    },
+    {
+      "title": "Dangers of AI and the End of Human Civilization",
+      "url": "https://www.youtube.com/watch?v=AaTRHFaaPG8",
+      "last_seen": "2026-12-16",
+      "content_hash": "6307660e5f1c48",
+      "source": "Lex Fridman · 官方文章与研究"
+    },
+    {
+      "title": "How GitHub Copilot Fusion can save energy on coding agent tasks",
+      "url": "https://github.blog/ai-and-ml/github-copilot/how-github-copilot-fusion-can-save-energy-on-coding-agent-tasks",
+      "last_seen": "2026-12-16",
+      "content_hash": "8af06b6209db2e",
+      "source": "GitHub Blog"
+    },
+    {
+      "title": "Disrupting the use of Claude in a deceptive recruitment operation for Russia’s war in Ukraine",
+      "url": "https://www.anthropic.com/news/disrupting-deceptive-recruitment-russia",
+      "last_seen": "2026-12-16",
+      "content_hash": "f495ea57a5f18d",
+      "source": "Anthropic News"
+    },
+    {
+      "title": "上海交大联合蚂蚁集团发布智能体操作系统评测基准Act4U-Bench 2026年12月16日",
+      "url": "https://news.sjtu.edu.cn/zhxw/20261216/228592.html",
+      "last_seen": "2026-12-16",
+      "content_hash": "1855c91207d999",
+      "source": "上海交通大学 · 新闻与论坛"
+    },
+    {
+      "title": "溥渊未来技术学院本科生赵珈羽获2026年度国家自然科学基金青年学生基础研究项目（本科生）资助 2026年12月16日",
+      "url": "https://news.sjtu.edu.cn/zhxw/20261216/228589.html",
+      "last_seen": "2026-12-16",
+      "content_hash": "233cc73635f403",
+      "source": "上海交通大学 · 新闻与论坛"
+    },
+    {
+      "title": "张江高等研究院召开“张江清风”警示教育大会 2026年12月16日",
+      "url": "https://news.sjtu.edu.cn/zhxw/20261216/228600.html",
+      "last_seen": "2026-12-16",
+      "content_hash": "8eaf4912318f86",
+      "source": "上海交通大学 · 新闻与论坛"
+    },
+    {
+      "title": "【沙龙】杭图有约 | 文澜沙龙系列：二十四节气自...",
+      "url": "https://www.zjhzlib.cn/hdygsl/8324.htm",
+      "last_seen": "2026-12-16",
+      "content_hash": "fa44eae3b15fdb",
+      "source": "杭州图书馆 · 公开讲座与培训"
     }
   ]
 }
