@@ -17,7 +17,7 @@
     {
       "title": "Text to Speech",
       "url": "https://elevenlabs.io/text-to-speech",
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "content_hash": "eb0cf1e8fbf201",
       "source": "ElevenLabs Blog"
     },
@@ -73,15 +73,15 @@
     {
       "title": "Meshy · API 更新日志 · 2026-12-02 更新",
       "url": "https://docs.meshy.ai/en/api/changelog#update-965aed0cc6",
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "content_hash": "dea4db65fe2397",
       "source": "Meshy · API 更新日志"
     },
     {
-      "title": "Codex CLI 0.174.0",
-      "url": "https://developers.openai.com/codex/changelog/#update-241de51e35",
-      "last_seen": "2026-12-07",
-      "content_hash": "4f1c3b822ebcfe",
+      "title": "Codex CLI 0.179.0",
+      "url": "https://developers.openai.com/codex/changelog/#update-386c006fed",
+      "last_seen": "2026-12-18",
+      "content_hash": "584080840f53f6",
       "source": "Codex · 官方更新日志"
     },
     {
@@ -178,7 +178,7 @@
     {
       "title": "Seedance · 视频生成",
       "url": "https://seed.bytedance.com/zh/blog/official-launch-of-seedance-2-0",
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "content_hash": "d5016d28e5e11d",
       "source": "Seedance · 视频生成"
     },
@@ -269,7 +269,7 @@
     {
       "title": "Google Antigravity Our agentic development platform",
       "url": "https://antigravity.google/",
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "content_hash": "aadf4352d4a389",
       "source": "Google DeepMind Blog"
     },
@@ -295,24 +295,10 @@
       "source": "Jim Fan · 官方文章与研究"
     },
     {
-      "title": "Hannah Lim Draws on Her British-Singaporean Heritage in Sculptural Snuff Bottles",
-      "url": "https://www.thisiscolossal.com/2026/10/hannah-lim-sculptures-snuff-bottles",
-      "last_seen": "2026-10-18",
-      "content_hash": "14af37a1ac2800",
-      "source": "Colossal · 新兴手工与当代艺术"
-    },
-    {
       "title": "Photographer Elizaveta Porodina Turns Her Luminous Lens to Insects",
       "url": "https://www.thisiscolossal.com/2026/10/elizaveta-porodina-photos-found-dreams",
       "last_seen": "2026-10-19",
       "content_hash": "ee7688b0f6b627",
-      "source": "Colossal · 新兴手工与当代艺术"
-    },
-    {
-      "title": "Amok Island’s Geometric Murals Teem with Vibrant Local Flora and Fauna",
-      "url": "https://www.thisiscolossal.com/2026/10/amok-island-geometric-nature-murals",
-      "last_seen": "2026-10-18",
-      "content_hash": "29e0d070f40fd1",
       "source": "Colossal · 新兴手工与当代艺术"
     },
     {
@@ -328,13 +314,6 @@
       "last_seen": "2026-11-28",
       "content_hash": "243ea66c907502",
       "source": "Black Forest Labs · 绘画动态"
-    },
-    {
-      "title": "Atlassian and OpenAI expand their partnership Company Oct 6, 2026",
-      "url": "https://openai.com/index/atlassian-partnership",
-      "last_seen": "2026-10-18",
-      "content_hash": "3ade55da83d165",
-      "source": "OpenAI News"
     },
     {
       "title": "Building Git infrastructure for agent-scale development",
@@ -360,8 +339,8 @@
     {
       "title": "Google Developers blog",
       "url": "https://developers.googleblog.com/",
-      "last_seen": "2026-12-16",
-      "content_hash": "3a4df9564e2dd4",
+      "last_seen": "2026-12-18",
+      "content_hash": "47df64d6d3e957",
       "source": "Google AI"
     },
     {
@@ -465,8 +444,8 @@
     {
       "title": "Future of Programming, AI, Agentic Engineering, Vibe Coding & Linux",
       "url": "https://www.youtube.com/watch?v=NYFGCESmikA",
-      "last_seen": "2026-12-04",
-      "content_hash": "e2b036137f8e78",
+      "last_seen": "2026-12-18",
+      "content_hash": "c7e7b53fef15ad",
       "source": "Lex Fridman · 官方文章与研究"
     },
     {
@@ -2145,7 +2124,7 @@
     {
       "title": "“AI百景”｜AI走进教务：AI修业导师，为每位本科生精准解答修业问题 AI 百景 2026年11月13日",
       "url": "https://news.sjtu.edu.cn/aibaijing/20261113/227594.html",
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "content_hash": "d2b59c3a2a8485",
       "source": "上海交通大学 · 新闻与论坛"
     },
@@ -3118,7 +3097,7 @@
     {
       "title": "Forge V2.0: Cluster-Scale Agentic RL Systems and Algorithms Behind MiniMax M4",
       "url": "https://www.minimax.io/blog/forge-v2",
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "content_hash": "4524efb1817e11",
       "source": "MiniMax · 海螺模型动态"
     },
@@ -3172,10 +3151,10 @@
       "source": "上海交通大学 · 新闻与论坛"
     },
     {
-      "title": "Forge V2.0: Cluster-Scale Agentic RL Systems and Algorithms Behind MiniMax M4 MiniMaxAI • 13 days ago • 67",
+      "title": "Forge V2.0: Cluster-Scale Agentic RL Systems and Algorithms Behind MiniMax M4 MiniMaxAI • 14 days ago • 67",
       "url": "https://huggingface.co/blog/MiniMaxAI/forge-v2",
-      "last_seen": "2026-12-17",
-      "content_hash": "ae6735f1e8e907",
+      "last_seen": "2026-12-18",
+      "content_hash": "fdd661a5b760aa",
       "source": "Hugging Face Blog"
     },
     {
@@ -3244,7 +3223,7 @@
     {
       "title": "Joint statement from Anthropic and OpenAI on recent advances in cryptography",
       "url": "https://www.anthropic.com/news/joint-statement-cryptography",
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "content_hash": "214b73e32737df",
       "source": "Anthropic News"
     },
@@ -3398,7 +3377,7 @@
     {
       "title": "Niche and Notable: Colossal’s Must-Read Books of 2026",
       "url": "https://www.thisiscolossal.com/2026/12/colossals-best-books-of-2026",
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "content_hash": "1b06c8bb86411a",
       "source": "Colossal · 新兴手工与当代艺术"
     },
@@ -3487,24 +3466,24 @@
       "source": "Colossal · 新兴手工与当代艺术"
     },
     {
-      "title": "guide storage jobs Petabyte-scale streaming copy from Amazon S3 to Hugging Face Buckets 45 December 11, 2026",
+      "title": "guide storage jobs Petabyte-scale streaming copy from Amazon S3 to Hugging Face Buckets 46 December 11, 2026",
       "url": "https://huggingface.co/blog/hf-s3ream",
-      "last_seen": "2026-12-17",
-      "content_hash": "08df2ac05c7042",
+      "last_seen": "2026-12-18",
+      "content_hash": "1e8feb27abc17e",
       "source": "Hugging Face Blog"
     },
     {
-      "title": "The Open Data Behind Nemotron Models nvidia • 6 days ago • 51",
+      "title": "The Open Data Behind Nemotron Models nvidia • 7 days ago • 52",
       "url": "https://huggingface.co/blog/nvidia/open-data-behind-nemotron-models",
-      "last_seen": "2026-12-17",
-      "content_hash": "06134a199fb4b5",
+      "last_seen": "2026-12-18",
+      "content_hash": "b8fe84d5355611",
       "source": "Hugging Face Blog"
     },
     {
-      "title": "QVAC TranscribePsy2: More Accurate Multilingual Speech Recognition, from Phone to GPU 18 December 10, 2026",
+      "title": "QVAC TranscribePsy2: More Accurate Multilingual Speech Recognition, from Phone to GPU 22 December 10, 2026",
       "url": "https://huggingface.co/blog/qvac/transcribepsy2",
-      "last_seen": "2026-12-11",
-      "content_hash": "233b19e40c0a8d",
+      "last_seen": "2026-12-18",
+      "content_hash": "039ae999d7d17d",
       "source": "Hugging Face Blog"
     },
     {
@@ -3529,10 +3508,10 @@
       "source": "Tripo · 官方动态"
     },
     {
-      "title": "Training the next Olmo with Google Cloud TPUs 24 December 10, 2026",
+      "title": "Training the next Olmo with Google Cloud TPUs allenai • 7 days ago • 24",
       "url": "https://huggingface.co/blog/allenai/google-cloud-neurips",
-      "last_seen": "2026-12-17",
-      "content_hash": "c91a469af0c37d",
+      "last_seen": "2026-12-18",
+      "content_hash": "53a16a77856d36",
       "source": "Hugging Face Blog"
     },
     {
@@ -3573,7 +3552,7 @@
     {
       "title": "MiniMax Research: Finance Last Exam — Can Frontier AI Survive an MD’s Final Sign-Off?",
       "url": "https://www.minimax.io/blog/finance-last-exam",
-      "last_seen": "2026-12-14",
+      "last_seen": "2026-12-18",
       "content_hash": "b3351f1e2a8590",
       "source": "MiniMax · 海螺模型动态"
     },
@@ -3692,7 +3671,7 @@
     {
       "title": "In an Era of Digital Abundance and AI, ‘Analog’ Follows the Photographers Returning to Film",
       "url": "https://www.thisiscolossal.com/2026/12/henry-thong-film-photography-documentary",
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "content_hash": "5f4857f7840b3c",
       "source": "Colossal · 新兴手工与当代艺术"
     },
@@ -3718,16 +3697,16 @@
       "source": "Hugging Face Blog"
     },
     {
-      "title": "Programmatic Inference: Compiling Requests into Self-Verifying Programs ibm-research • about 19 hours ago • 21",
+      "title": "Programmatic Inference: Compiling Requests into Self-Verifying Programs ibm-research • 3 days ago • 22",
       "url": "https://huggingface.co/blog/ibm-research/programmatic-inference",
-      "last_seen": "2026-12-16",
-      "content_hash": "68e0dc2131312b",
+      "last_seen": "2026-12-18",
+      "content_hash": "8bf901dd473115",
       "source": "Hugging Face Blog"
     },
     {
       "title": "deepseek-ai/DeepSeek-V4.1-Flash-1214",
       "url": "https://www.modelscope.cn/models/deepseek-ai/DeepSeek-V4.1-Flash-1214",
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "content_hash": "a1bbe1bfd992e2",
       "source": "ModelScope · 绘画动态"
     },
@@ -3741,7 +3720,7 @@
     {
       "title": "Tripo H3.5 vs Astra 6.3: Beyond the Silhouette, How Much of the Design Survives?",
       "url": "https://www.tripo3d.ai/blog/tripo-h3-5-vs-astra-6-3",
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "content_hash": "422b54aa299e39",
       "source": "Tripo · 官方动态"
     },
@@ -3905,6 +3884,90 @@
       "last_seen": "2026-12-17",
       "content_hash": "9503075ba3b8cc",
       "source": "Lex Fridman · 官方文章与研究"
+    },
+    {
+      "title": "Tripo Studio MCP: Create 3D in Your AI Agent",
+      "url": "https://www.tripo3d.ai/blog/tripo-studio-mcp",
+      "last_seen": "2026-12-18",
+      "content_hash": "292fbd1db57ef6",
+      "source": "Tripo · 官方动态"
+    },
+    {
+      "title": "Fine-Tuning NVIDIA Nemotron 3.5 Decision for Model Handoff in Agents 8 December 17, 2026",
+      "url": "https://huggingface.co/blog/nvidia/nemotron-decide-handoff",
+      "last_seen": "2026-12-18",
+      "content_hash": "25c12c421d4049",
+      "source": "Hugging Face Blog"
+    },
+    {
+      "title": "Guadalupe Maravilla Transforms a New York Hall into a Glowing Sanctuary for Healing",
+      "url": "https://www.thisiscolossal.com/2026/12/guadalupe-maravilla-consejos-de-las-estrellas",
+      "last_seen": "2026-12-18",
+      "content_hash": "04084110da2344",
+      "source": "Colossal · 新兴手工与当代艺术"
+    },
+    {
+      "title": "Sunlit Reads and Relaxing Beverages Glow in Leah Gardner’s Luminous Paintings",
+      "url": "https://www.thisiscolossal.com/2026/12/leah-gardner-sunlit-still-life-paintings-books",
+      "last_seen": "2026-12-18",
+      "content_hash": "984f026ec3c6de",
+      "source": "Colossal · 新兴手工与当代艺术"
+    },
+    {
+      "title": "‘Art of the New York Subway’ Brims with Hundreds of Underground Installations",
+      "url": "https://www.thisiscolossal.com/2026/12/art-of-the-new-york-subway-book-adrian-brune",
+      "last_seen": "2026-12-18",
+      "content_hash": "53816dc237a96d",
+      "source": "Colossal · 新兴手工与当代艺术"
+    },
+    {
+      "title": "Automated Data Quality Control With Agentic Checklists adaptionlabs • 1 day ago • 12",
+      "url": "https://huggingface.co/blog/adaptionlabs/automated-data-quality-control-agentic-checklist",
+      "last_seen": "2026-12-18",
+      "content_hash": "228370fd3cb79c",
+      "source": "Hugging Face Blog"
+    },
+    {
+      "title": "AI 3D Jewelry Design: From Ring Sketch to 9 Variants With Tripo",
+      "url": "https://www.tripo3d.ai/blog/ai-3d-jewelry-design-sketch-to-ring",
+      "last_seen": "2026-12-18",
+      "content_hash": "772f66431fd8b1",
+      "source": "Tripo · 官方动态"
+    },
+    {
+      "title": "Tripo P2.0 vs Meshy T3 Preview: Preserve Key Shapes for Easier Low-Poly Editing",
+      "url": "https://www.tripo3d.ai/blog/tripo-p2-vs-meshy-t3",
+      "last_seen": "2026-12-18",
+      "content_hash": "b30eeb5373c4df",
+      "source": "Tripo · 官方动态"
+    },
+    {
+      "title": "Ukraine, War, Peace, Putin, Trump, NATO, and Freedom",
+      "url": "https://www.youtube.com/watch?v=u321m25rKXc",
+      "last_seen": "2026-12-18",
+      "content_hash": "6433d4ddce86a4",
+      "source": "Lex Fridman · 官方文章与研究"
+    },
+    {
+      "title": "Programming, Viral AI Startups, and Digital Nomad Life",
+      "url": "https://www.youtube.com/watch?v=oFtjKbXKqbg",
+      "last_seen": "2026-12-18",
+      "content_hash": "1d6007d917728f",
+      "source": "Lex Fridman · 官方文章与研究"
+    },
+    {
+      "title": "War, AI, Aliens, Politics, Physics, Video Games, and Humanity",
+      "url": "https://www.youtube.com/watch?v=JN3KPFbWCy8",
+      "last_seen": "2026-12-18",
+      "content_hash": "d7819c252ab227",
+      "source": "Lex Fridman · 官方文章与研究"
+    },
+    {
+      "title": "Introducing Claude Conjectures",
+      "url": "https://www.anthropic.com/conjectures",
+      "last_seen": "2026-12-18",
+      "content_hash": "323c87f897d3b3",
+      "source": "Anthropic News"
     }
   ]
 }

@@ -443,5 +443,15 @@
   "74eacad711cf3114d0c7262d99adb58343dd92563fb35704202d976ebaa92284": "这些设计出自插画家Gisela Goppel和平面设计师Florian Toperngpong之手，他们共同创立了Atelier Goppel-Toperngpong工作室。",
   "8087d14a63ad1976384e89ac32f6a06b6f710b33878c62047d4073e59b73abd4": "FLUX 3.1 视频在 Design Arena 的两个参考视频排行榜上均排名第一。",
   "cb13e17b71efe9495a88eca76881f771ba67d2c1986f04554713c7650ac8e7fe": "在这些示例中，Tripo P2 比 Meshy T3 预览版更好地保留了低面数编辑的关键形状。",
-  "9f66ffd9061d3ca901224dff432ebba63893335480139ed6f5e89c66dc5cd118": "使用Xcode 27.3，您可以直接在Xcode的内置编码助手中使用GitHub Copilot，而无需安装Xcode的测试版。"
+  "9f66ffd9061d3ca901224dff432ebba63893335480139ed6f5e89c66dc5cd118": "使用Xcode 27.3，您可以直接在Xcode的内置编码助手中使用GitHub Copilot，而无需安装Xcode的测试版。",
+  "1b34e6ec5eb3f0c824d820f75d83ac70cd407cfd39eb70200d0b4f2eda6241f1": "使用 Tripo Studio MCP 在 Codex、Claude Code、Cursor 和 Manus 中创建 3D 模型。",
+  "84a0ff88de67f521177ee3333630f87187c76dd5fdb0bf9bb27960d2478d09f7": "“Consejos de las Estrellas”是Guadalupe Maravilla的最新项目，他利用声音和社区的疗愈力量来治愈身心。",
+  "a35e4af1b45455b0cafa2c82fa267bd24e1b73d60c1d3dee1d1d0b92c4e9193f": "Adaption 在 Hugging Face 上发布的博客文章",
+  "ace1e05f95e5aab87e7464dfd34aaf07f00a49a1c1fb984cb237a85c52c4caf4": "使用 Tripo H3.5 将戒指草图转化为 3D 珠宝。",
+  "c6e00f211a5d75fd1820b7da9618b217eef3f36e0b2b3516b646cfec09ebefb6": "Leah Gardner最近的一系列油画作品以休闲饮品为主题，背景是Folio和企鹅经典平装书。",
+  "129074615904a82003cc038f1d8b8d5748ce47de5c5c317d8618f95b365e8fda": "Adrian Margaret Brune的新书探索了近200个MTA车站的一系列艺术装置。",
+  "eb783c21bf7b8e08a6dab4153b4d0426c04791112d842078239d7bad9569a029": "桌面级模型现已在 Hugging Face 上提供，并可使用 Google AI Edge 栈运行。",
+  "b36cc36947a8f62a0222759455b4af29cdd2ee6def64e3df77ec63979e218cbf": "这是一份开放的目录，其中列出了我们的科学家使用Claude发现的具有前景的生物学想法，以及高达1亿美元的资助，供科学家们用于研究这些想法。",
+  "09706fed6e0061b6f43a80ed86b19a0b14e7dd023e373971818ee3c1f31aa0ca": "我们修复了 Copilot 使用指标中的一个漏洞，该漏洞会将 Visual Studio Code 中的 Copilot 代理活动计数两次。",
+  "aa821280035d64411a4442a629d16d9001521ea7661943eba60d84a1f9cb6c76": "您现在可以在“按用户 Copilot 使用情况指标报告”中查看为每个用户记录的最新 Copilot 应用版本。"
 }
