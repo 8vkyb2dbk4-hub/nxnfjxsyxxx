@@ -453,5 +453,11 @@
   "eb783c21bf7b8e08a6dab4153b4d0426c04791112d842078239d7bad9569a029": "桌面级模型现已在 Hugging Face 上提供，并可使用 Google AI Edge 栈运行。",
   "b36cc36947a8f62a0222759455b4af29cdd2ee6def64e3df77ec63979e218cbf": "这是一份开放的目录，其中列出了我们的科学家使用Claude发现的具有前景的生物学想法，以及高达1亿美元的资助，供科学家们用于研究这些想法。",
   "09706fed6e0061b6f43a80ed86b19a0b14e7dd023e373971818ee3c1f31aa0ca": "我们修复了 Copilot 使用指标中的一个漏洞，该漏洞会将 Visual Studio Code 中的 Copilot 代理活动计数两次。",
-  "aa821280035d64411a4442a629d16d9001521ea7661943eba60d84a1f9cb6c76": "您现在可以在“按用户 Copilot 使用情况指标报告”中查看为每个用户记录的最新 Copilot 应用版本。"
+  "aa821280035d64411a4442a629d16d9001521ea7661943eba60d84a1f9cb6c76": "您现在可以在“按用户 Copilot 使用情况指标报告”中查看为每个用户记录的最新 Copilot 应用版本。",
+  "a971f6b6fe55e01114405f2f40d019d06b02cf3047bbc50b0c37199efca43d84": "了解如何通过 Monid 将 Codex 连接到 Tripo，将露营灯简要说明转换为具有纹理的 3D 模型，并检查导出的 GLB。",
+  "32a269daf3966f9d94464b4d60024315b5d47ebc546d7d831d8fef09304ce43d": "OpenAI 在人工智能研究中衡量人类监督，跟踪 Codex 在设计实验时所作的决策，以及研究人员能够识别这些决策的频率。",
+  "1b34ed7ef6da91d4d3c26a7098c57b669bfe63c850e42888804f271452bb941f": "Portia Munson的《她的闺房》（Her Chamber）在色彩和材质上都洋溢着新娘气息，被一层精致的婚纱帷幔笼罩着。",
+  "431cfd7049e2e466e11a960a37cf3b68ee0f47cd3495553a704df36bc64fed6b": "您的回答有助于我们了解Colossal的读者群体，指导我们开发新功能，并支持使Colossal对所有人免费的合作伙伴关系。",
+  "56d7d6225ff376f37f3a9eff898ff5dfdf8df9c0971126ffbcf355400dffefe2": "为您的知识产权定制尖端 FLUX 模型。",
+  "8e7d6431d0ac05d49d1122f32e2ed60e780b151e197fb70dacde2989e2c4a8a9": "我们的负责任扩展官Sam McCandlish解释了为什么Anthropic将暂停下一代Opus模型的预训练研究，并放缓Claude在大型语言模型（LLM）研发方面的进步速度。"
 }
