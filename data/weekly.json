@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-19T10:01:47+08:00",
+  "generated_at": "2026-12-20T09:51:34+08:00",
   "range_days": 7,
   "headline": "过去一周真正值得记住的 AI 变化",
   "items": [
@@ -28,7 +28,13 @@
       "location": "",
       "score": 177,
       "material_update": true,
-      "alternatives": [],
+      "alternatives": [
+        {
+          "source": "Tripo · 官方动态",
+          "url": "https://www.tripo3d.ai/blog/generate-3d-models-with-tripo-via-monid"
+        }
+      ],
+      "resurfaced": true,
       "why_original": "关注内容：Learn how to connect Codex to Tripo through Monid, turn a camping lantern brief into a textured 3D model, and inspect the exported GLB.（原文未明确列出版本变化。）"
     },
     {
@@ -96,10 +102,6 @@
         {
           "source": "Tripo · 官方动态",
           "url": "https://www.tripo3d.ai/blog/category/partners"
-        },
-        {
-          "source": "Tripo · 官方动态",
-          "url": "https://www.tripo3d.ai/blog/category/partners"
         }
       ],
       "resurfaced": true,
@@ -107,7 +109,7 @@
     },
     {
       "id": "fa6d35def0fef7",
-      "title": "Forge V2.0: Cluster-Scale Agentic RL Systems and Algorithms Behind MiniMax M4 MiniMaxAI • 14 days ago • 67",
+      "title": "Forge V2.0: Cluster-Scale Agentic RL Systems and Algorithms Behind MiniMax M4 MiniMaxAI • 16 days ago • 68",
       "url": "https://huggingface.co/blog/MiniMaxAI/forge-v2",
       "image": "https://cdn-uploads.huggingface.co/production/uploads/676e38ad04af5bec20bc9faf/vTJaM3yy5YqUwriamsO1o.png",
       "image_source": "https://huggingface.co/blog/MiniMaxAI/forge-v2",
