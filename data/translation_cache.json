@@ -460,5 +460,6 @@
   "431cfd7049e2e466e11a960a37cf3b68ee0f47cd3495553a704df36bc64fed6b": "您的回答有助于我们了解Colossal的读者群体，指导我们开发新功能，并支持使Colossal对所有人免费的合作伙伴关系。",
   "56d7d6225ff376f37f3a9eff898ff5dfdf8df9c0971126ffbcf355400dffefe2": "为您的知识产权定制尖端 FLUX 模型。",
   "8e7d6431d0ac05d49d1122f32e2ed60e780b151e197fb70dacde2989e2c4a8a9": "我们的负责任扩展官Sam McCandlish解释了为什么Anthropic将暂停下一代Opus模型的预训练研究，并放缓Claude在大型语言模型（LLM）研发方面的进步速度。",
-  "68e29454a3f659bb99818236dafef8e992cfa0bacb4ab86bc5f6be25ae981767": "使用 FLUX Outpainting 向任意方向扩展图像。"
+  "68e29454a3f659bb99818236dafef8e992cfa0bacb4ab86bc5f6be25ae981767": "使用 FLUX Outpainting 向任意方向扩展图像。",
+  "e9e4f278bdf736b83ef9856b2e500910ce40e5ee95e6ece89391bd64094b7721": "基于Gemini的精准智能图像生成和编辑模型"
 }
