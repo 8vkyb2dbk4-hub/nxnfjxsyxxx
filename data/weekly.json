@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-21T09:59:33+08:00",
+  "generated_at": "2026-12-22T11:52:25+08:00",
   "range_days": 7,
   "headline": "过去一周真正值得记住的 AI 变化",
   "items": [
@@ -29,6 +29,10 @@
       "score": 177,
       "material_update": true,
       "alternatives": [
+        {
+          "source": "Tripo · 官方动态",
+          "url": "https://www.tripo3d.ai/blog/generate-3d-models-with-tripo-via-monid"
+        },
         {
           "source": "Tripo · 官方动态",
           "url": "https://www.tripo3d.ai/blog/generate-3d-models-with-tripo-via-monid"
@@ -98,14 +102,38 @@
         {
           "source": "Tripo · 官方动态",
           "url": "https://www.tripo3d.ai/blog/category/partners"
-        },
-        {
-          "source": "Tripo · 官方动态",
-          "url": "https://www.tripo3d.ai/blog/category/partners"
         }
       ],
       "resurfaced": true,
       "why_original": "关注内容：Explore Partners articles on the Tripo Blog.（原文未明确列出版本变化。）"
+    },
+    {
+      "id": "8e8b1ad92e24da",
+      "title": "MS-SWIFT 5.0: A Training Framework for Speed and Agentic Customization tastelikefeet • about 19 hours ago • 23",
+      "url": "https://huggingface.co/blog/tastelikefeet/ms-swift-50-a-training-framework-for-speed-and-age",
+      "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/blog/tastelikefeet/ms-swift-50-a-training-framework-for-speed-and-age.png",
+      "image_source": "https://huggingface.co/blog/tastelikefeet/ms-swift-50-a-training-framework-for-speed-and-age",
+      "summary": "A Blog post by tastelikefeet on Hugging Face。",
+      "why": "关注内容：tastelikefeet 在 Hugging Face 上发布的博客文章（原文未明确列出版本变化。）",
+      "action": "今天看",
+      "tier": "必看",
+      "source": "Hugging Face Blog",
+      "source_type": "开源社区",
+      "source_priority": 5,
+      "source_reliability": 8,
+      "published_at": "2026-12-21",
+      "date_confidence": "high",
+      "date_label": "2026-12-21",
+      "category": "AI 绘画",
+      "status": "必看",
+      "deadline": null,
+      "event_date": null,
+      "event_end_date": null,
+      "location": "",
+      "score": 141,
+      "material_update": false,
+      "alternatives": [],
+      "why_original": "关注内容：A Blog post by tastelikefeet on Hugging Face（原文未明确列出版本变化。）"
     },
     {
       "id": "fa6d35def0fef7",
@@ -181,6 +209,33 @@
       "alternatives": []
     },
     {
+      "id": "d7185ea5b9e127",
+      "title": "From Prompt to Action: Agentic Control of Microduck in Isaac Sim and Jetson Orin Nano 7 December 21, 2026",
+      "url": "https://huggingface.co/blog/nvidia/from-prompt-to-action-agentic-control-of-microduck",
+      "image": "https://cdn-uploads.huggingface.co/production/uploads/6847ab8c06094fa4afb6ee38/7fdlWO5mq3dQ8OxnoVmNu.png",
+      "image_source": "https://huggingface.co/blog/nvidia/from-prompt-to-action-agentic-control-of-microduck",
+      "summary": "A Blog post by NVIDIA on Hugging Face。",
+      "why": "关注内容：A Blog post by NVIDIA on Hugging Face（原文未明确列出版本变化。）",
+      "action": "今天看",
+      "tier": "必看",
+      "source": "Hugging Face Blog",
+      "source_type": "开源社区",
+      "source_priority": 5,
+      "source_reliability": 8,
+      "published_at": "2026-12-21",
+      "date_confidence": "high",
+      "date_label": "2026-12-21",
+      "category": "AI 绘画",
+      "status": "必看",
+      "deadline": null,
+      "event_date": null,
+      "event_end_date": null,
+      "location": "",
+      "score": 139,
+      "material_update": true,
+      "alternatives": []
+    },
+    {
       "id": "639cf26cb2a16c",
       "title": "Better Agent Memory Starts Before Retrieval adaptionlabs • 1 day ago • 7",
       "url": "https://huggingface.co/blog/adaptionlabs/better-agent-memory-starts-before-retrieval",
@@ -207,52 +262,6 @@
       "material_update": false,
       "alternatives": [],
       "why_original": "关注内容：A Blog post by adaption on Hugging Face（原文未明确列出版本变化。）"
-    },
-    {
-      "id": "2b404537fe9246",
-      "title": "Release Notes",
-      "url": "https://openai.com/products/release-notes",
-      "image": "https://images.ctfassets.net/kftzwdyauwt9/4Xk9nKq9EDQO4ZHXhjbCaG/24a705ecf515e30a096faf1437e0bcbc/release-notes.png?w=1600&h=900&fit=fill",
-      "image_source": "https://openai.com/products/release-notes",
-      "summary": "OpenAI release notes for ChatGPT, API Platform, and Codex. Explore the latest features, updates, and improvements across OpenAI products。",
-      "why": "更新重点：适用于ChatGPT、API平台和Codex的OpenAI发行说明。探索OpenAI产品的最新功能、更新和改进。",
-      "action": "今天看",
-      "tier": "必看",
-      "source": "OpenAI News",
-      "source_type": "公司 / 官方",
-      "source_priority": 5,
-      "source_reliability": 10,
-      "published_at": "",
-      "date_confidence": "unknown",
-      "date_label": "日期待确认",
-      "category": "游戏与 3D",
-      "status": "必看",
-      "deadline": null,
-      "event_date": null,
-      "event_end_date": null,
-      "location": "",
-      "score": 137,
-      "material_update": true,
-      "alternatives": [
-        {
-          "source": "OpenAI News",
-          "url": "https://openai.com/products/release-notes"
-        },
-        {
-          "source": "OpenAI News",
-          "url": "https://openai.com/products/release-notes"
-        },
-        {
-          "source": "OpenAI News",
-          "url": "https://openai.com/products/release-notes"
-        },
-        {
-          "source": "OpenAI News",
-          "url": "https://openai.com/products/release-notes"
-        }
-      ],
-      "resurfaced": true,
-      "why_original": "更新重点：OpenAI release notes for ChatGPT, API Platform, and Codex. Explore the latest features, updates, and improvements across OpenAI products."
     }
   ]
 }

@@ -461,5 +461,13 @@
   "56d7d6225ff376f37f3a9eff898ff5dfdf8df9c0971126ffbcf355400dffefe2": "为您的知识产权定制尖端 FLUX 模型。",
   "8e7d6431d0ac05d49d1122f32e2ed60e780b151e197fb70dacde2989e2c4a8a9": "我们的负责任扩展官Sam McCandlish解释了为什么Anthropic将暂停下一代Opus模型的预训练研究，并放缓Claude在大型语言模型（LLM）研发方面的进步速度。",
   "68e29454a3f659bb99818236dafef8e992cfa0bacb4ab86bc5f6be25ae981767": "使用 FLUX Outpainting 向任意方向扩展图像。",
-  "e9e4f278bdf736b83ef9856b2e500910ce40e5ee95e6ece89391bd64094b7721": "基于Gemini的精准智能图像生成和编辑模型"
+  "e9e4f278bdf736b83ef9856b2e500910ce40e5ee95e6ece89391bd64094b7721": "基于Gemini的精准智能图像生成和编辑模型",
+  "4a70ac9547ab4c9d8f3fcadbddb31c6917097ae8d77c82784daa46c016221806": "tastelikefeet 在 Hugging Face 上发布的博客文章",
+  "1c447ba790bbaff42bdefbef9d3eed9b337748f6bfca2a048e12ed297fe53ef2": "Ruslan Rakhimov 在 Hugging Face 上发布的博客文章",
+  "f09995c8833e2db87825360ca886a17e86f62ae7f1dd7026c418be973f80d5ce": "使用 DCC Bridge 将 3D 模型从 Tripo Studio 发送到共享的 echo3D 集合，以便您的团队可以查看、跟踪和重复使用资产。",
+  "a9b7342629983c4adeb245922f397cf51643ef0d63bcdc989222f98b59319ffa": "Claude Opus 5.6 为复杂编码和 3D 设计带来了新的深度，而 Claude Sonnet 5.6 则可以为日常报告、审核和漏洞修复带来更高的质量。",
+  "f8cf00a70dff6f472f9199702528d97129da2a8d6317da929164a4e82abe8119": "Raija Jokinen的诗意作品既坚实又似网格，既具象又抽象，既有花卉元素又有身体元素，将各种生命系统交织在一起。",
+  "9e6a973de0ecea54df49e6f990ac60c6d4d8e2543bfa20470e96554eb7afe48a": "在 Windows 或 macOS 上安装适用于 echo3D 的 Tripo DCC Bridge，连接您的 echo3D 集合，然后直接从 Tripo Studio 传输 GLB 模型。",
+  "362376e6bbaa8111af7b93f1a855fb81e5bceab74b6d25cc75fbc25da951b6af": "我们更新了Claude的宪章，其中描述了我们在训练Claude时所期望的性格和行为。",
+  "402c28a28363e8db0ad4f0b0d610190eda22cad4823caa066759906407fa8578": "OpenAI Voyager 是一款新程序，让公司和研究人员能够利用人工智能能力的下一次重大飞跃来解决长期存在的问题，并取得此前无法实现的结果。"
 }
