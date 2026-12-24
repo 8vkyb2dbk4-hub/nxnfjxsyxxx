@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-23T11:17:35+08:00",
+  "generated_at": "2026-12-24T11:12:41+08:00",
   "range_days": 7,
   "headline": "过去一周真正值得记住的 AI 变化",
   "items": [
@@ -78,35 +78,6 @@
       "why_original": "关注内容：Create 3D models in Codex, Claude Code, Cursor, and Manus with Tripo Studio MCP.（原文未明确列出版本变化。）"
     },
     {
-      "id": "1e1eabf928bbd1",
-      "title": "From Trending Product to 3D Model: An Agent Workflow with AIsa and Tripo",
-      "url": "https://www.tripo3d.ai/blog/category/partners",
-      "image": "https://cdn-blog.holymolly.ai/media/production/Tripo3D_og.webp",
-      "image_source": "https://www.tripo3d.ai/blog/category/partners",
-      "summary": "Explore Partners articles on the Tripo Blog。",
-      "why": "关注内容：在 Tripo 博客上浏览合作伙伴文章。（原文未明确列出版本变化。）",
-      "action": "今天看",
-      "tier": "必看",
-      "source": "Tripo · 官方动态",
-      "source_type": "公司 / 官方",
-      "source_priority": 5,
-      "source_reliability": 10,
-      "published_at": "2026-12-07",
-      "date_confidence": "medium",
-      "date_label": "2026-12-07",
-      "category": "游戏与 3D",
-      "status": "必看",
-      "deadline": null,
-      "event_date": null,
-      "event_end_date": null,
-      "location": "",
-      "score": 165,
-      "material_update": true,
-      "alternatives": [],
-      "resurfaced": true,
-      "why_original": "关注内容：Explore Partners articles on the Tripo Blog.（原文未明确列出版本变化。）"
-    },
-    {
       "id": "8e8b1ad92e24da",
       "title": "MS-SWIFT 5.0: A Training Framework for Speed and Agentic Customization tastelikefeet • about 19 hours ago • 23",
       "url": "https://huggingface.co/blog/tastelikefeet/ms-swift-50-a-training-framework-for-speed-and-age",
@@ -167,10 +138,6 @@
         {
           "source": "Hugging Face Blog",
           "url": "https://huggingface.co/blog/MiniMaxAI/forge-v2"
-        },
-        {
-          "source": "Hugging Face Blog",
-          "url": "https://huggingface.co/blog/MiniMaxAI/forge-v2"
         }
       ],
       "resurfaced": true,
@@ -205,7 +172,7 @@
     },
     {
       "id": "d7185ea5b9e127",
-      "title": "From Prompt to Action: Agentic Control of Microduck in Isaac Sim and Jetson Orin Nano 19 December 21, 2026",
+      "title": "From Prompt to Action: Agentic Control of Microduck in Isaac Sim and Jetson Orin Nano 29 December 21, 2026",
       "url": "https://huggingface.co/blog/nvidia/from-prompt-to-action-agentic-control-of-microduck",
       "image": "https://cdn-uploads.huggingface.co/production/uploads/6847ab8c06094fa4afb6ee38/7fdlWO5mq3dQ8OxnoVmNu.png",
       "image_source": "https://huggingface.co/blog/nvidia/from-prompt-to-action-agentic-control-of-microduck",
@@ -229,6 +196,10 @@
       "score": 139,
       "material_update": true,
       "alternatives": [
+        {
+          "source": "Hugging Face Blog",
+          "url": "https://huggingface.co/blog/nvidia/from-prompt-to-action-agentic-control-of-microduck"
+        },
         {
           "source": "Hugging Face Blog",
           "url": "https://huggingface.co/blog/nvidia/from-prompt-to-action-agentic-control-of-microduck"
@@ -263,6 +234,52 @@
       "material_update": false,
       "alternatives": [],
       "why_original": "关注内容：A Blog post by adaption on Hugging Face（原文未明确列出版本变化。）"
+    },
+    {
+      "id": "2b404537fe9246",
+      "title": "Release Notes",
+      "url": "https://openai.com/products/release-notes",
+      "image": "https://images.ctfassets.net/kftzwdyauwt9/4Xk9nKq9EDQO4ZHXhjbCaG/24a705ecf515e30a096faf1437e0bcbc/release-notes.png?w=1600&h=900&fit=fill",
+      "image_source": "https://openai.com/products/release-notes",
+      "summary": "OpenAI release notes for ChatGPT, API Platform, and Codex. Explore the latest features, updates, and improvements across OpenAI products。",
+      "why": "更新重点：适用于ChatGPT、API平台和Codex的OpenAI发行说明。探索OpenAI产品的最新功能、更新和改进。",
+      "action": "今天看",
+      "tier": "必看",
+      "source": "OpenAI News",
+      "source_type": "公司 / 官方",
+      "source_priority": 5,
+      "source_reliability": 10,
+      "published_at": "",
+      "date_confidence": "unknown",
+      "date_label": "日期待确认",
+      "category": "游戏与 3D",
+      "status": "必看",
+      "deadline": null,
+      "event_date": null,
+      "event_end_date": null,
+      "location": "",
+      "score": 137,
+      "material_update": true,
+      "alternatives": [
+        {
+          "source": "OpenAI News",
+          "url": "https://openai.com/products/release-notes"
+        },
+        {
+          "source": "OpenAI News",
+          "url": "https://openai.com/products/release-notes"
+        },
+        {
+          "source": "OpenAI News",
+          "url": "https://openai.com/products/release-notes"
+        },
+        {
+          "source": "OpenAI News",
+          "url": "https://openai.com/products/release-notes"
+        }
+      ],
+      "resurfaced": true,
+      "why_original": "更新重点：OpenAI release notes for ChatGPT, API Platform, and Codex. Explore the latest features, updates, and improvements across OpenAI products."
     }
   ]
 }

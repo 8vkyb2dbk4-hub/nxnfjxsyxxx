@@ -1,8 +1,8 @@
 {
-  "date": "2026-12-23",
-  "edition": "AUTO-20261223-5min",
+  "date": "2026-12-24",
+  "edition": "AUTO-20261224-5min",
   "reading_minutes": 5,
-  "headline": "今天筛出 71 条高优先级 AI 信息",
+  "headline": "今天筛出 60 条高优先级 AI 信息",
   "note": "5min 模式：优先一手来源；发布日期不确定的内容会降权；最近重复出现的旧条目默认不再推送。",
   "top3": [
     {
@@ -36,7 +36,7 @@
     },
     {
       "id": "d7185ea5b9e127",
-      "title": "From Prompt to Action: Agentic Control of Microduck in Isaac Sim and Jetson Orin Nano 19 December 21, 2026",
+      "title": "From Prompt to Action: Agentic Control of Microduck in Isaac Sim and Jetson Orin Nano 29 December 21, 2026",
       "url": "https://huggingface.co/blog/nvidia/from-prompt-to-action-agentic-control-of-microduck",
       "image": "https://cdn-uploads.huggingface.co/production/uploads/6847ab8c06094fa4afb6ee38/7fdlWO5mq3dQ8OxnoVmNu.png",
       "image_source": "https://huggingface.co/blog/nvidia/from-prompt-to-action-agentic-control-of-microduck",
@@ -106,7 +106,7 @@
           "id": "a8756d79f45f44",
           "title": "DiffSynth Studio 开源扩散引擎，支持图像与视频生成 Repo",
           "url": "https://github.com/modelscope/DiffSynth-Studio",
-          "image": "https://opengraph.githubassets.com/cf143203db4a2290cfcad02278221e2b4f13e6be5db70174d2d8c8d222c31c4c/modelscope/DiffSynth-Studio",
+          "image": "https://opengraph.githubassets.com/11724ce4619f1c62518a639e49c9181062bdb9e5de39a57f49b71b33fe7b5641/modelscope/DiffSynth-Studio",
           "image_source": "https://github.com/modelscope/DiffSynth-Studio",
           "summary": "Enjoy the magic of Diffusion models! Contribute to modelscope/DiffSynth-Studio development by creating an account on GitHub。",
           "why": "关注内容：Enjoy the magic of Diffusion models!（原文未明确列出版本变化。）",
@@ -156,6 +156,7 @@
           "score": 121,
           "material_update": true,
           "alternatives": [],
+          "resurfaced": true,
           "why_original": "关注内容：Black Forest Labs builds unified intelligence for the creative and physical world: FLUX models for image and video generation and editing, and robots deployed in factories.（原文未明确列出版本变化。）"
         }
       ]
@@ -275,22 +276,22 @@
           "why_original": "更新重点：API v2 is now generally available. It gets no new features after January 15, 2027."
         },
         {
-          "id": "09f2ad398ddcca",
-          "title": "echo3D x Tripo — Send models straight from Tripo Studio to your team’s 3D library",
-          "url": "https://www.tripo3d.ai/blog/echo3d-x-tripo",
-          "image": "https://cdn-blog.holymolly.ai/media/production/echo3d-x-tripo-tripo-and-echo3d-partnership-banner-with-both-app-icons-62ea4940abc4.webp",
-          "image_source": "https://www.tripo3d.ai/blog/echo3d-x-tripo",
-          "summary": "Send 3D models from Tripo Studio to a shared echo3D collection with DCC Bridge so your team can review, track, and reuse assets。",
-          "why": "关注内容：使用 DCC Bridge 将 3D 模型从 Tripo Studio 发送到共享的 echo3D 集合，以便您的团队可以查看、跟踪和重复使用资产。（原文未明确列出版本变化。）",
+          "id": "edeb7cecff268f",
+          "title": "Tripo H3.5: A New Standard for True Fidelity and Disciplined Detail",
+          "url": "https://www.tripo3d.ai/blog/tripo-h3-5",
+          "image": "https://cdn-blog.holymolly.ai/media/production/tripo-h3-5-official-cover-4af5d591096c.webp",
+          "image_source": "https://www.tripo3d.ai/blog/tripo-h3-5",
+          "summary": "Tripo H3.5 generates high-fidelity 3D models for 3D printing and game workflows. Try it for free。",
+          "why": "中文关注重点暂未生成；该内容的具体能力和更新需查看原文。",
           "action": "今天看",
           "tier": "必看",
           "source": "Tripo · 官方动态",
           "source_type": "公司 / 官方",
           "source_priority": 5,
           "source_reliability": 10,
-          "published_at": "2026-12-21",
+          "published_at": "2026-11-25",
           "date_confidence": "high",
-          "date_label": "2026-12-21",
+          "date_label": "2026-11-25",
           "category": "游戏与 3D",
           "status": "必看",
           "deadline": null,
@@ -298,10 +299,9 @@
           "event_end_date": null,
           "location": "",
           "score": 157,
-          "material_update": true,
+          "material_update": false,
           "alternatives": [],
-          "resurfaced": true,
-          "why_original": "关注内容：Send 3D models from Tripo Studio to a shared echo3D collection with DCC Bridge so your team can review, track, and reuse assets.（原文未明确列出版本变化。）"
+          "why_original": "关注内容：Tripo H3.5 generates high-fidelity 3D models for 3D printing and game workflows.（原文未明确列出版本变化。）"
         }
       ]
     },
@@ -310,13 +310,13 @@
       "icon": "⌘",
       "items": [
         {
-          "id": "77b0cd1f7b0cbb",
-          "title": "Threat of Superintelligent AI and the Future of Human Civilization",
-          "url": "https://www.youtube.com/watch?v=69lmLakvDdE",
+          "id": "3f3a8c86239248",
+          "title": "AI Crisis in Math: Navier-Stokes, Riemann Hypothesis & Complexity Theory",
+          "url": "https://www.youtube.com/watch?v=ZAzWPE9CItg",
           "image": "",
-          "image_source": "https://www.youtube.com/watch?v=69lmLakvDdE",
-          "summary": "官方来源出现与“Threat of Superintelligent AI and the Future o”相关的新条目，完整内容需进入原始来源确认。",
-          "why": "中文关注重点暂未生成；该内容的具体能力和更新需查看原文。",
+          "image_source": "https://www.youtube.com/watch?v=ZAzWPE9CItg",
+          "summary": "Enjoy the videos and music you love, upload original content, and share it all with friends, family, and the world on YouTube。",
+          "why": "关注内容：享受您喜爱的视频和音乐，上传原创内容，并在YouTube上与朋友、家人和全世界分享。（原文未明确列出版本变化。）",
           "action": "建议收藏",
           "tier": "建议看",
           "source": "Lex Fridman · 官方文章与研究",
@@ -335,35 +335,7 @@
           "score": 92,
           "material_update": false,
           "alternatives": [],
-          "why_original": "关注主题：Threat of Superintelligent AI and the Future of Human Civilization；具体能力与更新细节需查看原文。"
-        },
-        {
-          "id": "49c4703f140ca3",
-          "title": "NVIDIA - The $4 Trillion Company & the AI Revolution",
-          "url": "https://www.youtube.com/watch?v=vif8NQcjVf0",
-          "image": "",
-          "image_source": "https://www.youtube.com/watch?v=vif8NQcjVf0",
-          "summary": "官方来源出现与“NVIDIA - The $4 Trillion Company & the AI Revo”相关的新条目，完整内容需进入原始来源确认。",
-          "why": "关注内容：英伟达- $ 4万亿美元的公司和人工智能革命；具体能力与更新细节需查看原文。",
-          "action": "建议收藏",
-          "tier": "建议看",
-          "source": "Lex Fridman · 官方文章与研究",
-          "source_type": "专家观点 / 官方主页",
-          "source_priority": 5,
-          "source_reliability": 10,
-          "published_at": "",
-          "date_confidence": "unknown",
-          "date_label": "日期待确认",
-          "category": "Agent / 编程",
-          "status": "建议看",
-          "deadline": null,
-          "event_date": null,
-          "event_end_date": null,
-          "location": "",
-          "score": 92,
-          "material_update": false,
-          "alternatives": [],
-          "why_original": "关注主题：NVIDIA - The $4 Trillion Company & the AI Revolution；具体能力与更新细节需查看原文。"
+          "why_original": "关注内容：Enjoy the videos and music you love, upload original content, and share it all with friends, family, and the world on YouTube.（原文未明确列出版本变化。）"
         }
       ]
     },
