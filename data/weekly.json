@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-24T11:12:41+08:00",
+  "generated_at": "2026-12-25T11:01:32+08:00",
   "range_days": 7,
   "headline": "过去一周真正值得记住的 AI 变化",
   "items": [
@@ -48,34 +48,6 @@
       ],
       "resurfaced": true,
       "why_original": "关注内容：Learn how to connect Codex to Tripo through Monid, turn a camping lantern brief into a textured 3D model, and inspect the exported GLB.（原文未明确列出版本变化。）"
-    },
-    {
-      "id": "3fba58eff1a9db",
-      "title": "Tripo Studio MCP: Create 3D in Your AI Agent",
-      "url": "https://www.tripo3d.ai/blog/tripo-studio-mcp",
-      "image": "https://cdn-blog.holymolly.ai/media/production/tripo-studio-mcp-tripo-studio-mcp-create-3d-in-your-ai-agent-with-robot-and-agent-icons-01758e0fe36c.webp",
-      "image_source": "https://www.tripo3d.ai/blog/tripo-studio-mcp",
-      "summary": "Create 3D models in Codex, Claude Code, Cursor, and Manus with Tripo Studio MCP. Generate, texture, and rig assets using your existing Studio credits。",
-      "why": "关注内容：使用 Tripo Studio MCP 在 Codex、Claude Code、Cursor 和 Manus 中创建 3D 模型。（原文未明确列出版本变化。）",
-      "action": "今天看",
-      "tier": "必看",
-      "source": "Tripo · 官方动态",
-      "source_type": "公司 / 官方",
-      "source_priority": 5,
-      "source_reliability": 10,
-      "published_at": "2026-11-27",
-      "date_confidence": "high",
-      "date_label": "2026-11-27",
-      "category": "游戏与 3D",
-      "status": "必看",
-      "deadline": null,
-      "event_date": null,
-      "event_end_date": null,
-      "location": "",
-      "score": 177,
-      "material_update": false,
-      "alternatives": [],
-      "why_original": "关注内容：Create 3D models in Codex, Claude Code, Cursor, and Manus with Tripo Studio MCP.（原文未明确列出版本变化。）"
     },
     {
       "id": "8e8b1ad92e24da",
@@ -134,41 +106,10 @@
         {
           "source": "Hugging Face Blog",
           "url": "https://huggingface.co/blog/MiniMaxAI/forge-v2"
-        },
-        {
-          "source": "Hugging Face Blog",
-          "url": "https://huggingface.co/blog/MiniMaxAI/forge-v2"
         }
       ],
       "resurfaced": true,
       "why_original": "关注内容：A Blog post by MiniMax on Hugging Face（原文未明确列出版本变化。）"
-    },
-    {
-      "id": "59f1bf3e6f68d0",
-      "title": "Fine-Tuning NVIDIA Nemotron 3.5 Decision for Model Handoff in Agents 8 December 17, 2026",
-      "url": "https://huggingface.co/blog/nvidia/nemotron-decide-handoff",
-      "image": "https://cdn-uploads.huggingface.co/production/uploads/6675fe702b487c2e01abd27d/noq1nh9ezP-i4qwnpkt2u.png",
-      "image_source": "https://huggingface.co/blog/nvidia/nemotron-decide-handoff",
-      "summary": "A Blog post by NVIDIA on Hugging Face。",
-      "why": "关注内容：A Blog post by NVIDIA on Hugging Face（原文未明确列出版本变化。）",
-      "action": "今天看",
-      "tier": "必看",
-      "source": "Hugging Face Blog",
-      "source_type": "开源社区",
-      "source_priority": 5,
-      "source_reliability": 8,
-      "published_at": "2026-12-17",
-      "date_confidence": "high",
-      "date_label": "2026-12-17",
-      "category": "AI 绘画",
-      "status": "必看",
-      "deadline": null,
-      "event_date": null,
-      "event_end_date": null,
-      "location": "",
-      "score": 141,
-      "material_update": false,
-      "alternatives": []
     },
     {
       "id": "d7185ea5b9e127",
@@ -196,6 +137,10 @@
       "score": 139,
       "material_update": true,
       "alternatives": [
+        {
+          "source": "Hugging Face Blog",
+          "url": "https://huggingface.co/blog/nvidia/from-prompt-to-action-agentic-control-of-microduck"
+        },
         {
           "source": "Hugging Face Blog",
           "url": "https://huggingface.co/blog/nvidia/from-prompt-to-action-agentic-control-of-microduck"
