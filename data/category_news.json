@@ -1,6 +1,6 @@
 {
-  "date": "2026-12-25",
-  "start_date": "2026-09-25",
+  "date": "2026-12-26",
+  "start_date": "2026-09-26",
   "items": [
     {
       "id": "a910efee6246f5",
@@ -26,6 +26,32 @@
       "event_end_date": null,
       "location": "",
       "score": 137,
+      "material_update": false
+    },
+    {
+      "id": "781c9c6bf666f6",
+      "title": "One Machine, Five Days: Training a Text-to-Image Model from Scratch kelseye • 4 days ago • 3",
+      "url": "https://huggingface.co/blog/kelseye/train-text-to-image-from-scratch",
+      "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/blog/kelseye/train-text-to-image-from-scratch.png",
+      "image_source": "https://huggingface.co/blog/kelseye/train-text-to-image-from-scratch",
+      "summary": "A Blog post by kelseye.xh on Hugging Face。",
+      "why": "关注内容：A Blog post by kelseye.xh on Hugging Face（原文未明确列出版本变化。）",
+      "action": "今天看",
+      "tier": "必看",
+      "source": "Hugging Face Blog",
+      "source_type": "开源社区",
+      "source_priority": 5,
+      "source_reliability": 8,
+      "published_at": "2026-12-22",
+      "date_confidence": "high",
+      "date_label": "2026-12-22",
+      "category": "AI 绘画",
+      "status": "必看",
+      "deadline": null,
+      "event_date": null,
+      "event_end_date": null,
+      "location": "",
+      "score": 135,
       "material_update": false
     },
     {
@@ -496,7 +522,7 @@
     },
     {
       "source": "浙江省游戏行业协会 · 会展活动",
-      "error": "HTTPError: 404 Client Error: Not Found for url: https://www.zjgia.org.cn/pic.aspx?classid=183"
+      "error": "ConnectionError: HTTPSConnectionPool(host='www.zjgia.org.cn', port=443): Max retries exceeded with url: /pic.aspx?classid=183 (Caused by NameResolutionError(\"HTTPSConnection(host='www.zjgia.org.cn', port=443): Failed to resolve 'www.zjgia.org.cn' ([Errno -3] Temporary failure in name resolution)\"))"
     },
     {
       "source": "OpenAI · 官方 X",
