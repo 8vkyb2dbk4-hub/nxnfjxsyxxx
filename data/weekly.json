@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-26T10:56:05+08:00",
+  "generated_at": "2026-12-27T10:30:27+08:00",
   "range_days": 7,
   "headline": "过去一周真正值得记住的 AI 变化",
   "items": [
@@ -102,18 +102,13 @@
       "location": "",
       "score": 141,
       "material_update": true,
-      "alternatives": [
-        {
-          "source": "Hugging Face Blog",
-          "url": "https://huggingface.co/blog/MiniMaxAI/forge-v2"
-        }
-      ],
+      "alternatives": [],
       "resurfaced": true,
       "why_original": "关注内容：A Blog post by MiniMax on Hugging Face（原文未明确列出版本变化。）"
     },
     {
       "id": "d7185ea5b9e127",
-      "title": "From Prompt to Action: Agentic Control of Microduck in Isaac Sim and Jetson Orin Nano 35 December 21, 2026",
+      "title": "From Prompt to Action: Agentic Control of Microduck in Isaac Sim and Jetson Orin Nano 40 December 21, 2026",
       "url": "https://huggingface.co/blog/nvidia/from-prompt-to-action-agentic-control-of-microduck",
       "image": "https://cdn-uploads.huggingface.co/production/uploads/6847ab8c06094fa4afb6ee38/7fdlWO5mq3dQ8OxnoVmNu.png",
       "image_source": "https://huggingface.co/blog/nvidia/from-prompt-to-action-agentic-control-of-microduck",
