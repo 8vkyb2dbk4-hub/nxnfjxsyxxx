@@ -1,8 +1,8 @@
 {
-  "date": "2026-12-27",
-  "edition": "AUTO-20261227-5min",
+  "date": "2026-12-28",
+  "edition": "AUTO-20261228-5min",
   "reading_minutes": 5,
-  "headline": "今天筛出 57 条高优先级 AI 信息",
+  "headline": "今天筛出 54 条高优先级 AI 信息",
   "note": "5min 模式：优先一手来源；发布日期不确定的内容会降权；最近重复出现的旧条目默认不再推送。",
   "top3": [
     {
@@ -36,7 +36,7 @@
     },
     {
       "id": "d7185ea5b9e127",
-      "title": "From Prompt to Action: Agentic Control of Microduck in Isaac Sim and Jetson Orin Nano 40 December 21, 2026",
+      "title": "From Prompt to Action: Agentic Control of Microduck in Isaac Sim and Jetson Orin Nano 49 December 21, 2026",
       "url": "https://huggingface.co/blog/nvidia/from-prompt-to-action-agentic-control-of-microduck",
       "image": "https://cdn-uploads.huggingface.co/production/uploads/6847ab8c06094fa4afb6ee38/7fdlWO5mq3dQ8OxnoVmNu.png",
       "image_source": "https://huggingface.co/blog/nvidia/from-prompt-to-action-agentic-control-of-microduck",
@@ -103,55 +103,22 @@
       "icon": "✦",
       "items": [
         {
-          "id": "a910efee6246f5",
-          "title": "Research news",
-          "url": "https://bfl.ai/research",
-          "image": "https://bfl.ai/og-custom-bg.jpg",
-          "image_source": "https://bfl.ai/research",
-          "summary": "Research papers and technical reports from Black Forest Labs. Deep dives into FLUX architecture, latent space analysis, and generative AI advances。",
-          "why": "关注内容：来自 Black Forest Labs 的研究论文和技术报告。（原文未明确列出版本变化。）",
+          "id": "5a09dc82b64611",
+          "title": "FLUX 3.1 Video",
+          "url": "https://bfl.ai/blog/flux-3-1-video",
+          "image": "https://cdn.sanity.io/images/2gpum2i6/production/e1fb7931efc1f69f0ba35a076a65dfbf2c37075f-2400x1260.webp?w=1200&h=630&q=85&fm=jpg",
+          "image_source": "https://bfl.ai/blog/flux-3-1-video",
+          "summary": "FLUX 3.1 Video ranks first on both Design Arena reference-to-video leaderboards. Combine images, clips and audio in one request and get video with sound。",
+          "why": "关注内容：FLUX 3.1 视频在 Design Arena 的两个参考视频排行榜上均排名第一。（原文未明确列出版本变化。）",
           "action": "今天看",
           "tier": "必看",
           "source": "Black Forest Labs · 绘画动态",
           "source_type": "公司 / 官方",
           "source_priority": 5,
           "source_reliability": 10,
-          "published_at": "2026-12-23",
-          "date_confidence": "medium",
-          "date_label": "2026-12-23",
-          "category": "AI 绘画",
-          "status": "必看",
-          "deadline": null,
-          "event_date": null,
-          "event_end_date": null,
-          "location": "",
-          "score": 137,
-          "material_update": false,
-          "alternatives": [
-            {
-              "source": "Runway News",
-              "url": "https://runwayml.com/news/research"
-            }
-          ],
-          "why_original": "关注内容：Research papers and technical reports from Black Forest Labs.（原文未明确列出版本变化。）"
-        },
-        {
-          "id": "6dd1cea34082ab",
-          "title": "Backpropagation-Free Challenge: Pretrain an LLM on CPU With EGNIUM FINAL-Bench • about 23 hours ago • 7",
-          "url": "https://huggingface.co/blog/FINAL-Bench/backpropagation-free-challenge-pretrain-an-llm-on",
-          "image": "https://cdn-uploads.huggingface.co/production/uploads/6905bc786cb49b1f11d32728/gfyh9vJP6iUX-NImHOKW-.png",
-          "image_source": "https://huggingface.co/blog/FINAL-Bench/backpropagation-free-challenge-pretrain-an-llm-on",
-          "summary": "A Blog post by FINAL_Bench on Hugging Face。",
-          "why": "关注内容：FINAL_Bench在拥抱脸上的博客帖子（原文未明确列出版本变化。）",
-          "action": "今天看",
-          "tier": "必看",
-          "source": "Hugging Face Blog",
-          "source_type": "开源社区",
-          "source_priority": 5,
-          "source_reliability": 8,
-          "published_at": "2026-12-26",
+          "published_at": "2026-12-09",
           "date_confidence": "high",
-          "date_label": "2026-12-26",
+          "date_label": "2026-12-09",
           "category": "AI 绘画",
           "status": "必看",
           "deadline": null,
@@ -160,8 +127,41 @@
           "location": "",
           "score": 135,
           "material_update": false,
+          "alternatives": [
+            {
+              "source": "Black Forest Labs · 绘画动态",
+              "url": "https://bfl.ai/blog/flux-3-1-video"
+            }
+          ],
+          "why_original": "关注内容：FLUX 3.1 Video ranks first on both Design Arena reference-to-video leaderboards.（原文未明确列出版本变化。）"
+        },
+        {
+          "id": "d144f5d457deb6",
+          "title": "The Open Data Behind Nemotron Models nvidia • 17 days ago • 57",
+          "url": "https://huggingface.co/blog/nvidia/open-data-behind-nemotron-models",
+          "image": "https://cdn-uploads.huggingface.co/production/uploads/68d2fec8856b85d927e44d32/bYDLlZ7wNENkPPLdi-NfX.png",
+          "image_source": "https://huggingface.co/blog/nvidia/open-data-behind-nemotron-models",
+          "summary": "A Blog post by NVIDIA on Hugging Face。",
+          "why": "关注内容：A Blog post by NVIDIA on Hugging Face（原文未明确列出版本变化。）",
+          "action": "今天看",
+          "tier": "必看",
+          "source": "Hugging Face Blog",
+          "source_type": "开源社区",
+          "source_priority": 5,
+          "source_reliability": 8,
+          "published_at": "2026-12-10",
+          "date_confidence": "high",
+          "date_label": "2026-12-10",
+          "category": "AI 绘画",
+          "status": "必看",
+          "deadline": null,
+          "event_date": null,
+          "event_end_date": null,
+          "location": "",
+          "score": 133,
+          "material_update": true,
           "alternatives": [],
-          "why_original": "关注内容：A Blog post by FINAL_Bench on Hugging Face（原文未明确列出版本变化。）"
+          "resurfaced": true
         }
       ]
     },
@@ -314,11 +314,11 @@
       "icon": "⌘",
       "items": [
         {
-          "id": "3a5b7eda12c636",
-          "title": "FBI Agent Who Took Down Silk Road",
-          "url": "https://www.youtube.com/watch?v=4KiO8GRgwDk",
+          "id": "f4e599b30c7980",
+          "title": "Perplexity CEO on Future of AI, Search & the Internet",
+          "url": "https://www.youtube.com/watch?v=e-gwvmhyU7A",
           "image": "",
-          "image_source": "https://www.youtube.com/watch?v=4KiO8GRgwDk",
+          "image_source": "https://www.youtube.com/watch?v=e-gwvmhyU7A",
           "summary": "Enjoy the videos and music you love, upload original content, and share it all with friends, family, and the world on YouTube。",
           "why": "关注内容：享受您喜爱的视频和音乐，上传原创内容，并在YouTube上与朋友、家人和全世界分享。（原文未明确列出版本变化。）",
           "action": "建议收藏",
@@ -336,42 +336,10 @@
           "event_date": null,
           "event_end_date": null,
           "location": "",
-          "score": 98,
+          "score": 92,
           "material_update": false,
           "alternatives": [],
           "why_original": "关注内容：Enjoy the videos and music you love, upload original content, and share it all with friends, family, and the world on YouTube.（原文未明确列出版本变化。）"
-        },
-        {
-          "id": "5d90ef1f5a3510",
-          "title": "AI Is at a Turning Point",
-          "url": "https://time.com/article/2026/09/09/ai-is-at-a-turning-point",
-          "image": "",
-          "image_source": "https://time.com/article/2026/09/09/ai-is-at-a-turning-point",
-          "summary": "官方来源出现与“AI Is at a Turning Point”相关的新条目，完整内容需进入原始来源确认。",
-          "why": "关注主题：AI Is at a Turning Point；具体能力与更新细节需查看原文。",
-          "action": "建议收藏",
-          "tier": "建议看",
-          "source": "Yoshua Bengio · 官方文章与研究",
-          "source_type": "专家观点 / 官方主页",
-          "source_priority": 5,
-          "source_reliability": 10,
-          "published_at": "",
-          "date_confidence": "unknown",
-          "date_label": "日期待确认",
-          "category": "Agent / 编程",
-          "status": "建议看",
-          "deadline": null,
-          "event_date": null,
-          "event_end_date": null,
-          "location": "",
-          "score": 92,
-          "material_update": false,
-          "alternatives": [
-            {
-              "source": "Yoshua Bengio · 官方文章与研究",
-              "url": "https://time.com/article/2026/09/09/ai-is-at-a-turning-point"
-            }
-          ]
         }
       ]
     },
@@ -442,7 +410,35 @@
     {
       "name": "论坛 / 展会",
       "icon": "◉",
-      "items": []
+      "items": [
+        {
+          "id": "3f32c2a4e7f84f",
+          "title": "2026国际能源前沿学术论坛成功举办 2026年12月28日",
+          "url": "https://news.sjtu.edu.cn/jdyw/20261228/228860.html",
+          "image": "",
+          "image_source": "https://news.sjtu.edu.cn/jdyw/20261228/228860.html",
+          "summary": "2026年12月10日至12日，由上海交通大学、香港理工大学和 ENGINEERING Energy 期刊共同主办的2026国际能源前沿学术论坛（2026 International Engineering Symposium on Energy Frontiers）在香港理工大学成功举办。论坛由香港理工大学高等研究院、潘乐陶慈善基金智慧能源研究院、上海交通大学国家电投智慧能源创新学院、上海交通大学碳中和发展研究院及国际能源与环境学会协办，来自国内外能源领。",
+          "why": "关注内容：2026年12月10日至12日，由上海交通大学、香港理工大学和 ENGINEERING Energy 期刊共同主办的2026国际能源前沿学术论坛（2026 International Engineering Symposium on Energy Frontiers）在香港理工大学成功举办。论坛由香港理工大学高等研究院、潘乐陶慈善基金智慧能源研究院、上海交通大学国家电投智慧能源创新学院、上海交通大学碳中和发展研究院及国际能源与环境学会协（原文未明确列出版本变化。）",
+          "action": "今天看",
+          "tier": "必看",
+          "source": "上海交通大学 · 新闻与论坛",
+          "source_type": "高校",
+          "source_priority": 5,
+          "source_reliability": 10,
+          "published_at": "",
+          "date_confidence": "unknown",
+          "date_label": "日期待确认",
+          "category": "论坛 / 展会",
+          "status": "必看",
+          "deadline": null,
+          "event_date": "2026-12-28",
+          "event_end_date": null,
+          "location": "",
+          "score": 117,
+          "material_update": false,
+          "alternatives": []
+        }
+      ]
     }
   ]
 }

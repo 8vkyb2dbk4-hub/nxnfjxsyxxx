@@ -1,6 +1,6 @@
 {
-  "date": "2026-12-27",
-  "start_date": "2026-09-27",
+  "date": "2026-12-28",
+  "start_date": "2026-09-28",
   "items": [
     {
       "id": "a910efee6246f5",
@@ -30,7 +30,7 @@
     },
     {
       "id": "781c9c6bf666f6",
-      "title": "One Machine, Five Days: Training a Text-to-Image Model from Scratch kelseye • 5 days ago • 3",
+      "title": "One Machine, Five Days: Training a Text-to-Image Model from Scratch kelseye • 6 days ago • 3",
       "url": "https://huggingface.co/blog/kelseye/train-text-to-image-from-scratch",
       "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/blog/kelseye/train-text-to-image-from-scratch.png",
       "image_source": "https://huggingface.co/blog/kelseye/train-text-to-image-from-scratch",
