@@ -1,6 +1,6 @@
 {
-  "date": "2026-12-28",
-  "start_date": "2026-09-28",
+  "date": "2026-12-29",
+  "start_date": "2026-09-29",
   "items": [
     {
       "id": "a910efee6246f5",
@@ -30,7 +30,7 @@
     },
     {
       "id": "781c9c6bf666f6",
-      "title": "One Machine, Five Days: Training a Text-to-Image Model from Scratch kelseye • 6 days ago • 3",
+      "title": "One Machine, Five Days: Training a Text-to-Image Model from Scratch kelseye • 7 days ago • 3",
       "url": "https://huggingface.co/blog/kelseye/train-text-to-image-from-scratch",
       "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/blog/kelseye/train-text-to-image-from-scratch.png",
       "image_source": "https://huggingface.co/blog/kelseye/train-text-to-image-from-scratch",
@@ -467,32 +467,6 @@
       "score": 93,
       "material_update": true,
       "alternatives": []
-    },
-    {
-      "id": "9947c958aa1a72",
-      "title": "Introducing Eleven v4, our most emotive model",
-      "url": "https://elevenlabs.io/blog/eleven-v4",
-      "image": "https://eleven-public-cdn.elevenlabs.io/payloadcms/3o2hqbr4pb7-1920x1080.webp",
-      "image_source": "https://elevenlabs.io/blog/eleven-v4",
-      "summary": "Eleven v4 and v4 Turbo: more emotional nuance, faster responses, stronger voice cloning. Live now in ElevenAgents, ElevenCreative and API。",
-      "why": "更新重点：Live now in ElevenAgents, ElevenCreative and API.",
-      "action": "今天看",
-      "tier": "必看",
-      "source": "ElevenLabs Blog",
-      "source_type": "声音 / 创作工具",
-      "source_priority": 5,
-      "source_reliability": 6,
-      "published_at": "2026-09-28",
-      "date_confidence": "high",
-      "date_label": "2026-09-28",
-      "category": "AI 影视",
-      "status": "必看",
-      "deadline": null,
-      "event_date": null,
-      "event_end_date": null,
-      "location": "",
-      "score": 119,
-      "material_update": false
     }
   ],
   "errors": [

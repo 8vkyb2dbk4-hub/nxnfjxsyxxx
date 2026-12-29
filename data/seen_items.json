@@ -10,7 +10,7 @@
     {
       "title": "Text to Speech",
       "url": "https://elevenlabs.io/text-to-speech",
-      "last_seen": "2026-12-28",
+      "last_seen": "2026-12-29",
       "content_hash": "eb0cf1e8fbf201",
       "source": "ElevenLabs Blog"
     },
@@ -59,7 +59,7 @@
     {
       "title": "Meshy · API 更新日志 · 2026-12-02 更新",
       "url": "https://docs.meshy.ai/en/api/changelog#update-965aed0cc6",
-      "last_seen": "2026-12-28",
+      "last_seen": "2026-12-29",
       "content_hash": "dea4db65fe2397",
       "source": "Meshy · API 更新日志"
     },
@@ -94,7 +94,7 @@
     {
       "title": "Release Notes",
       "url": "https://openai.com/products/release-notes",
-      "last_seen": "2026-12-28",
+      "last_seen": "2026-12-29",
       "content_hash": "182fc23f0d1914",
       "source": "OpenAI News"
     },
@@ -143,7 +143,7 @@
     {
       "title": "Seedance · 视频生成",
       "url": "https://seed.bytedance.com/zh/blog/official-launch-of-seedance-2-0",
-      "last_seen": "2026-12-28",
+      "last_seen": "2026-12-29",
       "content_hash": "d5016d28e5e11d",
       "source": "Seedance · 视频生成"
     },
@@ -192,7 +192,7 @@
     {
       "title": "Responsible AI Development Policy",
       "url": "https://bfl.ai/legal/responsible-ai-development-policy",
-      "last_seen": "2026-12-28",
+      "last_seen": "2026-12-29",
       "content_hash": "27c7e6ab4d45f7",
       "source": "Black Forest Labs · 绘画动态"
     },
@@ -234,7 +234,7 @@
     {
       "title": "Google Antigravity Our agentic development platform",
       "url": "https://antigravity.google/",
-      "last_seen": "2026-12-28",
+      "last_seen": "2026-12-29",
       "content_hash": "aadf4352d4a389",
       "source": "Google DeepMind Blog"
     },
@@ -318,7 +318,7 @@
     {
       "title": "Future of Programming, AI, Agentic Engineering, Vibe Coding & Linux",
       "url": "https://www.youtube.com/watch?v=NYFGCESmikA",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-29",
       "content_hash": "c7e7b53fef15ad",
       "source": "Lex Fridman · 官方文章与研究"
     },
@@ -379,13 +379,6 @@
       "source": "Runway Dev Changelog"
     },
     {
-      "title": "A New Massachusetts Residency Pairs Artists and Farmers to Tell Untold Agricultural Stories",
-      "url": "https://craftcouncil.org/articles/a-new-massachusetts-residency-pairs-artists-and-farmers-to-tell-untold-agricultural-stories",
-      "last_seen": "2026-10-29",
-      "content_hash": "f3d46b8c83edf5",
-      "source": "American Craft Council · 手工艺报道"
-    },
-    {
       "title": "Black Artists Capture the Zeitgeist in a New Exhibition of Artists’ Books",
       "url": "https://craftcouncil.org/articles/artists-books-by-black-artists-capture-the-zeitgeist-in-a-new-exhibition",
       "last_seen": "2026-10-30",
@@ -440,13 +433,6 @@
       "last_seen": "2026-11-03",
       "content_hash": "f7269f576fb112",
       "source": "GitHub Blog"
-    },
-    {
-      "title": "‘The Department of Objects’ Brings the Charm of Sleep-Away Camp to Chicago",
-      "url": "https://www.thisiscolossal.com/2026/10/the-department-of-objects-joy-machine",
-      "last_seen": "2026-10-29",
-      "content_hash": "45fb50b56338ab",
-      "source": "Colossal · 新兴手工与当代艺术"
     },
     {
       "title": "tpu google gcp Hugging Face ❤️ TorchTPU: TPUs, Natively +1 52 October 20, 2026",
@@ -554,13 +540,6 @@
       "source": "Hugging Face Blog"
     },
     {
-      "title": "Video Model Licensing",
-      "url": "https://runwayml.com/model-licensing",
-      "last_seen": "2026-10-29",
-      "content_hash": "639240b5a1de22",
-      "source": "Runway News"
-    },
-    {
       "title": "Pretraining a 325M Language Model from Zero on an Inference-Only NPU FINAL-Bench • 7 days ago • 10",
       "url": "https://huggingface.co/blog/FINAL-Bench/pretraining-a-325m-language-model-from-zero-on-an",
       "last_seen": "2026-11-02",
@@ -594,13 +573,6 @@
       "last_seen": "2026-11-08",
       "content_hash": "237f6e1d85c61c",
       "source": "American Craft Council · 手工艺报道"
-    },
-    {
-      "title": "bekko-static-embedding-v1: State-of-the-Art Retrieval for Multilingual Static Embeddings hotchpotch • 8 days ago • 16",
-      "url": "https://huggingface.co/blog/hotchpotch/bekko-static-embedding",
-      "last_seen": "2026-10-29",
-      "content_hash": "534fc94c56139a",
-      "source": "Hugging Face Blog"
     },
     {
       "title": "Factorynetwork Business Conference",
@@ -638,27 +610,6 @@
       "source": "OpenAI News"
     },
     {
-      "title": "Found Object Masks by Romuald Hazoumè Counter Sorrow with Sympathy",
-      "url": "https://www.thisiscolossal.com/2026/10/romuald-hazoume-plastic-jug-mask-sculptures",
-      "last_seen": "2026-10-29",
-      "content_hash": "cf382dde371cee",
-      "source": "Colossal · 新兴手工与当代艺术"
-    },
-    {
-      "title": "A Macro Journey Underwater Reveals the Radiant Geometries of Coral",
-      "url": "https://www.thisiscolossal.com/2026/10/iteration-coral-reef-film",
-      "last_seen": "2026-10-29",
-      "content_hash": "bd569737410cf9",
-      "source": "Colossal · 新兴手工与当代艺术"
-    },
-    {
-      "title": "UltraBERT: One Encoder for Classification and Retrieval dmis-lab • 15 days ago • 65",
-      "url": "https://huggingface.co/blog/dmis-lab/ultrabert",
-      "last_seen": "2026-10-29",
-      "content_hash": "84f0cd83c6cdd0",
-      "source": "Hugging Face Blog"
-    },
-    {
       "title": "Octoverse: Commits, pushes, reach new highs in 2026 as developers build with agents",
       "url": "https://github.blog/news-insights/octoverse/octoverse-commits-pushes-reach-new-highs-in-2026-as-developers-build-with-agents",
       "last_seen": "2026-11-15",
@@ -671,27 +622,6 @@
       "last_seen": "2026-10-30",
       "content_hash": "911d9115f0db66",
       "source": "GitHub Blog"
-    },
-    {
-      "title": "Gemini 4 Carbon: our next frontier model",
-      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-carbon",
-      "last_seen": "2026-10-29",
-      "content_hash": "93ba77690a223d",
-      "source": "Google AI"
-    },
-    {
-      "title": "Dive into new topics with immersive explorations in the Gemini app.",
-      "url": "https://blog.google/innovation-and-ai/products/gemini-app/immersive-explorations-student-hub",
-      "last_seen": "2026-10-29",
-      "content_hash": "1524f1a20258cb",
-      "source": "Google AI"
-    },
-    {
-      "title": "XREAL AURA: Work, watch and play with Gemini by your side",
-      "url": "https://blog.google/products-and-platforms/platforms/android/xreal-aura",
-      "last_seen": "2026-10-29",
-      "content_hash": "d52407021de0c2",
-      "source": "Google AI"
     },
     {
       "title": "How we detect frontier model misalignment Security Oct 29, 2026",
@@ -2817,7 +2747,7 @@
     {
       "title": "Niche and Notable: Colossal’s Must-Read Books of 2026",
       "url": "https://www.thisiscolossal.com/2026/12/colossals-best-books-of-2026",
-      "last_seen": "2026-12-28",
+      "last_seen": "2026-12-29",
       "content_hash": "1b06c8bb86411a",
       "source": "Colossal · 新兴手工与当代艺术"
     },
@@ -2913,10 +2843,10 @@
       "source": "Hugging Face Blog"
     },
     {
-      "title": "The Open Data Behind Nemotron Models nvidia • 17 days ago • 57",
+      "title": "The Open Data Behind Nemotron Models nvidia • 18 days ago • 58",
       "url": "https://huggingface.co/blog/nvidia/open-data-behind-nemotron-models",
-      "last_seen": "2026-12-28",
-      "content_hash": "06c40d3f516c2e",
+      "last_seen": "2026-12-29",
+      "content_hash": "f43a461fab2ef0",
       "source": "Hugging Face Blog"
     },
     {
@@ -3146,7 +3076,7 @@
     {
       "title": "deepseek-ai/DeepSeek-V4.1-Flash-1214",
       "url": "https://www.modelscope.cn/models/deepseek-ai/DeepSeek-V4.1-Flash-1214",
-      "last_seen": "2026-12-28",
+      "last_seen": "2026-12-29",
       "content_hash": "a1bbe1bfd992e2",
       "source": "ModelScope · 绘画动态"
     },
@@ -3342,21 +3272,21 @@
     {
       "title": "Guadalupe Maravilla Transforms a New York Hall into a Glowing Sanctuary for Healing",
       "url": "https://www.thisiscolossal.com/2026/12/guadalupe-maravilla-consejos-de-las-estrellas",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-29",
       "content_hash": "04084110da2344",
       "source": "Colossal · 新兴手工与当代艺术"
     },
     {
       "title": "Sunlit Reads and Relaxing Beverages Glow in Leah Gardner’s Luminous Paintings",
       "url": "https://www.thisiscolossal.com/2026/12/leah-gardner-sunlit-still-life-paintings-books",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-29",
       "content_hash": "984f026ec3c6de",
       "source": "Colossal · 新兴手工与当代艺术"
     },
     {
       "title": "‘Art of the New York Subway’ Brims with Hundreds of Underground Installations",
       "url": "https://www.thisiscolossal.com/2026/12/art-of-the-new-york-subway-book-adrian-brune",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-29",
       "content_hash": "53816dc237a96d",
       "source": "Colossal · 新兴手工与当代艺术"
     },
@@ -3370,7 +3300,7 @@
     {
       "title": "AI 3D Jewelry Design: From Ring Sketch to 9 Variants With Tripo",
       "url": "https://www.tripo3d.ai/blog/ai-3d-jewelry-design-sketch-to-ring",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-29",
       "content_hash": "772f66431fd8b1",
       "source": "Tripo · 官方动态"
     },
@@ -3384,21 +3314,21 @@
     {
       "title": "Ukraine, War, Peace, Putin, Trump, NATO, and Freedom",
       "url": "https://www.youtube.com/watch?v=u321m25rKXc",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-29",
       "content_hash": "6433d4ddce86a4",
       "source": "Lex Fridman · 官方文章与研究"
     },
     {
       "title": "Programming, Viral AI Startups, and Digital Nomad Life",
       "url": "https://www.youtube.com/watch?v=oFtjKbXKqbg",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-29",
       "content_hash": "1d6007d917728f",
       "source": "Lex Fridman · 官方文章与研究"
     },
     {
       "title": "War, AI, Aliens, Politics, Physics, Video Games, and Humanity",
       "url": "https://www.youtube.com/watch?v=JN3KPFbWCy8",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-29",
       "content_hash": "d7819c252ab227",
       "source": "Lex Fridman · 官方文章与研究"
     },
@@ -3412,7 +3342,7 @@
     {
       "title": "How to Let Your AI Agent Generate 3D Models with Tripo via Monid",
       "url": "https://www.tripo3d.ai/blog/generate-3d-models-with-tripo-via-monid",
-      "last_seen": "2026-12-28",
+      "last_seen": "2026-12-29",
       "content_hash": "dc6025593d73f6",
       "source": "Tripo · 官方动态"
     },
@@ -3440,7 +3370,7 @@
     {
       "title": "DiffSynth Studio 开源扩散引擎，支持图像与视频生成 Repo",
       "url": "https://github.com/modelscope/DiffSynth-Studio",
-      "last_seen": "2026-12-28",
+      "last_seen": "2026-12-29",
       "content_hash": "a51e50d26d4587",
       "source": "ModelScope · 绘画动态"
     },
@@ -3468,7 +3398,7 @@
     {
       "title": "Expanding our safeguards on AI research",
       "url": "https://www.anthropic.com/news/expanding-safeguards-ai-research",
-      "last_seen": "2026-12-28",
+      "last_seen": "2026-12-29",
       "content_hash": "080e76145b52b1",
       "source": "Anthropic News"
     },
@@ -3550,10 +3480,10 @@
       "source": "Hugging Face Blog"
     },
     {
-      "title": "From Prompt to Action: Agentic Control of Microduck in Isaac Sim and Jetson Orin Nano 49 December 21, 2026",
+      "title": "From Prompt to Action: Agentic Control of Microduck in Isaac Sim and Jetson Orin Nano 54 December 21, 2026",
       "url": "https://huggingface.co/blog/nvidia/from-prompt-to-action-agentic-control-of-microduck",
-      "last_seen": "2026-12-28",
-      "content_hash": "1738c4d1d6b358",
+      "last_seen": "2026-12-29",
+      "content_hash": "71be9f042de343",
       "source": "Hugging Face Blog"
     },
     {
@@ -3580,14 +3510,14 @@
     {
       "title": "Release History",
       "url": "https://klingai.com/release-note/release-history",
-      "last_seen": "2026-12-28",
+      "last_seen": "2026-12-29",
       "content_hash": "75cce995244690",
       "source": "Kling 可灵 AI · 视频生成"
     },
     {
       "title": "echo3D x Tripo — Send models straight from Tripo Studio to your team’s 3D library",
       "url": "https://www.tripo3d.ai/blog/echo3d-x-tripo",
-      "last_seen": "2026-12-28",
+      "last_seen": "2026-12-29",
       "content_hash": "c22385f7565f77",
       "source": "Tripo · 官方动态"
     },
@@ -3629,21 +3559,21 @@
     {
       "title": "Introducing Claude Opus 5.6 and Claude Sonnet 5.6",
       "url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
-      "last_seen": "2026-12-28",
+      "last_seen": "2026-12-29",
       "content_hash": "0b978dad337e89",
       "source": "Anthropic News"
     },
     {
       "title": "Updating Claude’s constitution We’ve updated Claude’s constitution, which describes the character and behavior we’re aiming for in training Claude.",
       "url": "https://www.anthropic.com/news/updating-claudes-constitution",
-      "last_seen": "2026-12-28",
+      "last_seen": "2026-12-29",
       "content_hash": "47b8b79a9bc355",
       "source": "Anthropic News"
     },
     {
       "title": "Introducing OpenAI Voyager Release Dec 21, 2026",
       "url": "https://openai.com/index/voyager",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-29",
       "content_hash": "a3552280e5c634",
       "source": "OpenAI News"
     },
@@ -3657,7 +3587,7 @@
     {
       "title": "Carson Teal’s Stained-Glass Sculptures Illuminate Ties Between Nature and Technology",
       "url": "https://www.thisiscolossal.com/2026/12/carson-teal-stained-glass-sculpture",
-      "last_seen": "2026-12-28",
+      "last_seen": "2026-12-29",
       "content_hash": "98a259ecfa369f",
       "source": "Colossal · 新兴手工与当代艺术"
     },
@@ -3669,10 +3599,10 @@
       "source": "Colossal · 新兴手工与当代艺术"
     },
     {
-      "title": "agents post-training datasets SmolSwarm: learning to collaborate through self-distillation +2 105 December 17, 2026",
+      "title": "agents post-training datasets SmolSwarm: learning to collaborate through self-distillation +2 107 December 17, 2026",
       "url": "https://huggingface.co/blog/smolswarm",
-      "last_seen": "2026-12-26",
-      "content_hash": "65d7836290e152",
+      "last_seen": "2026-12-29",
+      "content_hash": "bd491cfc160169",
       "source": "Hugging Face Blog"
     },
     {
@@ -3760,10 +3690,10 @@
       "source": "American Craft Council · 手工艺报道"
     },
     {
-      "title": "Two Programs, One Video. Can You Tell Who Wrote the Code? BreadStudio • 4 days ago • 4",
+      "title": "Two Programs, One Video. Can You Tell Who Wrote the Code? BreadStudio • 5 days ago • 4",
       "url": "https://huggingface.co/blog/BreadStudio/two-programs-one-video",
-      "last_seen": "2026-12-28",
-      "content_hash": "985f009aad6f97",
+      "last_seen": "2026-12-29",
+      "content_hash": "58c0f2dd69ffef",
       "source": "Hugging Face Blog"
     },
     {
@@ -3883,6 +3813,41 @@
       "url": "https://news.sjtu.edu.cn/jdyw/20261228/228860.html",
       "last_seen": "2026-12-28",
       "content_hash": "a22bc6cd56204c",
+      "source": "上海交通大学 · 新闻与论坛"
+    },
+    {
+      "title": "Models The best models from Runway and other labs",
+      "url": "https://dev.runway.com/models",
+      "last_seen": "2026-12-29",
+      "content_hash": "76f6500e81319f",
+      "source": "Runway News"
+    },
+    {
+      "title": "How to Build Real-Time 3D Game VFX with Seedance 2.6, Tripo and GPT-6.3 Astra",
+      "url": "https://www.tripo3d.ai/blog/real-time-3d-vfx-with-seedance-tripo-and-gpt",
+      "last_seen": "2026-12-29",
+      "content_hash": "ea6e51a80d5422",
+      "source": "Tripo · 官方动态"
+    },
+    {
+      "title": "From One Image to a Rigged, Walking 3D Spider with Tripo, Claude and Cinema 4D",
+      "url": "https://www.tripo3d.ai/blog/from-one-image-to-a-rigged-walking-3d-spider-with-tripo-claude-and-cinema-4d",
+      "last_seen": "2026-12-29",
+      "content_hash": "d7029334c1a223",
+      "source": "Tripo · 官方动态"
+    },
+    {
+      "title": "What if your data analytics agent can learn in between requests?",
+      "url": "https://github.blog/ai-and-ml/github-copilot/qubot-season-two-how-githubs-in-house-analytics-agent-learned-to-dream",
+      "last_seen": "2026-12-29",
+      "content_hash": "288c61907f0895",
+      "source": "GitHub Blog"
+    },
+    {
+      "title": "上海交大美育工作联席会议2026年秋季学期工作会召开 2026年12月29日",
+      "url": "https://news.sjtu.edu.cn/jdyw/20261229/228896.html",
+      "last_seen": "2026-12-29",
+      "content_hash": "77d86991632b14",
       "source": "上海交通大学 · 新闻与论坛"
     }
   ]
