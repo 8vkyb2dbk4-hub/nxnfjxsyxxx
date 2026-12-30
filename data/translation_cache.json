@@ -482,5 +482,7 @@
   "6118c159a215d0d1d6f34ab2b496750b34419db075740f3121f41e90c82b1b4c": "Eleven Dubbing v2.5 是首款能够唱歌的配音模型。",
   "81ab0db7a48215e9ed763a6020ceb25eb31c714fd4b2b46872bbf4e26c917d83": "了解如何将 Tripo Studio MCP GLB 资产、Seedance 2.6 3D 视频参考和 GPT-6.3 Astra 原生 C++17 代码结合起来，构建一个交互式 3D 法术 VFX 程序。",
   "e40595e82ef58d798edd42d4721ef260f8e78208c1d3200526079fb9c850cea5": "本文介绍了如何将单张图像转换为已添加骨架的动画 3D 角色。",
-  "c85546aff6dea0fdfdf603709aa3f99e05b77099dfb1a2bbd441ca235eca9130": "这是朝着自我改进型分析代理迈出的第一步。"
+  "c85546aff6dea0fdfdf603709aa3f99e05b77099dfb1a2bbd441ca235eca9130": "这是朝着自我改进型分析代理迈出的第一步。",
+  "09bdbe97719158eaf167d5049c97fe33a0823f36bd404d4ce7445a8b815a2ba0": "Alex Pospekhov 在 Hugging Face 上发布的博客文章",
+  "d0f32d723955e1fe19aa32902468e14d470d87aaa4ced7da4d4eaa3d050b9bd6": "了解如何使用 Tripo 生成 3D 模型，并使用 Claude 直接在 Cinema 4D 中编写骨架和行走循环脚本，将单张图像转换为带骨架的行走 3D 蜘蛛角色。"
 }
