@@ -484,5 +484,7 @@
   "e40595e82ef58d798edd42d4721ef260f8e78208c1d3200526079fb9c850cea5": "本文介绍了如何将单张图像转换为已添加骨架的动画 3D 角色。",
   "c85546aff6dea0fdfdf603709aa3f99e05b77099dfb1a2bbd441ca235eca9130": "这是朝着自我改进型分析代理迈出的第一步。",
   "09bdbe97719158eaf167d5049c97fe33a0823f36bd404d4ce7445a8b815a2ba0": "Alex Pospekhov 在 Hugging Face 上发布的博客文章",
-  "d0f32d723955e1fe19aa32902468e14d470d87aaa4ced7da4d4eaa3d050b9bd6": "了解如何使用 Tripo 生成 3D 模型，并使用 Claude 直接在 Cinema 4D 中编写骨架和行走循环脚本，将单张图像转换为带骨架的行走 3D 蜘蛛角色。"
+  "d0f32d723955e1fe19aa32902468e14d470d87aaa4ced7da4d4eaa3d050b9bd6": "了解如何使用 Tripo 生成 3D 模型，并使用 Claude 直接在 Cinema 4D 中编写骨架和行走循环脚本，将单张图像转换为带骨架的行走 3D 蜘蛛角色。",
+  "cfc19dc54295f3b827f02a84c6df8ff58b039a513b43efc31e6b2996b6e055c3": "Aico Link 在 Hugging Face 上发布的博客文章",
+  "00b00c164074fe0d71c9d0efdbb589e82ccfedf5f7de39cb63f628028e3d8f7f": "Eric Bezzam 在 Hugging Face 上发布的博客文章"
 }

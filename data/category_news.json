@@ -1,6 +1,6 @@
 {
-  "date": "2026-12-31",
-  "start_date": "2026-09-30",
+  "date": "2027-01-01",
+  "start_date": "2026-10-01",
   "items": [
     {
       "id": "a910efee6246f5",
@@ -443,30 +443,6 @@
       "location": "",
       "score": 135,
       "material_update": false
-    },
-    {
-      "id": "581ab3112c302f",
-      "title": "audio speech leaderboard Open TTS Leaderboard: Scalable Evaluation for Multilingual Text-to-Speech and Voice Cloning 31 September 30, 2026",
-      "url": "https://huggingface.co/blog/open-tts-leaderboard",
-      "summary": "We’re on a journey to advance and democratize artificial intelligence through open source and open science。",
-      "why": "关注内容：We’re on a journey to advance and democratize artificial intelligence through open source and open science。（原文未明确列出版本变化。）",
-      "action": "建议收藏",
-      "tier": "建议看",
-      "source": "Hugging Face Blog",
-      "source_type": "开源社区",
-      "source_priority": 5,
-      "source_reliability": 8,
-      "published_at": "2026-09-30",
-      "date_confidence": "high",
-      "date_label": "2026-09-30",
-      "category": "AI 影视",
-      "status": "建议看",
-      "deadline": null,
-      "event_date": null,
-      "location": "",
-      "score": 93,
-      "material_update": true,
-      "alternatives": []
     }
   ],
   "errors": [

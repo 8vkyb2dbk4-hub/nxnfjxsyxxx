@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-31T11:40:17+08:00",
+  "generated_at": "2027-01-01T11:45:15+08:00",
   "range_days": 7,
   "headline": "过去一周真正值得记住的 AI 变化",
   "items": [
@@ -51,12 +51,12 @@
     },
     {
       "id": "8ef021920b029e",
-      "title": "Dedicated UI Grounding and Low-Latency Interaction in AI Phone Agents AicoLink • 9 days ago • 2",
+      "title": "Dedicated UI Grounding and Low-Latency Interaction in AI Phone Agents AicoLink • 10 days ago • 2",
       "url": "https://huggingface.co/blog/AicoLink/dedicated-ui-grounding-and-low-latency-interaction",
       "image": "https://cdn-uploads.huggingface.co/production/uploads/67e39a7215062f23f38a1955/DXqVpiTJGMGf3cJdsusfG.jpeg",
       "image_source": "https://huggingface.co/blog/AicoLink/dedicated-ui-grounding-and-low-latency-interaction",
       "summary": "A Blog post by Aico Link on Hugging Face。",
-      "why": "中文关注重点暂未生成；该内容的具体能力和更新需查看原文。",
+      "why": "关注内容：Aico Link 在 Hugging Face 上发布的博客文章（原文未明确列出版本变化。）",
       "action": "今天看",
       "tier": "必看",
       "source": "Hugging Face Blog",
@@ -74,12 +74,18 @@
       "location": "",
       "score": 141,
       "material_update": true,
-      "alternatives": [],
+      "alternatives": [
+        {
+          "source": "Hugging Face Blog",
+          "url": "https://huggingface.co/blog/AicoLink/dedicated-ui-grounding-and-low-latency-interaction"
+        }
+      ],
+      "resurfaced": true,
       "why_original": "关注内容：A Blog post by Aico Link on Hugging Face（原文未明确列出版本变化。）"
     },
     {
       "id": "d7185ea5b9e127",
-      "title": "From Prompt to Action: Agentic Control of Microduck in Isaac Sim and Jetson Orin Nano 68 December 21, 2026",
+      "title": "From Prompt to Action: Agentic Control of Microduck in Isaac Sim and Jetson Orin Nano 72 December 21, 2026",
       "url": "https://huggingface.co/blog/nvidia/from-prompt-to-action-agentic-control-of-microduck",
       "image": "https://cdn-uploads.huggingface.co/production/uploads/6847ab8c06094fa4afb6ee38/7fdlWO5mq3dQ8OxnoVmNu.png",
       "image_source": "https://huggingface.co/blog/nvidia/from-prompt-to-action-agentic-control-of-microduck",
