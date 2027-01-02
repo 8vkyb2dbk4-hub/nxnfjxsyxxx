@@ -1,4 +1,33 @@
 {
-  "date": "2027-01-01",
-  "items": []
+  "date": "2027-01-02",
+  "items": [
+    {
+      "id": "384aef28e32a95",
+      "title": "Training a Small Language Model from Scratch on NVIDIA DGX Spark: Journey of a Father and His High School Son TOTS-SLM • about 2 hours ago • 2",
+      "url": "https://huggingface.co/blog/TOTS-SLM/tots-97m-from-scratch",
+      "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/blog/TOTS-SLM/tots-97m-from-scratch.png",
+      "image_source": "https://huggingface.co/blog/TOTS-SLM/tots-97m-from-scratch",
+      "summary": "A Blog post by TOTO SLM on Hugging Face。",
+      "why": "中文关注重点暂未生成；该内容的具体能力和更新需查看原文。",
+      "action": "今天看",
+      "tier": "必看",
+      "source": "Hugging Face Blog",
+      "source_type": "开源社区",
+      "source_priority": 5,
+      "source_reliability": 8,
+      "published_at": "2027-01-02",
+      "date_confidence": "high",
+      "date_label": "2027-01-02",
+      "category": "AI 绘画",
+      "status": "必看",
+      "deadline": null,
+      "event_date": null,
+      "event_end_date": null,
+      "location": "",
+      "score": 135,
+      "material_update": false,
+      "alternatives": [],
+      "why_original": "关注内容：A Blog post by TOTO SLM on Hugging Face（原文未明确列出版本变化。）"
+    }
+  ]
 }

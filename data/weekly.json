@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-01T11:45:15+08:00",
+  "generated_at": "2027-01-02T11:23:58+08:00",
   "range_days": 7,
   "headline": "过去一周真正值得记住的 AI 变化",
   "items": [
@@ -50,8 +50,36 @@
       "why_original": "关注内容：Learn how to connect Codex to Tripo through Monid, turn a camping lantern brief into a textured 3D model, and inspect the exported GLB.（原文未明确列出版本变化。）"
     },
     {
+      "id": "8e8b1ad92e24da",
+      "title": "MS-SWIFT 5.0: A Training Framework for Speed and Agentic Customization tastelikefeet • 12 days ago • 30",
+      "url": "https://huggingface.co/blog/tastelikefeet/ms-swift-50-a-training-framework-for-speed-and-age",
+      "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/blog/tastelikefeet/ms-swift-50-a-training-framework-for-speed-and-age.png",
+      "image_source": "https://huggingface.co/blog/tastelikefeet/ms-swift-50-a-training-framework-for-speed-and-age",
+      "summary": "A Blog post by tastelikefeet on Hugging Face。",
+      "why": "关注内容：tastelikefeet 在 Hugging Face 上发布的博客文章（原文未明确列出版本变化。）",
+      "action": "今天看",
+      "tier": "必看",
+      "source": "Hugging Face Blog",
+      "source_type": "开源社区",
+      "source_priority": 5,
+      "source_reliability": 8,
+      "published_at": "2026-12-21",
+      "date_confidence": "high",
+      "date_label": "2026-12-21",
+      "category": "AI 绘画",
+      "status": "必看",
+      "deadline": null,
+      "event_date": null,
+      "event_end_date": null,
+      "location": "",
+      "score": 141,
+      "material_update": false,
+      "alternatives": [],
+      "why_original": "关注内容：A Blog post by tastelikefeet on Hugging Face（原文未明确列出版本变化。）"
+    },
+    {
       "id": "8ef021920b029e",
-      "title": "Dedicated UI Grounding and Low-Latency Interaction in AI Phone Agents AicoLink • 10 days ago • 2",
+      "title": "Dedicated UI Grounding and Low-Latency Interaction in AI Phone Agents AicoLink • 11 days ago • 2",
       "url": "https://huggingface.co/blog/AicoLink/dedicated-ui-grounding-and-low-latency-interaction",
       "image": "https://cdn-uploads.huggingface.co/production/uploads/67e39a7215062f23f38a1955/DXqVpiTJGMGf3cJdsusfG.jpeg",
       "image_source": "https://huggingface.co/blog/AicoLink/dedicated-ui-grounding-and-low-latency-interaction",
@@ -75,6 +103,10 @@
       "score": 141,
       "material_update": true,
       "alternatives": [
+        {
+          "source": "Hugging Face Blog",
+          "url": "https://huggingface.co/blog/AicoLink/dedicated-ui-grounding-and-low-latency-interaction"
+        },
         {
           "source": "Hugging Face Blog",
           "url": "https://huggingface.co/blog/AicoLink/dedicated-ui-grounding-and-low-latency-interaction"
@@ -154,10 +186,6 @@
       "score": 137,
       "material_update": true,
       "alternatives": [
-        {
-          "source": "OpenAI News",
-          "url": "https://openai.com/products/release-notes"
-        },
         {
           "source": "OpenAI News",
           "url": "https://openai.com/products/release-notes"
